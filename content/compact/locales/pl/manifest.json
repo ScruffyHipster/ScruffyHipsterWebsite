@@ -1,0 +1,15 @@
+{
+  "locale": "pl",
+  "languageTag": "pl",
+  "ogLocale": "pl_PL",
+  "prefix": "/pl/compact",
+  "appStoreCountry": "pl",
+  "appStoreName": "Compact Mirror App & Light",
+  "currency": "PLN",
+  "release": {
+    "translationSourcesComplete": true,
+    "nativeEditorialReview": false,
+    "sourceFactReview": false,
+    "appStoreLocalizationLive": false
+  }
+}

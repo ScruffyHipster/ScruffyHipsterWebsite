@@ -104,7 +104,7 @@ function renderPage(baseHtml, path, render) {
   const banner = helmetContext.helmet?.meta.toString().match(
     /<meta\b[^>]*\bname="apple-itunes-app"[^>]*>/i
   )?.[0];
-  const icons = [...(helmetContext.helmet?.link.toString().matchAll(/<link\b[^>]*\brel="(?:icon|apple-touch-icon)"[^>]*>/gi) || [])].map(match => match[0]);
+  const icons = [...(helmetContext.helmet?.link.toString().matchAll(/<link\b[^>]*\brel="(?:icon|apple-touch-icon|alternate)"[^>]*>/gi) || [])].map(match => match[0]);
   const headExtras = [banner, ...icons].filter(Boolean).join("\n    ");
   return headExtras ? html.replace("</head>", `    ${headExtras}\n  </head>`) : html;
 }

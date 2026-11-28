@@ -2,10 +2,13 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { makeSmartyColourRoutes } from "../src/content/smartyColourRouteData.js";
 import { withKitBrand } from "../src/content/kitTitle.js";
+import { compactAppStoreUrl, compactJsonLd } from "../src/content/compactRouteData.js";
 
 const rootDir = new URL("../", import.meta.url).pathname;
 const cms = readGeneratedJson("cms-content.json");
 const rewireRating = readGeneratedJson("rewire-app-store-rating.json");
+const compactLocales = readGeneratedJson("compact-locales.json").locales;
+const compactLanding = JSON.parse(readFileSync(join(rootDir, "content", "compact", "landing.json"), "utf8"));
 const {
   site,
   pages,
@@ -493,7 +496,7 @@ const routes = [
     ]
   },
   ...apps
-    .filter((app) => !["breast-feeding-tracker", "rewire"].includes(app.slug))
+    .filter((app) => !["breast-feeding-tracker", "rewire", "compact"].includes(app.slug))
     .map((app) => {
       const path = app.slug === "compact" ? "/compact" : `/apps/${app.slug}`;
       const application = app.releaseStatus === "coming-soon" ? webPageJsonLd(path, app.seo) : softwareApplicationJsonLd(app, path);
@@ -519,6 +522,7 @@ const routes = [
           : application
       };
     }),
+  ...compactRoutes(),
   ...smartyColourRoutes,
   ...privacyPolicies.map((policy) => {
     const path = `/privacy/${policy.slug}`;
@@ -562,6 +566,42 @@ const routes = [
     };
   })
 ];
+
+// English /compact plus any Compact Mirror locale whose release gates are all open.
+function compactRoutes() {
+  const app = apps.find((candidate) => candidate.slug === "compact");
+  if (!app) return [];
+  const english = {
+    prefix: "/compact", languageTag: "en-GB", appStoreCountry: "", appStoreName: app.appStoreName,
+    currency: "USD", content: compactLanding, seo: app.seo
+  };
+  return [english, ...compactLocales.filter((locale) => locale.enabled)].map((locale) => {
+    const seo = locale.seo || { ...locale.content.seo, ogImage: app.seo.ogImage };
+    return {
+      path: locale.prefix,
+      title: seo.title,
+      description: seo.description,
+      ogImage: seo.ogImage,
+      ogImageAlt: seo.ogImageAlt,
+      jsonLd: [
+        organizationJsonLd,
+        ...compactJsonLd({
+          app,
+          content: locale.content,
+          seo,
+          path: locale.prefix,
+          siteUrl,
+          appStoreUrl: compactAppStoreUrl(app.appStoreUrl, locale.appStoreCountry || undefined),
+          appStoreName: locale.appStoreName,
+          inLanguage: locale.languageTag,
+          currency: locale.currency
+        })
+      ]
+    };
+  });
+}
+
+export const openCompactLocaleRoutes = compactLocales.filter((locale) => locale.enabled).length;
 
 const seenPaths = new Set();
 for (const route of routes) {

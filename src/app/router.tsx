@@ -39,6 +39,7 @@ import {
   legacyRedirects
 } from "../content/routes";
 import { reviewableTrackerLocales } from "../content/trackerLocales";
+import { reviewableCompactLocales } from "../content/compactLocales";
 import { canonicalPath } from "../seo/canonical";
 
 export function AppRouter() {
@@ -57,6 +58,9 @@ export function AppRoutes() {
         <Route path="apps" element={<AppsPage />} />
         <Route path="about" element={<AboutPage />} />
         <Route path="compact" element={<CompactLandingPage />} />
+        {reviewableCompactLocales().map((locale) => (
+          <Route key={locale.locale} path={locale.prefix} element={<CompactLandingPage key={locale.locale} locale={locale.locale} />} />
+        ))}
         <Route path="apps/chat-with-santa" element={<SantaLandingPage />} />
         <Route path="apps/smarty-colours" element={<SmartyColoursLandingPage />} />
         <Route path="apps/smarty-colours/colouring-pages" element={<SmartyColoursLibraryPage />} />

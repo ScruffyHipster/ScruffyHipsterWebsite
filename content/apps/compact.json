@@ -3,28 +3,28 @@
   "order": 9,
   "slug": "compact",
   "published": true,
-  "releaseStatus": "coming-soon",
-  "name": "Compact",
+  "releaseStatus": "available",
+  "name": "Compact Mirror",
   "platformLabel": "iPhone and iPad",
   "operatingSystem": "iOS, iPadOS",
-  "applicationCategory": "LifestyleApplication",
+  "applicationCategory": "UtilitiesApplication",
   "heroTitle": "A little closer. A little clearer.",
   "tagline": "Your everyday mirror. Reconsidered.",
   "shortDescription": "A pocket mirror for iPhone and iPad with up to 5× magnification, adjustable light and facial-feature lock.",
-  "longDescription": "Compact turns your front camera into an everyday mirror for makeup, grooming and the little touch-ups in between.",
+  "longDescription": "Compact Mirror turns your front camera into an everyday mirror for makeup, grooming and the little touch-ups in between.",
   "appStoreUrl": "https://apps.apple.com/us/app/makeup-mirror-light-compact/id6814126857",
   "icon": "/assets/compact/app-icon.webp",
-  "iconAlt": "Compact app icon: an open pocket mirror on a warm gold background",
+  "iconAlt": "Compact Mirror app icon",
   "screenshots": [],
   "featureHeading": "Made for the little things",
   "featureIntro": "A few thoughtful tools, right where you need them.",
   "features": [
     {
-      "title": "A closer look",
+      "title": "Magnifying mirror, up to 5×",
       "body": "Magnify your reflection up to 5×."
     },
     {
-      "title": "Find your light",
+      "title": "A mirror with light",
       "body": "Adjust screen light intensity and warmth."
     },
     {
@@ -35,15 +35,17 @@
   "privacySummary": "Camera images and facial landmarks are processed on your device and are not saved or uploaded.",
   "yearLabel": "2026",
   "seo": {
-    "title": "Mirror App for iPhone & iPad with Light & Zoom | Compact",
-    "description": "Compact is a makeup mirror app for iPhone and iPad with up to 5× magnifying zoom, adjustable light and facial-feature lock. Try the preview in your browser.",
+    "title": "Compact Mirror App: Makeup Mirror with Light & Zoom",
+    "description": "Compact Mirror is a free makeup mirror app with light for iPhone and iPad. Magnifying mirror up to 5×, warm or cool light and feature lock.",
     "ogImage": "/assets/compact/social.png",
-    "ogImageAlt": "Compact. A little closer. A little clearer. A pocket mirror for iPhone and iPad."
+    "ogImageAlt": "Compact Mirror. A little closer. A little clearer. A pocket mirror for iPhone and iPad."
   },
   "accent": {
     "from": "#f2f5fc",
     "via": "#d7e2fa",
     "to": "#315be8"
   },
-  "privacySlug": "compact"
+  "privacySlug": "compact",
+  "appStoreId": "6814126857",
+  "appStoreName": "Compact Mirror App & Light"
 }

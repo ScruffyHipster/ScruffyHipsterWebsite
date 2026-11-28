@@ -1,0 +1,15 @@
+{
+  "locale": "nl-NL",
+  "languageTag": "nl-NL",
+  "ogLocale": "nl_NL",
+  "prefix": "/nl/compact",
+  "appStoreCountry": "nl",
+  "appStoreName": "Compact Spiegel App & Licht",
+  "currency": "EUR",
+  "release": {
+    "translationSourcesComplete": true,
+    "nativeEditorialReview": false,
+    "sourceFactReview": false,
+    "appStoreLocalizationLive": false
+  }
+}

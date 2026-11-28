@@ -1,0 +1,15 @@
+{
+  "locale": "es-ES",
+  "languageTag": "es-ES",
+  "ogLocale": "es_ES",
+  "prefix": "/es/compact",
+  "appStoreCountry": "es",
+  "appStoreName": "Espejo con Luz: Compact Mirror",
+  "currency": "EUR",
+  "release": {
+    "translationSourcesComplete": true,
+    "nativeEditorialReview": false,
+    "sourceFactReview": false,
+    "appStoreLocalizationLive": false
+  }
+}

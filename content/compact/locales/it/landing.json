@@ -1,0 +1,268 @@
+{
+  "brand": "Compact Mirror",
+  "studio": "di scruffyhipster",
+  "navLabel": "Navigazione Compact Mirror",
+  "skip": "Vai al contenuto",
+  "languageLabel": "Lingua",
+  "languageName": "Italiano",
+  "nav": [
+    {
+      "label": "I dettagli",
+      "href": "#details"
+    },
+    {
+      "label": "Domande",
+      "href": "#questions"
+    }
+  ],
+  "availability": "App Store",
+  "eyebrow": "Specchietto tascabile con luce per iPhone e iPad",
+  "headline": [
+    "Un po’ più vicino.",
+    "Un po’ più nitido."
+  ],
+  "intro": "L’ultimo sguardo prima di uscire. Il piccolo ritocco lungo la strada. Compact Mirror è lo specchietto tascabile con ingrandimento e una luce da regolare a piacere.",
+  "primaryCta": "Vedi su App Store",
+  "secondaryCta": "Prova lo specchio",
+  "platform": "Per iPhone e iPad",
+  "heroNote": "Piccoli dettagli. Un po’ più di sicurezza.",
+  "demo": {
+    "label": "Demo interattiva dell’app Compact Mirror",
+    "caption": "Ricostruzione dell’interfaccia · ritratto illustrativo · funzioni Premium attive",
+    "hint": "Prova i comandi, proprio come in Compact Mirror.",
+    "portraitAlt": "Ritratto illustrativo usato per mostrare ingrandimento e illuminazione",
+    "featuresLabel": "Scegli un dettaglio da ingrandire",
+    "features": [
+      {
+        "id": "leftEye",
+        "label": "Occhio sinistro"
+      },
+      {
+        "id": "rightEye",
+        "label": "Occhio destro"
+      },
+      {
+        "id": "bothEyes",
+        "label": "Entrambi gli occhi"
+      },
+      {
+        "id": "nose",
+        "label": "Naso"
+      },
+      {
+        "id": "lips",
+        "label": "Labbra"
+      }
+    ],
+    "zoom": "Ingrandimento",
+    "light": "Luce",
+    "warmth": "Tonalità",
+    "warmthOptions": [
+      {
+        "id": "cool",
+        "label": "Fredda"
+      },
+      {
+        "id": "neutral",
+        "label": "Neutra"
+      },
+      {
+        "id": "warm",
+        "label": "Calda"
+      }
+    ],
+    "on": "Attiva",
+    "off": "Disattiva",
+    "reset": "Reimposta demo",
+    "preview": "ANTEPRIMA COMPACT MIRROR",
+    "focus": "Uno sguardo più da vicino",
+    "full": "Tutto il tuo riflesso",
+    "zoomSuffix": "×",
+    "statusTime": "9:41",
+    "statusIcons": "▮▮▮ ▰",
+    "help": "Tocca lo zoom per cambiare livello. Tienilo premuto per aprire il righello. Usa il mirino per scegliere un dettaglio.",
+    "zoomHint": "Tocca per cambiare zoom. Tieni premuto, poi trascina a sinistra per ingrandire o a destra per ridurre. Le frecce aprono lo zoom di precisione.",
+    "featureLock": "Rilevamento",
+    "unlock": "Sblocca",
+    "preciseZoom": "Ingrandimento di precisione",
+    "lightSettings": "Impostazioni luce",
+    "lightStyle": "Stile luce",
+    "brightness": "Luminosità",
+    "lightBrightness": "Luminosità della luce",
+    "lightWarmth": "Tonalità della luce",
+    "done": "Fine",
+    "close": "Chiudi",
+    "settings": "Impostazioni",
+    "previewLabel": "Anteprima completa della fotocamera",
+    "previewHint": "Trascina l’anteprima in un angolo. Con il focus, usa le frecce.",
+    "modes": [
+      {
+        "id": "halo",
+        "label": "Halo"
+      },
+      {
+        "id": "lightBox",
+        "label": "Light Box"
+      }
+    ],
+    "back": "Indietro",
+    "camera": "Fotocamera",
+    "cameraQuality": "Qualità fotocamera",
+    "resolution": "Risoluzione",
+    "premium": "Compact Mirror Premium",
+    "premiumUnlocked": "Premium sbloccato",
+    "about": "Info",
+    "aboutItems": [
+      "Informazioni su Compact Mirror",
+      "Assistenza",
+      "Privacy",
+      "Valuta su App Store"
+    ],
+    "settingsNote": "Anteprima interattiva del sito. Le impostazioni della fotocamera sono illustrative: nessuna fotocamera o account è collegato.",
+    "resolutions": [
+      {
+        "label": "720p",
+        "detail": "1280 × 720"
+      },
+      {
+        "label": "1080p",
+        "detail": "1920 × 1080"
+      },
+      {
+        "label": "4K",
+        "detail": "3840 × 2160"
+      }
+    ],
+    "resolutionNote": "Una risoluzione più alta conserva più dettagli quando ingrandisci. La qualità dipende dalla fotocamera anteriore; se serve, Compact Mirror usa una risoluzione inferiore. Il 4K può consumare più batteria e scaldare di più."
+  },
+  "ribbon": [
+    "Ingrandimento fino a 5×",
+    "Luce dello schermo regolabile",
+    "Elaborazione sul dispositivo"
+  ],
+  "storyEyebrow": "MENO FATICA. PIÙ PRECISIONE.",
+  "storyHeading": "Pensato per le piccole cose.",
+  "storyIntro": "Pochi strumenti ben pensati, proprio dove servono.",
+  "steps": [
+    {
+      "number": "01",
+      "title": "Parti da te.",
+      "body": "Compact Mirror si apre sul tuo riflesso dalla fotocamera anteriore. Nessuna foto da scattare, nessun rullino da scorrere. Solo un momento per guardarti.",
+      "detail": "Uno specchio a tutto schermo",
+      "feature": "face",
+      "zoom": 1,
+      "light": false
+    },
+    {
+      "number": "02",
+      "title": "Avvicinati al dettaglio.",
+      "body": "Un sopracciglio ribelle. Il bordo dell’eyeliner. Allarga due dita per ingrandire fino a 5× o scegli un livello di zoom.",
+      "detail": "Da 1× a 5×",
+      "feature": "face",
+      "zoom": 3,
+      "light": false,
+      "panel": "zoom"
+    },
+    {
+      "number": "03",
+      "title": "Resta concentrata.",
+      "body": "Seleziona un occhio, entrambi gli occhi, il naso o le labbra. Il rilevamento segue la zona scelta mentre ti muovi, così puoi pensare solo al ritocco.",
+      "detail": "Il tuo dettaglio, sempre in vista",
+      "feature": "lips",
+      "zoom": 2,
+      "light": false
+    },
+    {
+      "number": "04",
+      "title": "Trova la tua luce.",
+      "body": "Dai un po’ di luce al tuo riflesso. Regola l’intensità e passa da tonalità calde a neutre o fredde, secondo il momento.",
+      "detail": "La luce giusta",
+      "feature": "face",
+      "zoom": 1,
+      "light": true,
+      "panel": "lighting"
+    }
+  ],
+  "momentsEyebrow": "UN MOMENTO SOLO PER TE.",
+  "momentsHeading": "Fuori dalla porta.\nDentro la giornata.",
+  "moments": [
+    {
+      "time": "08:45",
+      "title": "Prima della prima riunione.",
+      "body": "Un ultimo controllo, senza lasciare la scrivania.",
+      "image": {
+        "src": "/assets/compact/moment-meeting-v2.webp",
+        "alt": "Illustrazione di una donna che controlla il suo riflesso in Compact Mirror alla scrivania prima di una riunione."
+      }
+    },
+    {
+      "time": "18:30",
+      "title": "Andando a cena.",
+      "body": "Un ritocco veloce. Uno sguardo più da vicino. Pronta.",
+      "image": {
+        "src": "/assets/compact/moment-dinner-v11.webp",
+        "alt": "Illustrazione di una donna che si trucca prima di cena usando Compact Mirror su un supporto per telefono."
+      }
+    },
+    {
+      "time": "22:15",
+      "title": "A fine giornata.",
+      "body": "Un volto familiare, in una luce più morbida.",
+      "image": {
+        "src": "/assets/compact/moment-evening-v2.webp",
+        "alt": "Illustrazione di una donna che controlla il suo riflesso con la luce calda dello schermo di Compact Mirror a fine giornata."
+      }
+    }
+  ],
+  "privacyEyebrow": "IL TUO RIFLESSO RESTA TUO.",
+  "privacyHeading": "Uno specchio.\nNon un rullino.",
+  "privacyBody": "Le immagini della fotocamera e i punti del viso vengono elaborati sul dispositivo. Compact Mirror non li salva né li carica online. Non servono account, microfono o accesso alle foto.",
+  "faqHeading": "Qualche cosa da sapere.",
+  "faqs": [
+    {
+      "question": "In cosa Compact Mirror è diverso dall’app Fotocamera?",
+      "answer": "Compact Mirror è fatto per guardarsi, non per scattare foto. Unisce uno specchio con la fotocamera anteriore, ingrandimento fino a 5×, luce dello schermo regolabile e rilevamento dei tratti del viso."
+    },
+    {
+      "question": "Posso usare Compact Mirror come specchio ingranditore?",
+      "answer": "Sì. Allarga due dita o tocca lo zoom per ingrandire il riflesso. Fino a 3× è gratis; l’acquisto facoltativo Mirror+ sblocca fino a 5×."
+    },
+    {
+      "question": "Quali dettagli posso seguire?",
+      "answer": "Puoi scegliere un occhio, entrambi gli occhi, il naso o le labbra. Il rilevamento funziona meglio con il viso ben visibile e puoi sbloccare la vista in qualsiasi momento."
+    },
+    {
+      "question": "Come funziona la luce?",
+      "answer": "Compact Mirror usa lo schermo per illuminare il viso. Puoi regolare intensità e tonalità, con opzioni calde, neutre e fredde. Ogni nuova sessione della fotocamera parte con la luce spenta."
+    },
+    {
+      "question": "Compact Mirror registra il mio viso?",
+      "answer": "No. Le immagini della fotocamera e i punti del viso vengono elaborati sul dispositivo e Compact Mirror non li salva né li carica online."
+    },
+    {
+      "question": "Dove trovo Compact Mirror?",
+      "answer": "Compact Mirror è disponibile su App Store per iPhone e iPad. La scheda riporta disponibilità e compatibilità aggiornate."
+    }
+  ],
+  "closingEyebrow": "UN PICCOLO SPAZIO PER OGNI GIORNO.",
+  "closingHeading": "Il tuo prossimo piccolo indispensabile.",
+  "closingBody": "Il tuo specchio di ogni giorno su iPhone e iPad.",
+  "closingCta": "Vedi su App Store",
+  "footerLabel": "Altro da ScruffyHipster",
+  "footerLinks": [
+    {
+      "label": "Tutte le app (in inglese)",
+      "href": "/apps/"
+    },
+    {
+      "label": "Lo studio (in inglese)",
+      "href": "/about/"
+    }
+  ],
+  "copyright": "© 2026 Scruffy Hipster Ltd",
+  "seo": {
+    "title": "Specchietto tascabile con luce: Compact Mirror App",
+    "description": "Compact Mirror è l’app gratuita di specchietto tascabile per iPhone e iPad: specchio per il trucco con luce calda o fredda, zoom fino a 5× e rilevamento del viso.",
+    "ogImageAlt": "Compact Mirror. Un po’ più vicino. Un po’ più nitido. Uno specchietto tascabile per iPhone e iPad."
+  }
+}

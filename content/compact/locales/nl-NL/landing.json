@@ -1,0 +1,268 @@
+{
+  "brand": "Compact Mirror",
+  "studio": "door scruffyhipster",
+  "navLabel": "Navigatie Compact Mirror",
+  "skip": "Naar de inhoud",
+  "languageLabel": "Taal",
+  "languageName": "Nederlands",
+  "nav": [
+    {
+      "label": "De details",
+      "href": "#details"
+    },
+    {
+      "label": "Vragen",
+      "href": "#questions"
+    }
+  ],
+  "availability": "App Store",
+  "eyebrow": "Vergrootspiegel met licht voor iPhone en iPad",
+  "headline": [
+    "Iets dichterbij.",
+    "Iets duidelijker."
+  ],
+  "intro": "De laatste blik voordat u vertrekt. Het kleine bijwerken onderweg. Compact Mirror is uw zakspiegel met vergroting en licht dat u zelf instelt.",
+  "primaryCta": "Bekijk in de App Store",
+  "secondaryCta": "Probeer de spiegel",
+  "platform": "Voor iPhone en iPad",
+  "heroNote": "Kleine details. Iets meer zelfvertrouwen.",
+  "demo": {
+    "label": "Interactieve demo van de Compact Mirror-app",
+    "caption": "Nagebouwde app-interface · illustratief portret · Premium-functies actief",
+    "hint": "Probeer de knoppen, net als in Compact Mirror.",
+    "portraitAlt": "Illustratief portret om vergroting en verlichting te laten zien",
+    "featuresLabel": "Kies een detail om te vergroten",
+    "features": [
+      {
+        "id": "leftEye",
+        "label": "Linkeroog"
+      },
+      {
+        "id": "rightEye",
+        "label": "Rechteroog"
+      },
+      {
+        "id": "bothEyes",
+        "label": "Beide ogen"
+      },
+      {
+        "id": "nose",
+        "label": "Neus"
+      },
+      {
+        "id": "lips",
+        "label": "Lippen"
+      }
+    ],
+    "zoom": "Vergroting",
+    "light": "Licht",
+    "warmth": "Kleurtint",
+    "warmthOptions": [
+      {
+        "id": "cool",
+        "label": "Koel"
+      },
+      {
+        "id": "neutral",
+        "label": "Neutraal"
+      },
+      {
+        "id": "warm",
+        "label": "Warm"
+      }
+    ],
+    "on": "Aan",
+    "off": "Uit",
+    "reset": "Demo resetten",
+    "preview": "COMPACT MIRROR VOORVERTONING",
+    "focus": "Een blik van dichtbij",
+    "full": "Uw hele spiegelbeeld",
+    "zoomSuffix": "×",
+    "statusTime": "9:41",
+    "statusIcons": "▮▮▮ ▰",
+    "help": "Tik op de zoom om te wisselen. Houd vast om de liniaal te openen. Kies met de zoeker een detail.",
+    "zoomHint": "Tik om de zoom te wisselen. Houd vast en sleep naar links om in te zoomen of naar rechts om uit te zoomen. Met de pijltjestoetsen opent u de precisiezoom.",
+    "featureLock": "Volgfunctie",
+    "unlock": "Loslaten",
+    "preciseZoom": "Precisievergroting",
+    "lightSettings": "Lichtinstellingen",
+    "lightStyle": "Lichtstijl",
+    "brightness": "Helderheid",
+    "lightBrightness": "Helderheid van het licht",
+    "lightWarmth": "Kleurtint van het licht",
+    "done": "Gereed",
+    "close": "Sluit",
+    "settings": "Instellingen",
+    "previewLabel": "Volledige cameravoorvertoning",
+    "previewHint": "Sleep de voorvertoning naar een hoek. Met focus kan dat ook met de pijltjestoetsen.",
+    "modes": [
+      {
+        "id": "halo",
+        "label": "Halo"
+      },
+      {
+        "id": "lightBox",
+        "label": "Light Box"
+      }
+    ],
+    "back": "Terug",
+    "camera": "Camera",
+    "cameraQuality": "Camerakwaliteit",
+    "resolution": "Resolutie",
+    "premium": "Compact Mirror Premium",
+    "premiumUnlocked": "Premium ontgrendeld",
+    "about": "Info",
+    "aboutItems": [
+      "Over Compact Mirror",
+      "Ondersteuning",
+      "Privacybeleid",
+      "Beoordeel in de App Store"
+    ],
+    "settingsNote": "Interactieve websitevoorvertoning. De camera-instellingen zijn illustratief; er is geen camera of account verbonden.",
+    "resolutions": [
+      {
+        "label": "720p",
+        "detail": "1280 × 720"
+      },
+      {
+        "label": "1080p",
+        "detail": "1920 × 1080"
+      },
+      {
+        "label": "4K",
+        "detail": "3840 × 2160"
+      }
+    ],
+    "resolutionNote": "Een hogere resolutie bewaart meer detail bij het inzoomen. De kwaliteit hangt af van uw frontcamera; Compact Mirror gebruikt zo nodig een lagere resolutie. 4K kan meer batterij verbruiken en meer warmte geven."
+  },
+  "ribbon": [
+    "Tot 5× vergroting",
+    "Instelbaar schermlicht",
+    "Verwerking op het apparaat"
+  ],
+  "storyEyebrow": "MINDER GEDOE. MEER FOCUS.",
+  "storyHeading": "Gemaakt voor de kleine dingen.",
+  "storyIntro": "Een paar doordachte hulpmiddelen, precies waar u ze nodig hebt.",
+  "steps": [
+    {
+      "number": "01",
+      "title": "Begin bij uzelf.",
+      "body": "Compact Mirror opent direct op uw spiegelbeeld via de frontcamera. Geen foto maken, geen fotorol doorzoeken. Gewoon even kijken.",
+      "detail": "Een spiegel op volledig scherm",
+      "feature": "face",
+      "zoom": 1,
+      "light": false
+    },
+    {
+      "number": "02",
+      "title": "Dichter bij het detail.",
+      "body": "Een eigenwijze wenkbrauw. De rand van uw eyeliner. Spreid twee vingers om tot 5× te vergroten of kies een vaste zoomstand.",
+      "detail": "Van 1× tot 5×",
+      "feature": "face",
+      "zoom": 3,
+      "light": false,
+      "panel": "zoom"
+    },
+    {
+      "number": "03",
+      "title": "Houd uw focus.",
+      "body": "Kies één oog, beide ogen, uw neus of lippen. De volgfunctie houdt het gekozen gebied in beeld terwijl u beweegt, zodat u zich op het bijwerken richt.",
+      "detail": "Uw detail altijd in beeld",
+      "feature": "lips",
+      "zoom": 2,
+      "light": false
+    },
+    {
+      "number": "04",
+      "title": "Vind uw licht.",
+      "body": "Geef uw spiegelbeeld wat licht. Pas de helderheid aan en wissel tussen warme, neutrale en koele tinten.",
+      "detail": "Licht dat goed voelt",
+      "feature": "face",
+      "zoom": 1,
+      "light": true,
+      "panel": "lighting"
+    }
+  ],
+  "momentsEyebrow": "EEN MOMENT VOOR UZELF.",
+  "momentsHeading": "De deur uit.\nDe dag in.",
+  "moments": [
+    {
+      "time": "08:45",
+      "title": "Voor de eerste vergadering.",
+      "body": "Nog één keer kijken, zonder van uw bureau op te staan.",
+      "image": {
+        "src": "/assets/compact/moment-meeting-v2.webp",
+        "alt": "Illustratie van een vrouw die voor een vergadering aan haar bureau haar spiegelbeeld in Compact Mirror bekijkt."
+      }
+    },
+    {
+      "time": "18:30",
+      "title": "Op weg naar het diner.",
+      "body": "Snel bijwerken. Van dichtbij kijken. Klaar.",
+      "image": {
+        "src": "/assets/compact/moment-dinner-v11.webp",
+        "alt": "Illustratie van een vrouw die zich voor het diner opmaakt met Compact Mirror op een telefoonstandaard."
+      }
+    },
+    {
+      "time": "22:15",
+      "title": "Aan het eind van de dag.",
+      "body": "Een vertrouwd gezicht, in zachter licht.",
+      "image": {
+        "src": "/assets/compact/moment-evening-v2.webp",
+        "alt": "Illustratie van een vrouw die aan het eind van de dag haar spiegelbeeld bekijkt in het warme schermlicht van Compact Mirror."
+      }
+    }
+  ],
+  "privacyEyebrow": "UW SPIEGELBEELD BLIJFT VAN U.",
+  "privacyHeading": "Een spiegel.\nGeen fotorol.",
+  "privacyBody": "Camerabeelden en gezichtskenmerken worden op uw apparaat verwerkt. Compact Mirror slaat ze niet op en uploadt ze niet. Geen account, microfoon of toegang tot uw fotobibliotheek nodig.",
+  "faqHeading": "Goed om te weten.",
+  "faqs": [
+    {
+      "question": "Wat maakt Compact Mirror anders dan de Camera-app?",
+      "answer": "Compact Mirror is gemaakt om te kijken, niet om foto’s te maken. De app combineert een spiegel via de frontcamera met tot 5× vergroting, instelbaar schermlicht en een volgfunctie voor gezichtskenmerken."
+    },
+    {
+      "question": "Kan ik Compact Mirror als vergrootspiegel gebruiken?",
+      "answer": "Ja. Spreid twee vingers of tik op de zoom om uw spiegelbeeld te vergroten. Tot 3× is gratis; de optionele Mirror+ ontgrendelt tot 5×."
+    },
+    {
+      "question": "Welke details kan ik volgen?",
+      "answer": "U kunt één oog, beide ogen, uw neus of uw lippen kiezen. Volgen werkt het best als uw gezicht goed zichtbaar is, en u kunt de weergave altijd loslaten."
+    },
+    {
+      "question": "Hoe werkt het licht?",
+      "answer": "Compact Mirror verlicht uw gezicht met het scherm. U past de helderheid en kleurtint aan, met warme, neutrale en koele opties. Elke nieuwe camerasessie begint met het licht uit."
+    },
+    {
+      "question": "Neemt Compact Mirror mijn gezicht op?",
+      "answer": "Nee. Camerabeelden en gezichtskenmerken worden op uw apparaat verwerkt en door Compact Mirror niet opgeslagen of geüpload."
+    },
+    {
+      "question": "Waar vind ik Compact Mirror?",
+      "answer": "Compact Mirror staat in de App Store voor iPhone en iPad. Daar vindt u de actuele beschikbaarheid en compatibiliteit."
+    }
+  ],
+  "closingEyebrow": "EEN KLEIN PLEKJE IN UW DAG.",
+  "closingHeading": "Uw volgende kleine onmisbare.",
+  "closingBody": "Uw spiegel voor elke dag op iPhone en iPad.",
+  "closingCta": "Bekijk in de App Store",
+  "footerLabel": "Meer van ScruffyHipster",
+  "footerLinks": [
+    {
+      "label": "Alle apps (Engels)",
+      "href": "/apps/"
+    },
+    {
+      "label": "Over de studio (Engels)",
+      "href": "/about/"
+    }
+  ],
+  "copyright": "© 2026 Scruffy Hipster Ltd",
+  "seo": {
+    "title": "Vergrootspiegel met licht: Compact Mirror Spiegel App",
+    "description": "Compact Mirror is een gratis vergrootspiegel-app met licht voor iPhone en iPad. Make-upspiegel met tot 5× zoom, warm of koel licht en een volgfunctie.",
+    "ogImageAlt": "Compact Mirror. Iets dichterbij. Iets duidelijker. Een vergrootspiegel voor iPhone en iPad."
+  }
+}

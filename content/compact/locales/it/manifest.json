@@ -1,0 +1,15 @@
+{
+  "locale": "it",
+  "languageTag": "it",
+  "ogLocale": "it_IT",
+  "prefix": "/it/compact",
+  "appStoreCountry": "it",
+  "appStoreName": "Specchio: Compact Mirror App",
+  "currency": "EUR",
+  "release": {
+    "translationSourcesComplete": true,
+    "nativeEditorialReview": false,
+    "sourceFactReview": false,
+    "appStoreLocalizationLive": false
+  }
+}

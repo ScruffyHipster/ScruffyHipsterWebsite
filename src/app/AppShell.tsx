@@ -5,6 +5,7 @@ import { siteConfig } from "../content/site";
 import { RouteAnalytics } from "../analytics/RouteAnalytics";
 import { isSmartyColoursPath } from "../analytics/telemetrydeck";
 import { ScrollToTop } from "./ScrollToTop";
+import { isCompactPath } from "../content/compactLocales";
 import {
   appRoutePath,
   BREASTFEEDING_TIMER_PATH,
@@ -32,7 +33,7 @@ export function AppShell() {
     return <div className="site-shell sc-site-shell"><ScrollToTop /><Outlet /></div>;
   }
 
-  if (["/compact", "/apps/chat-with-santa"].includes(location.pathname.replace(/\/+$/, ""))) {
+  if (isCompactPath(location.pathname) || location.pathname.replace(/\/+$/, "") === "/apps/chat-with-santa") {
     return <div className="site-shell"><RouteAnalytics /><ScrollToTop /><Outlet /></div>;
   }
 
