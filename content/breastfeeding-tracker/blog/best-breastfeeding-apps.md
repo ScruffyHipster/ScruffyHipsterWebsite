@@ -5,7 +5,7 @@ description: "Compare six breastfeeding tracker apps for iPhone in the UK: free 
 publishedAt: "2026-07-27"
 published: true
 category: "App comparisons"
-updatedAt: "2026-11-26"
+updatedAt: "2026-12-02"
 excerpt: "Six feeding apps compared for UK iPhone users: what is free, what costs extra, which phones work and how to choose for your family."
 tags: "best breastfeeding apps UK, best breastfeeding tracker app, nursing tracker app, free breastfeeding app, breastfeeding app iPhone, baby feeding app comparison, Apple Watch breastfeeding timer, milk storage, free baby tracker"
 ogImage: "/assets/breastfeeding-apps-comparison-2026.png"
@@ -23,11 +23,11 @@ This guide compares six breastfeeding tracker apps, sometimes called nursing or 
 
 # Quick comparison: free features and UK prices
 
-Prices and requirements checked **5 October 2026**. All six apps are free to download, but a free download can mean either ongoing free tracking or a trial. These are UK iPhone prices; Android and website offers can differ.
+Prices and requirements checked **5 October 2026**; our own app's price was rechecked on **2 December 2026**. All six apps are free to download, but a free download can mean either ongoing free tracking or a trial. These are UK iPhone prices; Android and website offers can differ.
 
 | App | A good fit for | Free access | UK paid options listed |
 | --- | --- | --- | --- |
-| Breastfeeding Tracker & Timer | Feeding and fridge/freezer milk storage | Core tracking and milk storage | Lifetime Unlock: £4.99 once |
+| Breastfeeding Tracker & Timer | Feeding and fridge/freezer milk storage | Core tracking and milk storage | Lifetime Unlock: £12.99 once |
 | Huckleberry | Feeding logs alongside sleep tools | Core tracking and caregiver sync | Plus listings include £10.99 and £64.99; confirm billing period in-app |
 | Nara Baby | Shared care with an ad-free membership | Seven-day trial | Monthly listings: £6.99–£9.99; lifetime: £49.99–£99.99; offer varies |
 | Baby Feed Timer | Feeding timers with wider care logs | Seven-day trial listed | Full Version: £9.99 |
@@ -42,7 +42,7 @@ Breastfeeding Tracker & Timer brings breastfeeds, bottles, pumping and combined 
 
 Milk storage is included free: record individual fridge and freezer portions and see the amount remaining. One-handed timers, last-side history, Live Activities and Apple Watch timers help with recording feeds while your hands are busy. Missed entries can be added or corrected later.
 
-The optional **£4.99 Lifetime Unlock** adds full history, filters, broader feeding insights, the weekly timeline, PDF export, all themes and an ad-free experience. There is no recurring subscription.
+The optional **£12.99 Lifetime Unlock** adds full history, filters, broader feeding insights, the weekly timeline, PDF export, all themes and an ad-free experience. There is no recurring subscription.
 
 **Choose it for:** feeding and stored milk in one place, especially when you want Apple Watch timers and a one-time upgrade.
 
@@ -80,7 +80,7 @@ Baby Tracker covers breastfeeding, bottles, pumping, sleep, nappies and growth. 
 
 **Choose it for:** broad everyday tracking with a free core, particularly if your iPhone cannot run iOS 26.
 
-**Trade-off:** the free app contains ads. Removing them costs £4.99; Plus adds personalised timing cues and an ad-free experience for £5.99 monthly or £49.99 yearly. Those cues are optional, so decide whether you need them before subscribing.
+**Trade-off:** the free app contains ads. Removing them costs £4.99; Plus adds personalised timing cues and an ad-free experience for £5.99 monthly or £49.99 yearly. Those cues are optional, so decide whether you need them before subscribing. See the full [Huckleberry vs Baby Tracker comparison](/breastfeeding-tracker/blog/huckleberry-vs-baby-tracker/).
 
 # [ParentLove: pumping and shared family logs](https://apps.apple.com/gb/app/breastfeeding-baby-tracker/id1038554631)
 
