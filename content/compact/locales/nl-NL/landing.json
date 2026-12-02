@@ -28,7 +28,7 @@
   "heroNote": "Kleine details. Iets meer zelfvertrouwen.",
   "demo": {
     "label": "Interactieve demo van de Compact Mirror-app",
-    "caption": "Nagebouwde app-interface · illustratief portret · Premium-functies actief",
+    "caption": "Nagebouwde app-interface · illustratief portret · Mirror+ actief",
     "hint": "Probeer de knoppen, net als in Compact Mirror.",
     "portraitAlt": "Illustratief portret om vergroting en verlichting te laten zien",
     "featuresLabel": "Kies een detail om te vergroten",
@@ -109,8 +109,8 @@
     "camera": "Camera",
     "cameraQuality": "Camerakwaliteit",
     "resolution": "Resolutie",
-    "premium": "Compact Premium",
-    "premiumUnlocked": "Premium ontgrendeld",
+    "premium": "Mirror+",
+    "premiumUnlocked": "Mirror+ ontgrendeld",
     "about": "Info",
     "aboutItems": [
       "Over Compact Mirror",

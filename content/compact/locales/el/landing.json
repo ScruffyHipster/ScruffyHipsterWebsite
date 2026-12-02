@@ -28,7 +28,7 @@
   "heroNote": "Μικρές λεπτομέρειες. Λίγη περισσότερη σιγουριά.",
   "demo": {
     "label": "Διαδραστική επίδειξη της εφαρμογής Compact Mirror",
-    "caption": "Αναπαράσταση της εφαρμογής · ενδεικτικό πορτρέτο · ενεργές λειτουργίες Premium",
+    "caption": "Αναπαράσταση της εφαρμογής · ενδεικτικό πορτρέτο · ενεργές λειτουργίες Mirror+",
     "hint": "Δοκιμάστε τα χειριστήρια, όπως στο Compact Mirror.",
     "portraitAlt": "Ενδεικτικό πορτρέτο για την επίδειξη της μεγέθυνσης και του φωτισμού",
     "featuresLabel": "Επιλέξτε λεπτομέρεια για μεγέθυνση",
@@ -109,8 +109,8 @@
     "camera": "Κάμερα",
     "cameraQuality": "Ποιότητα κάμερας",
     "resolution": "Ανάλυση",
-    "premium": "Compact Premium",
-    "premiumUnlocked": "Το Premium ξεκλειδώθηκε",
+    "premium": "Mirror+",
+    "premiumUnlocked": "Το Mirror+ ξεκλειδώθηκε",
     "about": "Πληροφορίες",
     "aboutItems": [
       "Σχετικά με το Compact Mirror",

@@ -28,7 +28,7 @@
   "heroNote": "Piccoli dettagli. Un po’ più di sicurezza.",
   "demo": {
     "label": "Demo interattiva dell’app Compact Mirror",
-    "caption": "Ricostruzione dell’interfaccia · ritratto illustrativo · funzioni Premium attive",
+    "caption": "Ricostruzione dell’interfaccia · ritratto illustrativo · funzioni Mirror+ attive",
     "hint": "Prova i comandi, proprio come in Compact Mirror.",
     "portraitAlt": "Ritratto illustrativo usato per mostrare ingrandimento e illuminazione",
     "featuresLabel": "Scegli un dettaglio da ingrandire",
@@ -109,8 +109,8 @@
     "camera": "Fotocamera",
     "cameraQuality": "Qualità fotocamera",
     "resolution": "Risoluzione",
-    "premium": "Compact Premium",
-    "premiumUnlocked": "Premium sbloccato",
+    "premium": "Mirror+",
+    "premiumUnlocked": "Mirror+ sbloccato",
     "about": "Info",
     "aboutItems": [
       "Informazioni su Compact Mirror",
