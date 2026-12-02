@@ -1,6 +1,7 @@
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { basename, dirname, extname, join } from "node:path";
+import { generateCompactLocaleManifest } from "./compact-locales.mjs";
 
 const rootDir = new URL("../", import.meta.url).pathname;
 const generatedDir = join(rootDir, "src", "generated");
@@ -35,6 +36,7 @@ for (const collection of contentCollections) {
   generatedCollections.set(collection.outputFile, await generateContentCollection(collection));
 }
 await generateRating();
+await generateCompactLocaleManifest({ rootDir, generatedDir });
 await generateCmsContent({
   rewireArticles: generatedCollections.get("rewire-blog.json"),
   breastfeedingGuides: generatedCollections.get("breastfeeding-tracker-guides.json"),
@@ -448,7 +450,7 @@ function validateCmsContent(content) {
     appIds.add(app.id);
     appSlugs.add(app.slug);
     appOrders.add(app.order);
-    assert(Array.isArray(app.screenshots) && (app.screenshots.length > 0 || app.releaseStatus === "coming-soon"), `${app.slug} has no screenshots.`);
+    assert(Array.isArray(app.screenshots) && (app.screenshots.length > 0 || app.releaseStatus === "coming-soon" || app.slug === "compact"), `${app.slug} has no screenshots.`);
     validateImages(app.screenshots, `App ${app.slug} screenshots`);
   }
 

@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 const rootDir = new URL("../", import.meta.url).pathname;
 await import("./generate-app-content.mjs");
-const { legacyRedirects, publicRoutes, siteUrl, smartyColourRoutes } = await import("./route-meta.mjs");
+const { legacyRedirects, publicRoutes, siteUrl, smartyColourRoutes, openCompactLocaleRoutes } = await import("./route-meta.mjs");
 const { isIndexableRoute } = await import("./generate-sitemap.mjs");
 const cmsContent = JSON.parse(
   await readFile(join(rootDir, "src", "generated", "cms-content.json"), "utf8")
@@ -28,7 +28,8 @@ const expectedPublishedRouteCount =
   cmsContent.apps.filter((app) => !["breast-feeding-tracker", "rewire"].includes(app.slug)).length +
   cmsContent.privacyPolicies.length +
   cmsContent.standardPages.length +
-  smartyColourRoutes.length;
+  smartyColourRoutes.length +
+  openCompactLocaleRoutes;
 
 assert(
   smartyColourRoutes.length === 97,

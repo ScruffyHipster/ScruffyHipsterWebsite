@@ -1,0 +1,15 @@
+{
+  "locale": "de-DE",
+  "languageTag": "de-DE",
+  "ogLocale": "de_DE",
+  "prefix": "/de/compact",
+  "appStoreCountry": "de",
+  "appStoreName": "Compact Mirror App & Spiegel",
+  "currency": "EUR",
+  "release": {
+    "translationSourcesComplete": true,
+    "nativeEditorialReview": false,
+    "sourceFactReview": false,
+    "appStoreLocalizationLive": false
+  }
+}

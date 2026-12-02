@@ -1,8 +1,10 @@
 {
-  "brand": "compact",
+  "brand": "Compact Mirror",
   "studio": "by scruffyhipster",
-  "navLabel": "Compact navigation",
+  "navLabel": "Compact Mirror navigation",
   "skip": "Skip to content",
+  "languageLabel": "Language",
+  "languageName": "English",
   "nav": [
     {
       "label": "The details",
@@ -14,20 +16,20 @@
     }
   ],
   "availability": "App Store",
-  "eyebrow": "MAKEUP MIRROR APP FOR IPHONE & IPAD",
+  "eyebrow": "Makeup mirror app with light for iPhone & iPad",
   "headline": [
     "A little closer.",
     "A little clearer."
   ],
-  "intro": "The last look before you leave. The smallest touch-up along the way. Meet Compact, your pocket mirror with a closer view and light you can make your own.",
+  "intro": "The last look before you leave. The smallest touch-up along the way. Meet Compact Mirror, your pocket mirror with a closer view and light you can make your own.",
   "primaryCta": "View on the App Store",
   "secondaryCta": "Try the mirror",
   "platform": "Made for iPhone and iPad",
   "heroNote": "Small details. A little more confidence.",
   "demo": {
-    "label": "Interactive Compact app demo",
-    "caption": "App UI recreation · illustrative portrait · Premium features enabled",
-    "hint": "Try the controls. Just like in Compact.",
+    "label": "Interactive Compact Mirror app demo",
+    "caption": "App UI recreation · illustrative portrait · Mirror+ features enabled",
+    "hint": "Try the controls. Just like in Compact Mirror.",
     "portraitAlt": "Illustrative portrait used to demonstrate magnification and lighting",
     "featuresLabel": "Choose a detail to magnify",
     "features": [
@@ -72,7 +74,7 @@
     "on": "On",
     "off": "Off",
     "reset": "Reset demo",
-    "preview": "COMPACT PREVIEW",
+    "preview": "COMPACT MIRROR PREVIEW",
     "focus": "A closer view",
     "full": "Your whole reflection",
     "zoomSuffix": "×",
@@ -107,11 +109,11 @@
     "camera": "Camera",
     "cameraQuality": "Camera Quality",
     "resolution": "Resolution",
-    "premium": "Compact Premium",
-    "premiumUnlocked": "Premium Unlocked",
+    "premium": "Mirror+",
+    "premiumUnlocked": "Mirror+ Unlocked",
     "about": "About",
     "aboutItems": [
-      "About Compact",
+      "About Compact Mirror",
       "Support",
       "Privacy Policy",
       "Rate on the App Store"
@@ -131,7 +133,7 @@
         "detail": "3840 × 2160"
       }
     ],
-    "resolutionNote": "Higher resolution preserves more detail when you zoom. Available quality depends on your front camera; Compact uses a lower resolution when needed. 4K may use more battery and produce more heat."
+    "resolutionNote": "Higher resolution preserves more detail when you zoom. Available quality depends on your front camera; Compact Mirror uses a lower resolution when needed. 4K may use more battery and produce more heat."
   },
   "ribbon": [
     "Up to 5× magnification",
@@ -145,7 +147,7 @@
     {
       "number": "01",
       "title": "Start with you.",
-      "body": "Open Compact to your front-camera reflection. No photo to take. No camera roll to scroll through. Just a moment to check in.",
+      "body": "Open Compact Mirror to your front-camera reflection. No photo to take. No camera roll to scroll through. Just a moment to check in.",
       "detail": "A full-screen mirror",
       "feature": "face",
       "zoom": 1,
@@ -190,7 +192,7 @@
       "body": "One last check, without leaving your desk.",
       "image": {
         "src": "/assets/compact/moment-meeting-v2.webp",
-        "alt": "Illustration of a woman checking her reflection in Compact at her desk before a meeting."
+        "alt": "Illustration of a woman checking her reflection in Compact Mirror at her desk before a meeting."
       }
     },
     {
@@ -199,7 +201,7 @@
       "body": "A quick touch-up. A closer look. Ready.",
       "image": {
         "src": "/assets/compact/moment-dinner-v11.webp",
-        "alt": "Illustration of a woman applying makeup while using Compact on a phone stand before dinner."
+        "alt": "Illustration of a woman applying makeup while using Compact Mirror on a phone stand before dinner."
       }
     },
     {
@@ -208,18 +210,22 @@
       "body": "A familiar face, in a softer light.",
       "image": {
         "src": "/assets/compact/moment-evening-v2.webp",
-        "alt": "Illustration of a woman checking her reflection with Compact’s warm screen light at the end of the day."
+        "alt": "Illustration of a woman checking her reflection with Compact Mirror’s warm screen light at the end of the day."
       }
     }
   ],
   "privacyEyebrow": "YOUR REFLECTION STAYS YOURS.",
   "privacyHeading": "A mirror.\nNot a camera roll.",
-  "privacyBody": "Camera images and facial landmarks are processed on your device. Compact does not save or upload them. No account, microphone or photo-library access is needed.",
+  "privacyBody": "Camera images and facial landmarks are processed on your device. Compact Mirror does not save or upload them. No account, microphone or photo-library access is needed.",
   "faqHeading": "A few things to know.",
   "faqs": [
     {
-      "question": "What makes Compact different from the Camera app?",
-      "answer": "Compact is designed for looking, rather than taking a photo. It combines a front-camera mirror with up to 5× magnification, adjustable screen lighting and facial-feature lock."
+      "question": "What makes Compact Mirror different from the Camera app?",
+      "answer": "Compact Mirror is designed for looking, rather than taking a photo. It combines a front-camera mirror with up to 5× magnification, adjustable screen lighting and facial-feature lock."
+    },
+    {
+      "question": "Can I use Compact Mirror as a magnifying mirror?",
+      "answer": "Yes. Pinch or tap the zoom to magnify your reflection. Up to 3× is free, and the optional Mirror+ upgrade unlocks up to 5×."
     },
     {
       "question": "Which details can I follow?",
@@ -227,15 +233,15 @@
     },
     {
       "question": "How does the light work?",
-      "answer": "Compact uses the screen to light your face. You can change its intensity and warmth, with warm, neutral and cool options. Each fresh camera session starts with the light off."
+      "answer": "Compact Mirror uses the screen to light your face. You can change its intensity and warmth, with warm, neutral and cool options. Each fresh camera session starts with the light off."
     },
     {
-      "question": "Does Compact record my face?",
-      "answer": "No. Camera images and facial landmarks are processed on your device and are not saved or uploaded by Compact."
+      "question": "Does Compact Mirror record my face?",
+      "answer": "No. Camera images and facial landmarks are processed on your device and are not saved or uploaded by Compact Mirror."
     },
     {
-      "question": "Where can I get Compact?",
-      "answer": "Visit Compact on the App Store for iPhone and iPad. The listing has the latest availability and device compatibility details."
+      "question": "Where can I get Compact Mirror?",
+      "answer": "Visit Compact Mirror on the App Store for iPhone and iPad. The listing has the latest availability and device compatibility details."
     }
   ],
   "closingEyebrow": "A SMALL SPACE FOR YOUR EVERYDAY.",

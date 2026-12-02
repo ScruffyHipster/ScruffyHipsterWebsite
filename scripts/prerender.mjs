@@ -105,7 +105,9 @@ function renderPage(baseHtml, path, render) {
     /<meta\b[^>]*\bname="apple-itunes-app"[^>]*>/i
   )?.[0];
   const icons = [...(helmetContext.helmet?.link.toString().matchAll(/<link\b[^>]*\brel="(?:icon|apple-touch-icon)"[^>]*>/gi) || [])].map(match => match[0]);
-  const headExtras = [banner, ...icons].filter(Boolean).join("\n    ");
+  // hreflang alternates are SEO tags, so Helmet places them in the priority group.
+  const alternates = [...(helmetContext.helmet?.priority.toString().matchAll(/<link\b[^>]*\brel="alternate"[^>]*\bhreflang="[^"]+"[^>]*>/gi) || [])].map(match => match[0]);
+  const headExtras = [banner, ...icons, ...alternates].filter(Boolean).join("\n    ");
   return headExtras ? html.replace("</head>", `    ${headExtras}\n  </head>`) : html;
 }
 

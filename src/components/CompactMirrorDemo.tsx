@@ -6,9 +6,9 @@ type Feature = "leftEye" | "rightEye" | "bothEyes" | "nose" | "lips";
 type Panel = "features" | "zoom" | "lighting" | "settings" | "quality" | "resolution" | null;
 type Corner = "bottom-right" | "bottom-left" | "top-right" | "top-left";
 export type MirrorScene = { feature: string; zoom: number; light: boolean; panel?: string };
-const copy = content.demo;
+export type CompactDemoCopy = typeof content.demo;
 const clamp = (value: number) => Math.max(1, Math.min(5, Math.round(value * 100) / 100));
-const zoomLabel = (value: number) => `${Number(value.toFixed(2))}${copy.zoomSuffix}`;
+const zoomLabel = (value: number, suffix: string) => `${Number(value.toFixed(2))}${suffix}`;
 const targets: Record<Feature, [number, number]> = { leftEye: [.34, .37], rightEye: [.64, .37], bothEyes: [.49, .37], nose: [.49, .47], lips: [.49, .56] };
 
 function Icon({ name }: { name: string }) {
@@ -33,7 +33,7 @@ function Icon({ name }: { name: string }) {
   return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths}</svg>;
 }
 
-export function CompactMirrorDemo({ scene, interactive = true }: { scene?: MirrorScene; interactive?: boolean }) {
+export function CompactMirrorDemo({ scene, interactive = true, copy = content.demo }: { scene?: MirrorScene; interactive?: boolean; copy?: CompactDemoCopy }) {
   const [feature, setFeature] = useState<Feature | null>(null);
   const [zoom, setZoom] = useState(1);
   const [light, setLight] = useState(false);
@@ -82,7 +82,7 @@ export function CompactMirrorDemo({ scene, interactive = true }: { scene?: Mirro
   const cameraHeight = isBox ? size.height / 2 - 67 : size.height;
   const focusX = .5 + (point[0] - .5) * Math.max(1, cameraHeight * 2 / 3 / cameraWidth);
   const focusY = .5 + (point[1] - .5) * Math.max(1, cameraWidth * 1.5 / cameraHeight);
-  const label = zoomLabel(zoom);
+  const label = zoomLabel(zoom, copy.zoomSuffix);
   const sheetClose = panel === "lighting" ? copy.done : copy.close;
   const style = { "--native-scale": size.scale, "--native-height": `${size.height}px`, "--mirror-zoom": zoom, "--focus-x": `${focusX * 100}%`, "--focus-y": `${focusY * 100}%`, "--light-rgb": rgb, "--mirror-pan-x": `${pan.x}px`, "--mirror-pan-y": `${pan.y}px` } as CSSProperties;
 
@@ -198,7 +198,7 @@ export function CompactMirrorDemo({ scene, interactive = true }: { scene?: Mirro
       {locked && <button type="button" className={`cm-native-preview${previewDrag ? " cm-preview-dragging" : ""}`} style={previewStyle} aria-label={copy.previewLabel} title={copy.previewHint} onPointerDown={(event) => { event.currentTarget.setPointerCapture(event.pointerId); previewStart.current = { x: event.clientX, y: event.clientY, centerX: previewCenter.x, centerY: previewCenter.y }; }} onPointerMove={movePreview} onPointerUp={finishPreview} onPointerCancel={() => { previewStart.current = null; setPreviewDrag(null); }} onKeyDown={(event) => { if (event.key.startsWith("Arrow")) { event.preventDefault(); setCorner(`${event.key === "ArrowUp" ? "top" : event.key === "ArrowDown" ? "bottom" : corner.split("-")[0]}-${event.key === "ArrowLeft" ? "left" : event.key === "ArrowRight" ? "right" : corner.split("-")[1]}` as Corner); } }}><img src="/assets/compact/portrait.webp" alt="" draggable={false}/><span className="cm-native-reticle" style={{ left: `${point[0] * 100}%`, top: `${point[1] * 100}%`, width: `${100 / zoom}%`, height: `${100 / zoom}%` }}/></button>}
       <div className="cm-native-controls" onKeyDown={(event) => { if (event.key === "Escape") setPanel(null); }}>
         {featuresOpen && <div className="cm-native-features" role="group" aria-label={copy.featuresLabel}>{copy.features.map((item) => <button type="button" className="cm-native-glass" key={item.id} aria-label={item.label} title={item.label} aria-pressed={feature === item.id} onClick={() => choose(item.id as Feature)}><Icon name={item.id}/></button>)}</div>}
-        {zoomOpen && <div className="cm-native-ruler-panel cm-native-glass"><div className="cm-native-ruler" ref={ruler} role="slider" tabIndex={0} aria-label={copy.preciseZoom} aria-valuemin={1} aria-valuemax={5} aria-valuenow={zoom} aria-valuetext={label} onPointerDown={(event) => { event.currentTarget.setPointerCapture(event.pointerId); rulerDrag.current = { x: event.clientX, zoom }; }} onPointerMove={moveRuler} onPointerUp={() => { rulerDrag.current = null; }} onPointerCancel={() => { rulerDrag.current = null; }} onKeyDown={(event) => { const amount = ["ArrowUp", "ArrowRight"].includes(event.key) ? .1 : ["ArrowDown", "ArrowLeft"].includes(event.key) ? -.1 : 0; if (amount || ["Home", "End"].includes(event.key)) { event.preventDefault(); setZoom(event.key === "Home" ? 1 : event.key === "End" ? 5 : clamp(zoom + amount)); } }}><div aria-hidden="true">{Array.from({ length: 41 }, (_, i) => { const value = (i + 10) / 10; const distance = (value - zoom) * 120; const radius = 136; if (Math.abs(distance) > radius * 1.45) return null; const softness = Math.min(1, Math.max(0, (Math.abs(distance) / radius - .58) / .42)); return <span className={`cm-native-tick${i % 10 === 0 ? " cm-whole-tick" : ""}`} key={i} style={{ left: `${50 + Math.sin(distance / radius) * 46}%`, opacity: (value <= zoom ? 1 : .32) * (1 - softness * .85), filter: `blur(${softness * 2.5}px)` }}>{i % 10 === 0 && <span>{zoomLabel(value)}</span>}</span>; })}</div></div><div className="cm-native-pointer" aria-hidden="true"/><div className="cm-native-ruler-footer"><output>{label}</output><button type="button" onClick={() => setPanel(null)}>{copy.done}</button></div></div>}
+        {zoomOpen && <div className="cm-native-ruler-panel cm-native-glass"><div className="cm-native-ruler" ref={ruler} role="slider" tabIndex={0} aria-label={copy.preciseZoom} aria-valuemin={1} aria-valuemax={5} aria-valuenow={zoom} aria-valuetext={label} onPointerDown={(event) => { event.currentTarget.setPointerCapture(event.pointerId); rulerDrag.current = { x: event.clientX, zoom }; }} onPointerMove={moveRuler} onPointerUp={() => { rulerDrag.current = null; }} onPointerCancel={() => { rulerDrag.current = null; }} onKeyDown={(event) => { const amount = ["ArrowUp", "ArrowRight"].includes(event.key) ? .1 : ["ArrowDown", "ArrowLeft"].includes(event.key) ? -.1 : 0; if (amount || ["Home", "End"].includes(event.key)) { event.preventDefault(); setZoom(event.key === "Home" ? 1 : event.key === "End" ? 5 : clamp(zoom + amount)); } }}><div aria-hidden="true">{Array.from({ length: 41 }, (_, i) => { const value = (i + 10) / 10; const distance = (value - zoom) * 120; const radius = 136; if (Math.abs(distance) > radius * 1.45) return null; const softness = Math.min(1, Math.max(0, (Math.abs(distance) / radius - .58) / .42)); return <span className={`cm-native-tick${i % 10 === 0 ? " cm-whole-tick" : ""}`} key={i} style={{ left: `${50 + Math.sin(distance / radius) * 46}%`, opacity: (value <= zoom ? 1 : .32) * (1 - softness * .85), filter: `blur(${softness * 2.5}px)` }}>{i % 10 === 0 && <span>{zoomLabel(value, copy.zoomSuffix)}</span>}</span>; })}</div></div><div className="cm-native-pointer" aria-hidden="true"/><div className="cm-native-ruler-footer"><output>{label}</output><button type="button" onClick={() => setPanel(null)}>{copy.done}</button></div></div>}
         <div className="cm-native-button-row">
           <button type="button" className="cm-native-glass" aria-label={copy.light} title={copy.light} aria-pressed={light} onClick={toggleLight}><Icon name="sun"/></button>
           {light && <button type="button" className="cm-native-glass" aria-label={copy.lightSettings} title={copy.lightSettings} onClick={() => openPanel("lighting")}><Icon name="sliders"/></button>}
