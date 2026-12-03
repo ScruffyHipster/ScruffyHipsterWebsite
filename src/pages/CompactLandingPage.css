@@ -152,3 +152,5 @@
 .cm-language:focus-visible { outline:2px solid var(--cm-blue); outline-offset:2px; }
 .cm-footer-language { display:none; }
 @media(max-width:760px) { .cm-header .cm-wordmark { font-size:21px; letter-spacing:-1px; } .cm-header .cm-language { display:none; } .cm-footer-language { display:block; } }
+/* Let the hero note grow to fit long translated words. */
+.cm-floating-note { min-width:min-content; }
