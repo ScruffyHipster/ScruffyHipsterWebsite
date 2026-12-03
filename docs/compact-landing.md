@@ -47,3 +47,9 @@ The three Out the door cards now use original generated lifestyle photos: `publi
 Images were made with the built-in image-generation tool, then encoded as 720 × 720 WebP assets (approximately 110 KB combined). Lazy loading and intrinsic dimensions limit loading cost and layout shift. These are illustrative app-in-use scenes, not physical device screenshots. The exact prompts and original generation paths are recorded in `docs/compact-moment-images.json`.
 
 On 8 October 2026, a new dinner image was generated with built-in imagegen using a simpler pose: one visible hand applies blush while the phone rests upright on a dressing-table stand. The caption now says “A quick touch-up. A closer look. Ready.” and the alternative text describes the new scene. The asset is saved as `moment-dinner-v11.webp`; earlier versions are retained. The full generation prompt and source are recorded in the image log above.
+
+## Localized pages published without native review (3 December 2026)
+
+The German, French, Spanish, Italian, Dutch, Polish and Greek pages were published at the owner's request before a native speaker had read them. Each manifest records this as `nativeReviewWaivedOn`, and `nativeEditorialReview` stays `false`. After a native review, set `nativeEditorialReview` to `true` and remove the waiver. To take a page down, remove the waiver.
+
+`sourceFactReview` covers product claims checked against the app source: free zoom to 3×, 5× with Mirror+, the light starting off, and the five face targets. `appStoreLocalizationLive` was checked against App Store version 1.1.5.

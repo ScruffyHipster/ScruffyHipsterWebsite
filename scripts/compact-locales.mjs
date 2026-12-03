@@ -12,6 +12,10 @@ export const compactReleaseGates = [
   "sourceFactReview",
   "appStoreLocalizationLive"
 ];
+// The owner can publish a locale before a native speaker has read it. The waiver is
+// dated and leaves nativeEditorialReview false, so the outstanding review stays visible.
+const isReleased = (release) => compactReleaseGates.every((gate) =>
+  release[gate] === true || (gate === "nativeEditorialReview" && Boolean(release.nativeReviewWaivedOn)));
 // Values that identify assets, anchors or demo state rather than copy.
 const invariantKeys = new Set([
   "id", "href", "src", "number", "feature", "panel", "time",
@@ -39,6 +43,10 @@ export async function generateCompactLocaleManifest({ rootDir, generatedDir }) {
     for (const gate of compactReleaseGates) {
       assert(typeof manifest.release[gate] === "boolean", `${locale}.${gate} must be boolean.`);
     }
+    assert(
+      manifest.release.nativeReviewWaivedOn === undefined || /^\d{4}-\d{2}-\d{2}$/.test(manifest.release.nativeReviewWaivedOn),
+      `${locale}.nativeReviewWaivedOn must be a YYYY-MM-DD date.`
+    );
     assertShape(english, content, locale);
     for (const key of ["title", "description", "ogImageAlt"]) {
       assert(typeof content.seo?.[key] === "string" && content.seo[key].trim(), `${locale}.seo.${key} is required.`);
@@ -46,7 +54,7 @@ export async function generateCompactLocaleManifest({ rootDir, generatedDir }) {
     assert(content.brand === english.brand, `${locale}: the brand name must stay "${english.brand}".`);
     locales.push({
       ...manifest,
-      enabled: compactReleaseGates.every((gate) => manifest.release[gate] === true),
+      enabled: isReleased(manifest.release),
       content
     });
   }

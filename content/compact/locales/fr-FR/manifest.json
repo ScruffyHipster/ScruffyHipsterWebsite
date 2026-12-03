@@ -9,7 +9,8 @@
   "release": {
     "translationSourcesComplete": true,
     "nativeEditorialReview": false,
-    "sourceFactReview": false,
-    "appStoreLocalizationLive": false
+    "sourceFactReview": true,
+    "appStoreLocalizationLive": true,
+    "nativeReviewWaivedOn": "2026-12-03"
   }
 }
