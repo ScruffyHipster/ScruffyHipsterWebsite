@@ -140,7 +140,7 @@ assert(
   "The workshops page must link directly to the small-business workflow setup."
 );
 assert(
-  businessHtml.includes("£900 including VAT") && workshopHtml.includes("£900 including VAT"),
+  businessHtml.includes("£750 including VAT") && workshopHtml.includes("£750 including VAT"),
   "The small-business workflow setup must show its VAT-inclusive price on both entry points."
 );
 const session = cmsContent.pages["ai-workshops"].workshops.items.find((item) => item.showForSmallBusiness);

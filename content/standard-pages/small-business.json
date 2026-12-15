@@ -4,7 +4,7 @@
   "title": "Small business support",
   "seo": {
     "title": "AI and App Setup for UK Small Businesses | Scruffyhipster",
-    "description": "Set up one recurring business task for £900 including VAT, or book advice for £234 including VAT. One-to-one UK help with quotes, bookings and enquiries.",
+    "description": "Set up one recurring business task for £750 including VAT, or book advice for £195 including VAT. One-to-one UK help with quotes, bookings and enquiries.",
     "ogImage": "/og-default.png"
   },
   "sections": [
@@ -30,7 +30,7 @@
       "type": "cta",
       "id": "workflow-setup",
       "eyebrow": "Hands-on setup · Four hours, one-to-one",
-      "heading": "Set up one workflow for £900 including VAT",
+      "heading": "Set up one workflow for £750 including VAT",
       "body": "Bring one job you do the same way most weeks. We’ll connect the tools it needs, set when it runs and test it together using a real example. Once it’s running, it can prepare the work in the background and leave anything going to a customer for you to approve. No coding needed.",
       "links": [
         {
@@ -63,7 +63,7 @@
       "type": "cta",
       "id": "power-hour",
       "eyebrow": "Advice · 60 minutes, one-to-one",
-      "heading": "AI power hour · £234 including VAT",
+      "heading": "AI power hour · £195 including VAT",
       "body": "Not sure what’s worth automating? We’ll look at one task, decide whether AI or a simpler tool can help, and I’ll send you written notes on what to try. Setup isn’t included, and you don’t need to book this first.",
       "links": [
         {

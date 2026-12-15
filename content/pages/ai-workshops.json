@@ -3,7 +3,7 @@
   "route": "/ai",
   "seo": {
     "title": "Build an iOS App with AI: 1:1 Workshops | Scruffyhipster",
-    "description": "Get one-to-one help with AI coding for £234 including VAT, or build an iOS prototype in a four-hour £750 workshop. Team workshops are also available.",
+    "description": "Get one-to-one help with AI coding for £195 including VAT, or build an iOS prototype in a four-hour £750 workshop. Team workshops are also available.",
     "keywords": [
       "how to build an app with AI",
       "build an iOS app with AI",
@@ -23,7 +23,7 @@
     "proofPoints": [
       "Live sessions on your project",
       "Taught by an experienced iOS engineer",
-      "One-to-one power hour: £234 including VAT"
+      "One-to-one power hour: £195 including VAT"
     ],
     "cta": {
       "label": "Book a workshop",
@@ -93,7 +93,7 @@
         "showForSmallBusiness": true,
         "label": "One problem",
         "heading": "AI power hour",
-        "price": "£234 including VAT",
+        "price": "£195 including VAT",
         "meta": "60 minutes, one-to-one",
         "body": "Bring a task that takes up too much of your day, a prompt that keeps going wrong or a question about which tool to pay for. We’ll work through it on your screen.",
         "includes": [
@@ -130,7 +130,7 @@
       }
     ],
     "businessSetupLink": {
-      "label": "Looking for the assistant setup? See small-business workflows (£900 including VAT)",
+      "label": "Looking for the assistant setup? See small-business workflows (£750 including VAT)",
       "url": "/small-business/#workflow-setup"
     }
   },
