@@ -1,7 +1,6 @@
 import { Navigate, useParams } from "react-router-dom";
 import { privacyPoliciesBySlug } from "../content/privacyPolicies";
 import { Seo } from "../components/Seo";
-import { Reveal } from "../components/Reveal";
 import { breadcrumbJsonLd, organizationJsonLd } from "../seo/jsonld";
 import { getSiteUrl } from "../seo/metadata";
 import { canonicalUrl } from "../seo/canonical";
@@ -42,22 +41,20 @@ export function PrivacyPolicyPage() {
       />
       <section className="section-block section-pad">
         <div className="container narrow-container">
-          <Reveal>
-            <article className="policy-article">
-              {policy.slug === BREASTFEEDING_TRACKER_PRIVACY_SLUG ? (
-                <TrackerLanguageSelector kind="privacy" />
-              ) : null}
-              <p className="eyebrow">{labels.eyebrow}</p>
-              <h1>{policy.appName}</h1>
-              <p className="policy-updated">
-                <strong>{labels.lastUpdatedLabel}</strong> {policy.lastUpdated}
-              </p>
-              <div
-                className="policy-content"
-                dangerouslySetInnerHTML={{ __html: policy.htmlContent }}
-              />
-            </article>
-          </Reveal>
+          <article className="policy-article">
+            {policy.slug === BREASTFEEDING_TRACKER_PRIVACY_SLUG ? (
+              <TrackerLanguageSelector kind="privacy" />
+            ) : null}
+            <p className="eyebrow">{labels.eyebrow}</p>
+            <h1>{policy.appName}</h1>
+            <p className="policy-updated">
+              <strong>{labels.lastUpdatedLabel}</strong> {policy.lastUpdated}
+            </p>
+            <div
+              className="policy-content"
+              dangerouslySetInnerHTML={{ __html: policy.htmlContent }}
+            />
+          </article>
         </div>
       </section>
     </>

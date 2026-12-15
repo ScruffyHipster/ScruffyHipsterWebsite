@@ -1,0 +1,114 @@
+/* Shared type and controls for standalone sites. Each product owns its palette and illustrations. */
+.site-shell :is(.rw-site, .cm-page, .santa-page, .bft-site) {
+  font-family: var(--studio-sans);
+  letter-spacing: -.015em;
+}
+.site-shell :is(.cm-hero, .rw-hero-copy, .rw-blog-hero, .rw-article-header, .bft-site) h1 {
+  font-family: var(--studio-sans);
+  font-weight: 785;
+  letter-spacing: -.065em;
+  text-wrap: balance;
+}
+.site-shell .bft-site h1 em {
+  font: italic 400 1em/1.06 Georgia, serif;
+  letter-spacing: -.05em;
+}
+.site-shell :is(.cm-page, .rw-site) h2 {
+  font-weight: 735;
+  letter-spacing: -.053em;
+  text-wrap: balance;
+}
+.site-shell :is(.cm-intro, .rw-lead, .santa-intro) {
+  font-size: clamp(1.05rem, 1.4vw, 1.18rem);
+  letter-spacing: -.018em;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.site-shell :is(.rw-site, .cm-page, .santa-page, .bft-site) :is(.rw-eyebrow, .cm-eyebrow, .santa-eyebrow, .bft-eyebrow) {
+  font: 600 .72rem/1.5 ui-monospace, Menlo, monospace;
+  letter-spacing: .085em;
+  text-transform: uppercase;
+}
+.santa-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 1.6rem;
+  height: 3px;
+  margin-right: .7rem;
+  vertical-align: middle;
+  background: var(--santa-red);
+}
+.site-shell :is(.rw-nav nav, .cm-nav nav, .bft-site .bft-nav-links) a {
+  font-family: var(--studio-sans);
+  font-weight: 600;
+  letter-spacing: -.015em;
+  text-transform: none;
+}
+.site-shell :is(.rw-button, .cm-button, .santa-store-link, .bft-site .bft-button) {
+  font-family: var(--studio-sans);
+  border-radius: 99px;
+  text-transform: none;
+  font-weight: 660;
+  letter-spacing: -.015em;
+  gap: .85rem;
+}
+.site-shell .bft-button:not(:focus-visible) { outline: none; }
+.site-shell .bft-site .bft-button:not(.bft-button-small),
+.site-shell :is(.cm-button, .rw-button:not(.rw-button-small), .santa-store-link) { font-size: .98rem; }
+.site-shell .bft-site .bft-button-small { font-size: .86rem; }
+.site-shell .cm-page .cm-nav-cta { background: var(--cm-blue); color: white; gap: .85rem; }
+.site-shell .cm-nav-cta:hover { text-decoration: underline; }
+.site-shell :is(.cm-nav, .rw-nav, .bft-nav-links) a:hover { text-underline-offset: .3em; }
+@media (min-width: 960px) {
+  .site-shell :is(.rw-nav nav, .cm-nav nav, .bft-site .bft-nav-links) a { font-size: .93rem; }
+  .site-shell .cm-hero { padding-block: 3.8rem; min-height: auto; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .site-shell .santa-store-link { transition: background .2s, transform .2s; }
+  .site-shell .santa-store-link:hover { transform: translateY(-2px); }
+}
+
+/* Subtle paper texture behind artwork, clear of interactive controls. */
+.cm-demo::before, .santa-screenshots::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 -3%;
+  pointer-events: none;
+  background: radial-gradient(currentColor 1px, transparent 1.3px) center / 19px 19px;
+  opacity: .14;
+  mask-image: radial-gradient(ellipse closest-side, black 52%, transparent);
+}
+.site-shell :is(.rw-credit, .santa-studio, .cm-footer .cm-wordmark small, .bft-site .bft-footer-bottom a) {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  font: 630 .87rem/1.25 var(--studio-sans);
+  letter-spacing: -.025em;
+  text-transform: none;
+}
+.site-shell :is(.rw-credit, .santa-studio, .cm-footer, .bft-site) .studio-mark {
+  flex: none;
+  width: 1.9rem;
+  height: 1.9rem;
+}
+
+/* Leave the drawing canvas, timer and calculator controls in their native styles. */
+.site-shell .sc-page :is(.sc-nav, .hero__sub, .sc-footer, .sc-promise p, .sc-pack__meta, .trust, .sc-btn:not(.sc-btn--kid)) {
+  font-family: var(--studio-sans);
+  letter-spacing: -.015em;
+}
+.site-shell .sc-page .hero__title { text-wrap: balance; letter-spacing: -.035em; }
+.site-shell .sc-page .hero__sub { line-height: 1.5; text-wrap: pretty; }
+.site-shell .bfw-content, .site-shell .bfw-footer {
+  --bfw-sans: var(--studio-sans);
+  --bfw-rounded: var(--studio-sans);
+  font-family: var(--studio-sans);
+}
+.site-shell .milk-page.mp :is(main, footer) {
+  --text-title-rounded: 750 1.9rem/1.12 var(--studio-sans);
+  --text-title3-rounded-bold: 700 1.3rem/1.2 var(--studio-sans);
+  --text-body: 400 1.06rem/1.5 var(--studio-sans);
+  --text-body-semibold: 650 1.06rem/1.4 var(--studio-sans);
+}
+.site-shell :is(.bfw-heading, .milk-page.mp main h2) { letter-spacing: -.045em; }

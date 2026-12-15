@@ -69,7 +69,6 @@ export function RewireLandingPage() {
         <div className="rw-hero-copy">
           <h1>
             <span className="rw-eyebrow">
-              <span className="rw-status-dot" />
               {rewireContent.hero.eyebrow}
             </span>{" "}
             {rewireContent.hero.heading}

@@ -1,79 +1,60 @@
+import { Link } from "react-router-dom";
 import { Seo } from "../components/Seo";
-import { Reveal } from "../components/Reveal";
+import { Arrow } from "../features/studio/StudioHeader";
+import { StudioIntro } from "../features/studio/StudioIntro";
 import { organizationJsonLd, websiteJsonLd } from "../seo/jsonld";
-import { aboutPageContent } from "../content/pages";
+import { aboutPageContent as content, homePageContent } from "../content/pages";
 import { siteConfig } from "../content/site";
 
 export function AboutPage() {
+  const { intro, principles, contact } = content;
   return (
     <>
-      <Seo
-        path={aboutPageContent.route}
-        meta={aboutPageContent.seo}
-        jsonLd={[organizationJsonLd(), websiteJsonLd()]}
-      />
+      <Seo path={content.route} meta={content.seo} jsonLd={[organizationJsonLd(), websiteJsonLd()]} />
 
-      <section className="section-block page-hero">
-        <div className="container about-grid">
-          <Reveal>
-            <div className="glass-panel">
-              <p className="eyebrow">{aboutPageContent.intro.eyebrow}</p>
-              <h1 className="about-title">{aboutPageContent.intro.heading}</h1>
-              {aboutPageContent.intro.paragraphs.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
-              <ul className="feature-list">
-                {aboutPageContent.intro.features.map((feature) => (
-                  <li key={feature}>{feature}</li>
-                ))}
-              </ul>
-            </div>
-          </Reveal>
-          <Reveal delayMs={100}>
-            <div className="trust-grid">
-              {aboutPageContent.principles.map((principle) => (
-                <div className="trust-card" key={principle.eyebrow}>
-                  <p className="trust-label">{principle.eyebrow}</p>
-                  <h2>{principle.heading}</h2>
-                  <p>{principle.body}</p>
-                </div>
-              ))}
-            </div>
-          </Reveal>
+      <StudioIntro content={intro} scene="about">
+        <a className="studio-button" href="#contact">{homePageContent.navigation.contact}<Arrow /></a>
+        <Link className="studio-button studio-outline" to="/apps/">{homePageContent.ship.proof.linkLabel}<Arrow /></Link>
+      </StudioIntro>
+      <ul className="container studio-highlights">
+        {intro.features.map((feature) => <li key={feature}>{feature}</li>)}
+      </ul>
+
+      <section className="home-section home-ship">
+        <div className="container studio-principles">
+          {principles.map((principle) => (
+            <article className="home-section-head" key={principle.eyebrow}>
+              <p className="eyebrow">{principle.eyebrow}</p>
+              <h2>{principle.heading}</h2>
+              <p>{principle.body}</p>
+            </article>
+          ))}
         </div>
       </section>
 
-      <section id="contact" className="section-block section-pad">
-        <div className="container contact-grid">
-          <Reveal className="section-head">
-            <p className="eyebrow">{aboutPageContent.contact.eyebrow}</p>
-            <h2>{aboutPageContent.contact.heading}</h2>
-            <p>{aboutPageContent.contact.body}</p>
-          </Reveal>
-          <Reveal delayMs={100}>
-            <form
-              className="contact-form"
-              action={`mailto:${siteConfig.helloEmail}`}
-              method="post"
-              encType="text/plain"
-            >
-              <label>
-                <span>{aboutPageContent.contact.nameLabel}</span>
-                <input name="name" type="text" autoComplete="name" required />
-              </label>
-              <label>
-                <span>{aboutPageContent.contact.emailLabel}</span>
-                <input name="email" type="email" autoComplete="email" required />
-              </label>
-              <label>
-                <span>{aboutPageContent.contact.messageLabel}</span>
-                <textarea name="message" rows={6} required />
-              </label>
-              <button className="btn btn-primary" type="submit">
-                {aboutPageContent.contact.buttonLabel}
-              </button>
-            </form>
-          </Reveal>
+      <section id="contact" className="home-section home-contact">
+        <div className="container studio-split">
+          <div className="home-section-head">
+            <p className="eyebrow">{contact.eyebrow}</p>
+            <h2>{contact.heading}</h2>
+            <p>{contact.body}</p>
+            <a className="studio-link" href={`mailto:${siteConfig.helloEmail}`}>{siteConfig.helloEmail}<Arrow /></a>
+          </div>
+          <form className="contact-form" action={`mailto:${siteConfig.helloEmail}`} method="post" encType="text/plain">
+            <label>
+              <span>{contact.nameLabel}</span>
+              <input name="name" type="text" autoComplete="name" required />
+            </label>
+            <label>
+              <span>{contact.emailLabel}</span>
+              <input name="email" type="email" autoComplete="email" required />
+            </label>
+            <label>
+              <span>{contact.messageLabel}</span>
+              <textarea name="message" rows={5} required />
+            </label>
+            <button className="studio-button" type="submit">{contact.buttonLabel}<Arrow /></button>
+          </form>
         </div>
       </section>
     </>

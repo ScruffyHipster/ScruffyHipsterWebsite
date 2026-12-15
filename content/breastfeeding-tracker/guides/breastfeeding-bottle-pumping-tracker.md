@@ -4,7 +4,7 @@ metaTitle: "Breastfeeding, Bottle and Pumping Tracker"
 description: "Keep breastfeeding, bottles, pumping and combined feeds in one iPhone history, with Apple Watch timers and a Milk Stash for the fridge and freezer."
 publishedAt: "2026-08-11"
 published: true
-excerpt: "How breastfeeds, bottles, pumping sessions and combined feeds fit into one calm feeding record."
+excerpt: "Record a breastfeed and bottle top-up together, time a pumping session and check your Milk Stash."
 tags: "breastfeeding and bottle feeding tracker, pumping and breastfeeding tracker, combination feeding tracker, combi feeding tracker"
 ogImage: "/assets/breastfeeding-tracker-og.png"
 ---

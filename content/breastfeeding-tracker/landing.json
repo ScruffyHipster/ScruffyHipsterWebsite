@@ -70,14 +70,14 @@
     "storeNote": "Free to start. Optional one-time Lifetime Unlock.",
     "imageAlt": "Breastfeeding Tracker home screen with the last feed and one-tap left and right controls.",
     "noteTop": {
-      "label": "The last side?",
-      "value": "Already remembered."
+      "label": "Which side was last?",
+      "value": "Just check the timer."
     },
     "noteBottom": {
       "label": "One hand free?",
       "value": "That’s all you need."
     },
-    "caption": "I made this app alongside my wife during our own newborn days."
+    "caption": "My wife and I made this app when our baby was a newborn."
   },
   "proof": {
     "ariaLabel": "Designed for everyday feeding",
@@ -97,9 +97,9 @@
     ]
   },
   "howItWorks": {
-    "eyebrow": "All the ways you feed",
-    "heading": "Every kind of feed,\ntogether.",
-    "body": "Record breastfeeding, bottles and pumping in one timeline. When a breastfeed ends with a bottle top-up, save both parts as one combined feed.",
+    "eyebrow": "Breastfeeding, bottles and pumping",
+    "heading": "One timeline for\nevery feed.",
+    "body": "Start a timer, log a bottle or record how much you pumped. If you breastfeed and then offer a bottle, save both parts together as one feed.",
     "steps": [
       {
         "step": "01",
@@ -143,11 +143,11 @@
     "imageCaption": "The whole day, at a glance."
   },
   "historyFeature": {
-    "eyebrow": "Perspective, gently",
-    "heading": "See how your feeding\ndays unfold.",
+    "eyebrow": "History and insights",
+    "heading": "Look back over\nthe day.",
     "paragraphs": [
-      "A little distance can make the days feel clearer. See the patterns in the feeds and sleep you’ve recorded, with simple timelines and thoughtful summaries.",
-      "There’s no score to chase. Just your feeding story, there when you want to look back."
+      "When did the last feed finish? How long was that nap? Scroll back through your timeline to check.",
+      "For a longer view, the summaries show patterns in the feeds and sleep you’ve recorded."
     ],
     "cta": "Explore Lifetime Unlock",
     "url": "#lifetime-unlock",
@@ -157,8 +157,8 @@
     ]
   },
   "privacy": {
-    "eyebrow": "One-time Lifetime Unlock",
-    "heading": "Keep the full\nfeeding picture.",
+    "eyebrow": "One-off purchase",
+    "heading": "What’s included\nin Lifetime Unlock?",
     "body": "Start tracking for free, without creating an app account. Lifetime Unlock adds full history and filters, feeding and sleep insights, Smart reminders, widget controls, PDF export and all themes. It also removes ads, with a single purchase and no subscription.",
     "links": [
       {
@@ -187,9 +187,9 @@
     ]
   },
   "faqSection": {
-    "eyebrow": "A few good questions",
-    "heading": "A few good\nquestions.",
-    "body": "Everything else you might like to know."
+    "eyebrow": "Using the app",
+    "heading": "Common\nquestions.",
+    "body": "Find out what’s free, how to correct a feed and what you can share."
   },
   "finalCta": {
     "eyebrow": "One less thing on your mind",
@@ -230,7 +230,7 @@
     },
     {
       "question": "Do I need to create an account?",
-      "answer": "No app account is required. Open the app and start tracking."
+      "answer": "No. You can start tracking as soon as you open the app."
     },
     {
       "question": "Can I share my feeding history?",
@@ -283,54 +283,54 @@
     ]
   },
   "everyday": {
-    "eyebrow": "Designed around newborn life",
-    "heading": "Beautifully simple.\nEven at 3am.",
-    "body": "One hand free. Half asleep. Phone just out of reach. Thoughtful details for the moments you can’t plan.",
+    "eyebrow": "Night feeds",
+    "heading": "Easy to use,\neven at 3am.",
+    "body": "When you’re half asleep and the baby’s already feeding, you need a timer you can start with one hand.",
     "items": [
       {
-        "title": "A touch. A glance. Back to them.",
-        "body": "Start with one tap. Live Activities and widgets keep feeding details close, without opening the app.",
+        "title": "Check the timer at a glance",
+        "body": "Start with one tap. Live Activities and widgets show the details of your feed without reopening the app.",
         "icon": "glance"
       },
       {
-        "title": "Always within reach.",
-        "body": "Start and stop timers from Apple Watch, even offline. Your feeds sync when your devices reconnect.",
+        "title": "Start from your wrist",
+        "body": "Start and stop a timer on Apple Watch, even when your iPhone is out of reach. Your feeds sync when the devices reconnect.",
         "icon": "watch"
       },
       {
-        "title": "Room for real life.",
-        "body": "Missed the start? Adjust the time or add a feed later. Your record can catch up when you do.",
+        "title": "Missed the start?",
+        "body": "Move the start time back while the timer is running, or add the whole feed later.",
         "icon": "timer"
       }
     ]
   },
   "beyondFeeds": {
-    "eyebrow": "Beyond the feed",
-    "heading": "Sleep, milk and\nreminders, too.",
-    "body": "The rest of the day sits alongside your feeds, so there’s one place to check when you’re half awake.",
+    "eyebrow": "Between feeds",
+    "heading": "Naps, milk and\nreminders.",
+    "body": "Check when your baby last slept, how much milk you’ve stored or when you set your next reminder.",
     "items": [
       {
-        "title": "Sleep, without the guesswork.",
-        "body": "Start a sleep timer on your iPhone or Apple Watch, or add a nap afterwards. Each sleep shows when it started, when it ended and how long it lasted.",
+        "title": "Record a nap",
+        "body": "Time sleep on iPhone or Apple Watch, or log a nap afterwards. Each entry shows the start time, end time and duration.",
         "screen": "sleep-light",
         "imageAlt": "The Sleep tab showing a sleep in progress, today’s total sleep and naps, and recent sleeps."
       },
       {
-        "title": "Your Milk Stash, sorted.",
-        "body": "Add pumped milk to the fridge or freezer, then use a portion in a bottle or move it to the freezer. Portions that need attention are easy to spot.",
+        "title": "Check your Milk Stash",
+        "body": "Record milk in the fridge or freezer. When you use a portion in a bottle or move it from the fridge to the freezer, update your stash.",
         "screen": "milk-light",
         "imageAlt": "The Milk Stash showing milk in the fridge and freezer, with a log of milk pumped, added and used in bottles."
       },
       {
-        "title": "A nudge, when you want one.",
-        "body": "Set feeding, pumping and sleep reminders at an interval you choose, for free. Smart reminders, included with Lifetime Unlock, follow your own recorded routine.",
+        "title": "Set your own reminders",
+        "body": "Free reminders for feeding, pumping and sleep run at intervals you choose. With Lifetime Unlock, Smart reminders follow the routine you’ve recorded.",
         "screen": "reminders-light",
         "imageAlt": "Reminder setup with feeding, pumping and sleep reminders, plus milk storage reminders."
       }
     ]
   },
   "footer": {
-    "body": "Made by a small independent studio, around real family life.",
+    "body": "Made by an independent studio, with help from our own family.",
     "studioLabel": "Meet ScruffyHipster",
     "navigationLabel": "More from Kit",
     "copyright": "Kit · Breastfeeding Tracker & Timer. Made with care by ScruffyHipster.",
@@ -360,35 +360,35 @@
       "alt": "A mother in a blue shirt holding her newborn in a sunlit home."
     },
     "platforms": "For iPhone, iPad & Apple Watch",
-    "benefitNote": "Breastfeeding, bottles, pumping. All part of your story.",
+    "benefitNote": "For bottles, you can record expressed milk, formula or a mix of both.",
     "timerAlt": "The active breastfeeding timer in the app’s dark appearance.",
     "historyAlt": "Recent breastfeeding, bottle and pumping entries in a single feeding history.",
     "insightsNote": "Insights and full history are included with the one-time Lifetime Unlock. Summaries reflect your records, not a feeding or sleep assessment.",
     "screens": {
-      "eyebrow": "Considered in every detail",
+      "eyebrow": "Light and dark modes",
       "heading": "Clear by day.\nComfortable after dark.",
-      "body": "Switch between light and dark appearances as your day changes. Use the app across iPhone, iPad and Apple Watch.",
+      "body": "Try both views below to see how the timer and feeding history look on iPhone and iPad.",
       "switcherLabel": "Preview the app’s appearance",
       "lightLabel": "Light",
       "darkLabel": "Dark",
-      "phoneCaption": "A little calm in your hand.",
-      "tabletCaption": "A little more room to look back.",
+      "phoneCaption": "Your timer on iPhone.",
+      "tabletCaption": "Your feeding history on iPad.",
       "phoneAlt": "Breastfeeding Tracker home screen",
       "tabletAlt": "Feeding history on iPad",
       "note": "Light and dark appearances shown. All themes are included with Lifetime Unlock."
     },
     "founder": {
-      "eyebrow": "From our family to yours",
-      "heading": "Born in the\nnewborn days.",
-      "body": "I made this app alongside my wife while she was breastfeeding. As our feeding days grew to include bottles and pumping, the app grew with us.",
-      "closing": "I keep improving the app to make everyday tracking easier when you have your hands full.",
+      "eyebrow": "Our story",
+      "heading": "It started with\na feed timer.",
+      "body": "I built the first version with my wife while she was breastfeeding. When we started using bottles and pumping too, we wanted to see all those feeds in one place.",
+      "closing": "I still work on the app, especially the little things that help when you’ve got a baby in one arm and a phone in the other.",
       "linkLabel": "Read our story",
       "linkUrl": "/breastfeeding-tracker/blog/breastfeeding-didnt-go-to-plan/"
     },
     "finalCta": {
-      "eyebrow": "A small thing, beautifully considered",
-      "heading": "Keep your next feed\neasy to remember.",
-      "body": "Start with one hand. Pick up where you left off on iPhone, iPad or Apple Watch.",
+      "eyebrow": "Breastfeeding Tracker & Timer",
+      "heading": "Ready for the\nnext feed?",
+      "body": "Check which side you used last and start the next timer on iPhone, iPad or Apple Watch.",
       "label": "Download on the App Store",
       "note": "Free to download · No subscription · iOS 26 or later"
     }

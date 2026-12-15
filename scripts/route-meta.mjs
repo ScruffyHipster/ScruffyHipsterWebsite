@@ -495,6 +495,22 @@ const routes = [
       webPageJsonLd(pages.about.route, pages.about.seo)
     ]
   },
+  {
+    path: pages["ai-workshops"].route,
+    ...pages["ai-workshops"].seo,
+    jsonLd: [
+      organizationJsonLd,
+      webPageJsonLd(pages["ai-workshops"].route, pages["ai-workshops"].seo)
+    ]
+  },
+  {
+    path: pages["ai-playbook-sent"].route,
+    ...pages["ai-playbook-sent"].seo,
+    jsonLd: [
+      organizationJsonLd,
+      webPageJsonLd(pages["ai-playbook-sent"].route, pages["ai-playbook-sent"].seo)
+    ]
+  },
   ...apps
     .filter((app) => !["breast-feeding-tracker", "rewire", "compact"].includes(app.slug))
     .map((app) => {

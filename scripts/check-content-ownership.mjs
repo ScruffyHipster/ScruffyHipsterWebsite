@@ -16,6 +16,7 @@ const visibleAttributes = new Set(["alt", "aria-label", "placeholder", "title"])
 const templateFiles = [
   ...(await findTsxFiles(join(srcDir, "pages"))),
   ...(await findTsxFiles(join(srcDir, "components"))),
+  ...(await findTsxFiles(join(srcDir, "features"))),
   join(srcDir, "app", "AppShell.tsx")
 ];
 const violations = [];

@@ -1,4 +1,5 @@
-import type { CSSProperties } from "react";
+import { AppArtwork } from "../features/studio/AppArtwork";
+import { Arrow } from "../features/studio/StudioHeader";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { apps, appsBySlug } from "../content/apps";
 import { Seo } from "../components/Seo";
@@ -44,57 +45,42 @@ export function AppDetailPage() {
         ]}
       />
 
-      <section className="section-block app-hero">
-        <div className="container app-hero-grid">
-          <Reveal>
-            <div
-              className="app-hero-card"
-              style={
-                {
-                  "--accent-from": app.accent.from,
-                  "--accent-via": app.accent.via,
-                  "--accent-to": app.accent.to
-                } as CSSProperties
-              }
-            >
-              <img className="app-hero-icon" src={app.icon} alt={app.iconAlt} />
-              <div>
-                <p className="eyebrow">{app.platformLabel ?? labels.defaultPlatformLabel}</p>
-                <h1>{app.heroTitle}</h1>
-                <p className="lead">{app.tagline}</p>
-                <div className="hero-actions">
-                  {storeLinkMissing ? (
-                    <button className="btn btn-disabled" type="button" disabled aria-disabled="true">
-                      {labels.storeComingSoon}
-                    </button>
-                  ) : (
-                    <a className="btn btn-primary" href={app.appStoreUrl} target="_blank" rel="noopener noreferrer">
-                      {labels.viewOnStore}
-                    </a>
-                  )}
-                  <a className="btn btn-secondary" href="#features">
-                    {labels.seeFeatures}
-                  </a>
-                  {app.pressKit ? (
-                    <a className="btn btn-secondary" href={app.pressKit.url} download>
-                      {app.pressKit.label}
-                    </a>
-                  ) : null}
-                </div>
-                {app.pressKit ? <p className="inline-note">{app.pressKit.description}</p> : null}
-                {app.privacySlug ? (
-                  <p className="inline-link-row">
-                    <Link to={canonicalPath(`/privacy/${app.privacySlug}`)}>
-                      {labels.readPrivacy}
-                    </Link>
-                  </p>
-                ) : (
-                  <p className="inline-note">{labels.privacyComingSoon}</p>
-                )}
-              </div>
-            </div>
-          </Reveal>
+      <section className="container studio-hero studio-product">
+        <div>
+          <p className="eyebrow">{app.platformLabel ?? labels.defaultPlatformLabel}</p>
+          <h1 className="studio-title">{app.heroTitle}</h1>
+          <p className="studio-lead">{app.tagline}</p>
+          <div className="studio-actions">
+            {storeLinkMissing ? (
+              <button className="studio-button" type="button" disabled aria-disabled="true">
+                {labels.storeComingSoon}
+              </button>
+            ) : (
+              <a className="studio-button" href={app.appStoreUrl} target="_blank" rel="noopener noreferrer">
+                {labels.viewOnStore}<Arrow />
+              </a>
+            )}
+            <a className="studio-button studio-outline" href="#features">
+              {labels.seeFeatures}<Arrow down />
+            </a>
+            {app.pressKit ? (
+              <a className="studio-button studio-outline" href={app.pressKit.url} download>
+                {app.pressKit.label}
+              </a>
+            ) : null}
+          </div>
+          {app.pressKit ? <p className="inline-note">{app.pressKit.description}</p> : null}
+          {app.privacySlug ? (
+            <p className="inline-link-row">
+              <Link to={canonicalPath(`/privacy/${app.privacySlug}`)}>
+                {labels.readPrivacy}
+              </Link>
+            </p>
+          ) : (
+            <p className="inline-note">{labels.privacyComingSoon}</p>
+          )}
         </div>
+        <AppArtwork app={app} priority />
       </section>
 
       <section id="features" className="section-block section-pad">
@@ -124,15 +110,13 @@ export function AppDetailPage() {
               <p className="eyebrow">{app.seoContent.eyebrow ?? labels.detailEyebrow}</p>
               <h2>{app.seoContent.heading}</h2>
             </Reveal>
-            <div className="about-grid">
-              <Reveal>
-                <article className="glass-panel">
-                  {app.seoContent.paragraphs.map((paragraph) => (
-                    <p key={paragraph}>{paragraph}</p>
-                  ))}
-                </article>
-              </Reveal>
-            </div>
+            <Reveal>
+              <article className="glass-panel">
+                {app.seoContent.paragraphs.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+              </article>
+            </Reveal>
           </div>
         </section>
       ) : null}
@@ -145,14 +129,12 @@ export function AppDetailPage() {
               <h2>{app.faqHeading ?? labels.faqHeading}</h2>
               {app.faqIntro ? <p>{app.faqIntro}</p> : null}
             </Reveal>
-            <div className="feature-grid">
-              {app.faqs.map((item, index) => (
-                <Reveal key={item.question} delayMs={Math.min(index * 65, 240)}>
-                  <article className="feature-card">
-                    <h3>{item.question}</h3>
-                    <p>{item.answer}</p>
-                  </article>
-                </Reveal>
+            <div className="studio-list studio-faq">
+              {app.faqs.map((item) => (
+                <details key={item.question}>
+                  <summary>{item.question}</summary>
+                  <p>{item.answer}</p>
+                </details>
               ))}
             </div>
           </div>
@@ -160,7 +142,12 @@ export function AppDetailPage() {
       ) : null}
 
       <div className="container">
-        <ScreenshotGallery screenshots={app.screenshots} title={siteConfig.shared.screenshotHeading} />
+        <ScreenshotGallery
+          key={app.id}
+          screenshots={app.screenshots}
+          title={siteConfig.shared.screenshotHeading}
+          closeLabel={siteConfig.shared.closeScreenshot}
+        />
       </div>
 
       <section className="section-block section-pad">

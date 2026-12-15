@@ -4,7 +4,7 @@ metaTitle: "How to Block Apps on iPhone (2026): Step-by-Step Guide"
 description: "Block apps on iPhone step by step with Screen Time App Limits, Downtime or a Face ID lock, and stop yourself overriding the block."
 publishedAt: "2026-07-10"
 updatedAt: "2026-11-26"
-excerpt: "The direct way to block apps on iPhone, plus when a dedicated app blocker is useful."
+excerpt: "Set a daily app limit, schedule downtime or block distractions for a single task."
 tags: "how to block apps on iPhone, block apps on iPhone, can you block apps on iPhone, block app iPhone, app blocker"
 published: true
 ogImage: "/assets/rewire/app-store/rewire-icon.jpg"

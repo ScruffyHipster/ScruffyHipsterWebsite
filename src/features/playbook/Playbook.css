@@ -1,0 +1,72 @@
+.playbook-card:hover {
+  transform: none;
+}
+
+.playbook-form {
+  margin-top: 1.4rem;
+  padding-top: 1.3rem;
+  border-top: 1px solid var(--line);
+}
+
+.playbook-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.playbook-form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.playbook-form input {
+  flex: 1 1 13rem;
+  min-width: 0;
+  min-height: 2.85rem;
+  padding: 0 0.9rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  /* Addresses are typed as given, not in the site's lowercase style. */
+  text-transform: none;
+}
+
+.playbook-form input:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+
+.playbook-form .studio-button {
+  flex: 0 0 auto;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  /* Buttons do not inherit the site's lowercase style on their own. */
+  text-transform: inherit;
+}
+
+.playbook-note {
+  margin: 0.8rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.playbook-note a {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.playbook-sent {
+  padding-bottom: 4.5rem;
+}
+
+@media (max-width: 760px) {
+  .playbook-form .studio-button {
+    flex: 1 1 100%;
+  }
+}

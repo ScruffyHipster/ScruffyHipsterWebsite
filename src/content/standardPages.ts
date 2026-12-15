@@ -4,6 +4,7 @@ import type { SeoMeta } from "./types";
 export type StandardPageSection =
   | {
       type: "hero";
+      illustration?: "mail" | "workshop" | "about";
       eyebrow?: string;
       heading: string;
       body?: string;

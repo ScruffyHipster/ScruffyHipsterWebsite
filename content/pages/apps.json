@@ -3,7 +3,7 @@
   "route": "/apps",
   "seo": {
     "title": "Apps | Scruffyhipster",
-    "description": "Practical Apple platform apps from Scruffyhipster for focus, recovery, habits, and everyday systems.",
+    "description": "Explore Scruffyhipster apps for iPhone, iPad, Apple Watch and Mac, from a boxing timer and an app blocker to colouring pages for children.",
     "keywords": [
       "Scruffyhipster apps",
       "Apple productivity apps",
@@ -13,38 +13,33 @@
     "ogImage": "/og-default.png"
   },
   "hero": {
-    "eyebrow": "Apps",
-    "heading": "Practical apps for focus, recovery, and everyday systems.",
-    "body": "Small tools with clear jobs. Built for Apple platforms. Designed to reduce noise, add useful friction, and support habits without turning life into a dashboard."
+    "eyebrow": "Independent apps",
+    "heading": "My apps.",
+    "body": "These are my own apps, built for iPhone, iPad, Apple Watch and Mac. Pick one to see how it works."
   },
   "groups": [
     {
-      "label": "Focus and attention",
+      "label": "Featured apps",
       "appIds": [
-        "rewire"
-      ]
-    },
-    {
-      "label": "Recovery and rhythm",
-      "appIds": [
-        "wren",
-        "standing-desk-timer"
-      ]
-    },
-    {
-      "label": "Care and everyday systems",
-      "appIds": [
-        "surge-tracker",
         "breast-feeding-tracker",
-        "gro-guardian",
+        "smarty-colours",
         "compact"
       ]
     },
     {
-      "label": "Seasonal experiments",
+      "label": "More on the App Store",
       "appIds": [
-        "smarty-colours",
+        "rewire",
+        "wren",
         "chat-with-santa"
+      ]
+    },
+    {
+      "label": "Everyday tools",
+      "appIds": [
+        "standing-desk-timer",
+        "gro-guardian",
+        "surge-tracker"
       ]
     }
   ]

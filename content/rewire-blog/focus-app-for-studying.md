@@ -3,7 +3,7 @@ title: "Focus App for Studying"
 description: "Choose a study focus app that blocks the right distractions, starts quickly, and keeps privacy and friction simple."
 publishedAt: "2026-07-10"
 updatedAt: ""
-excerpt: "What to look for in a study focus app when your phone is the thing pulling you out of the work."
+excerpt: "Block distractions during revision while keeping your notes, course pages and other study tools within reach."
 tags: "focus app, studying, app blocker"
 published: true
 ogImage: "/assets/rewire/app-store/rewire-icon.jpg"

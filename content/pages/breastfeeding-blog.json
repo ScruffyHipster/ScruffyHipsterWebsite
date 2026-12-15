@@ -14,7 +14,7 @@
   },
   "collection": {
     "name": "Breastfeeding Tracker Blog",
-    "description": "Personal stories, practical lessons and carefully sourced writing for when feeding does not follow the original plan."
+    "description": "Personal stories and practical guides to breastfeeding, expressing, bottle feeding and sleep in the early months."
   },
   "breadcrumbs": {
     "tracker": "Breastfeeding Tracker",
@@ -23,8 +23,8 @@
   "hero": {
     "backLabel": "Back to Breastfeeding Tracker",
     "eyebrow": "From one parent to another",
-    "heading": "Finding your feet, together.",
-    "body": "Honest stories, practical lessons and carefully sourced reading for the feeding days that don’t follow the plan."
+    "heading": "Feeding doesn’t always go to plan.",
+    "body": "Our family’s stories and practical guides to breastfeeding, expressing, bottle feeding and sleep in the early months."
   },
   "disclosureLabel": "Read our editorial & affiliate disclosure",
   "disclosurePrefix": "Scruffy Hipster makes Breastfeeding Tracker & Timer. Articles distinguish personal experience, sourced guidance and product comparisons. Some posts may contain commercial links.",
@@ -33,7 +33,7 @@
   "recentHeading": "Recent articles",
   "metaSeparator": "·",
   "readingTimeSuffix": "min read",
-  "readLabel": "Read the story →",
+  "readLabel": "Read article →",
   "articleTemplate": {
     "backLabel": "Back to the blog",
     "tocHeading": "On this page",

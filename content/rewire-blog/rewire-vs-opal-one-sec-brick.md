@@ -4,7 +4,7 @@ metaTitle: "Opal vs Brick vs one sec vs Rewire: iPhone Blockers (2026)"
 description: "Opal vs Brick, plus one sec and Rewire: compare focus routines, a physical unlock key, habit interventions and intentional pauses for blocking apps on iPhone."
 publishedAt: "2026-09-26"
 updatedAt: "2026-11-26"
-excerpt: "Four approaches to distraction. Where Rewire shines, what the alternatives do well, and how to choose for your habits."
+excerpt: "Compare focus sessions, reminders and a physical blocker to see which approach fits the way you use your iPhone."
 tags: "Opal vs Brick, Brick vs Opal, app blocker for iPhone, Rewire vs Opal, Rewire vs one sec, Rewire vs Brick, best app blockers"
 published: true
 ogImage: "/assets/rewire/app-store/rewire-icon.jpg"

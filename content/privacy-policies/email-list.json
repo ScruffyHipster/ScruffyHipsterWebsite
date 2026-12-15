@@ -1,0 +1,14 @@
+{
+  "slug": "email-list",
+  "order": 10,
+  "published": true,
+  "appName": "Email List",
+  "title": "Email List Privacy Notice",
+  "lastUpdated": "December 14, 2026",
+  "htmlContent": "<p>This notice explains what happens to your email address when you sign up for the Scruffyhipster email list, for example to get the iOS app with AI playbook.</p>\n<h2>Who We Are</h2>\n<p>The email list is run by Scruffy Hipster Ltd., a company based in the United Kingdom. We are the data controller. You can reach us at <a href=\"mailto:hello@scruffyhipster.com\">hello@scruffyhipster.com</a>.</p>\n<h2>What We Collect</h2>\n<p>We collect the email address you type into the sign-up form. The form sends it straight to our email provider. This website does not store it.</p>\n<p>Our email provider also records when you signed up, whether you confirmed your address, and whether you open or click the emails we send.</p>\n<h2>Why We Use It</h2>\n<p>We use your email address to send you the playbook you asked for, and occasional emails about building apps with AI and our workshops.</p>\n<p>Our lawful basis is your consent. You give it when you submit the form and confirm your address in the first email.</p>\n<h2>Who Handles It</h2>\n<p>Emails are sent through <a href=\"https://kit.com/\">Kit</a>, which acts as our data processor. Kit is based in the United States, so your email address is stored there under the terms of Kit’s data processing agreement.</p>\n<p>We do not sell your email address, share it with anyone else, or use it for advertising.</p>\n<h2>How Long We Keep It</h2>\n<p>We keep your email address until you unsubscribe. Every email has an unsubscribe link, and it works straight away.</p>\n<p>If you want your record deleted completely, email us and we will remove it within 30 days.</p>\n<h2>Your Rights</h2>\n<p>You can withdraw your consent at any time by unsubscribing. You can also ask us for a copy of the data we hold about you, or ask us to correct or delete it.</p>\n<p>If you are unhappy with how we have handled your data, you can complain to the <a href=\"https://ico.org.uk/make-a-complaint/\">UK Information Commissioner’s Office</a>.</p>\n<h2>Changes to This Notice</h2>\n<p>We will update this page when our data practices change. The date above shows the latest revision.</p>\n<p>© 2026 Scruffy Hipster Ltd. All rights reserved.</p>\n",
+  "seo": {
+    "title": "Email List Privacy Notice | Scruffyhipster",
+    "description": "How Scruffyhipster handles your email address when you sign up for the AI playbook and the email list, and how to unsubscribe.",
+    "ogImage": "/og-default.png"
+  }
+}

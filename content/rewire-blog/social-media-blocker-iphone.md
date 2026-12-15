@@ -4,7 +4,7 @@ metaTitle: "Social Media Blocker for iPhone: Block Apps and Websites"
 description: "How to block social media on iPhone: block the apps and their websites with Screen Time or an app blocker, at set times or all day."
 publishedAt: "2026-07-10"
 updatedAt: "2026-11-26"
-excerpt: "How to block social media apps and websites on iPhone when quick checks keep expanding."
+excerpt: "How to block a social app and its website together while keeping the rest of your iPhone useful."
 tags: "social media blocker iPhone, block social media on iPhone, how to block social media on iPhone, app to block social media iPhone"
 published: true
 ogImage: "/assets/rewire/app-store/rewire-icon.jpg"

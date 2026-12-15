@@ -145,14 +145,6 @@
   align-items: center;
   gap: 10px;
 }
-.rw-status-dot {
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #759345;
-  flex-shrink: 0;
-}
 .rw-hero {
   display: grid;
   grid-template-columns: 1.08fr 1fr;

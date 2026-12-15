@@ -1,0 +1,232 @@
+{
+  "published": true,
+  "route": "/ai",
+  "seo": {
+    "title": "Build an iOS App with AI: 1:1 Workshops | Scruffyhipster",
+    "description": "Get one-to-one help with AI coding for £195 or build a working iOS prototype in a four-hour workshop for £750. Team workshops are also available.",
+    "keywords": [
+      "how to build an app with AI",
+      "build an iOS app with AI",
+      "build an iPhone app with AI",
+      "AI app building workshop",
+      "AI coding workshop",
+      "AI training for developers"
+    ],
+    "ogImage": "/og-default.png"
+  },
+  "hero": {
+    "eyebrow": "Hands-on AI workshops",
+    "heading": "Build an iOS app with AI.",
+    "paragraphs": [
+      "Bring an app idea or a project you’ve started. We’ll work together in Xcode, and I’ll show you how to test what the AI writes."
+    ],
+    "proofPoints": [
+      "Live sessions on your project",
+      "Taught by an experienced iOS engineer",
+      "One-to-one sessions from just £195"
+    ],
+    "cta": {
+      "label": "Book a workshop",
+      "url": "#contact"
+    },
+    "secondaryCta": {
+      "label": "Compare sessions",
+      "url": "#workshops"
+    }
+  },
+  "guide": {
+    "eyebrow": "My process",
+    "heading": "From app idea to TestFlight.",
+    "body": "Here’s how I use AI to build an iOS app, from sketching the first screen to sharing a build with testers.",
+    "steps": [
+      {
+        "heading": "Plan",
+        "body": "Choose one task the app should help someone finish. Sketch the screens they’ll use and write down how you’ll know it works."
+      },
+      {
+        "heading": "Set up",
+        "body": "Give the agent instructions for your project, including how to build the app in Xcode and run tests in the simulator."
+      },
+      {
+        "heading": "Build",
+        "body": "Ask for one small change at a time. Read the code, try the feature and fix any problems before moving on."
+      },
+      {
+        "heading": "Test",
+        "body": "Try the app on a real iPhone. Check how it handles permissions and purchases, and look for slow or unresponsive screens."
+      },
+      {
+        "heading": "Ship",
+        "body": "Set up code signing, upload a build to TestFlight and invite testers. Use their feedback to decide what to fix before App Review."
+      }
+    ]
+  },
+  "playbook": {
+    "eyebrow": "Free playbook",
+    "heading": "Build your first iOS app with AI.",
+    "body": "This 12-page PDF walks you through the five steps above. It includes the templates, checklists and prompts I use to get from an idea to a TestFlight build.",
+    "contentsLabel": "What’s inside",
+    "contents": [
+      "A one-page app plan template",
+      "The Mac and Xcode setup checklist",
+      "Prompts for planning, coding and reviewing changes",
+      "Five common mistakes that hold up a first release",
+      "A TestFlight release checklist"
+    ],
+    "form": {
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "button": "Send me the playbook",
+      "note": "I’ll email you the playbook and occasional notes on building apps with AI. You can unsubscribe at any time.",
+      "privacyLink": {
+        "label": "Read the email list privacy notice",
+        "url": "/privacy/email-list/"
+      }
+    }
+  },
+  "workshops": {
+    "eyebrow": "Workshops",
+    "heading": "Which session fits?",
+    "body": "Bring a question to the power hour, spend half a day building a prototype or assistant, or book a workshop for your team.",
+    "items": [
+      {
+        "showForSmallBusiness": true,
+        "label": "One problem",
+        "heading": "AI power hour",
+        "price": "£195",
+        "meta": "60 minutes, one-to-one",
+        "body": "Bring a task that takes up too much of your day, a prompt that keeps going wrong or a question about which tool to pay for. We’ll work through it on your screen.",
+        "includes": [
+          "Live help with your own project",
+          "A way to plan tasks and write prompts you can reuse",
+          "Written notes and next steps after the call"
+        ]
+      },
+      {
+        "label": "Hands-on",
+        "heading": "Build an iOS prototype",
+        "price": "£750",
+        "meta": "4 hours, one-to-one",
+        "body": "We’ll pick the most important part of your idea, sketch the screens and build a working prototype in Xcode with an AI coding agent.",
+        "includes": [
+          "A working prototype that you keep",
+          "A way to plan, build and review your next feature",
+          "A setup checklist before the session",
+          "Suitable for beginners and experienced developers"
+        ]
+      },
+      {
+        "label": "Hands-on",
+        "heading": "Build a personal AI assistant",
+        "price": "£750",
+        "meta": "4 hours, one-to-one",
+        "body": "Choose a task you’d like an assistant to handle. We’ll set it up to do things like check your calendar, review emails or send you a research summary.",
+        "includes": [
+          "Connections to the tools you choose",
+          "Instructions and memory tailored to your work",
+          "Scheduled tasks that run in the background",
+          "No coding experience needed"
+        ]
+      },
+      {
+        "label": "Live coding",
+        "heading": "Team workshop",
+        "price": "From £1,200",
+        "meta": "Half-day, up to eight people",
+        "body": "We’ll take a ticket from your backlog and use an AI agent to make the change in your codebase. Agencies can book a separate setup session beforehand.",
+        "includes": [
+          "A session planned around your tools and priorities",
+          "Hands-on coding with your team",
+          "How to review and test AI-generated code",
+          "A follow-up Q&A two weeks later"
+        ]
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "How a session works",
+    "heading": "What happens when you book?",
+    "body": "All I need is a short description of your idea. That’s enough for us to get started.",
+    "items": [
+      {
+        "heading": "Book",
+        "body": "Email me the session you’re interested in and a sentence about your idea. I’ll send you some times."
+      },
+      {
+        "heading": "Set a goal",
+        "body": "Fill in a short form about what you want to achieve and what you’ve tried so far."
+      },
+      {
+        "heading": "Get set up",
+        "body": "I’ll send a checklist so you can install the software and set up your accounts before we meet."
+      },
+      {
+        "heading": "Work together",
+        "body": "You share your screen and we work through the task together. We’ll finish by reviewing what changed and what to do next."
+      }
+    ]
+  },
+  "who": {
+    "eyebrow": "Your instructor",
+    "heading": "I use these tools in my own apps.",
+    "paragraphs": [
+      "I’ve spent over a decade building iOS apps. AI coding agents let me try more ideas in the time it used to take me to build one. That’s given my own apps an extra level of polish, right down to how a screen follows your thumb and settles when you let go.",
+      "I’ll show you how I check the code an agent writes and test it on a real device. We can also work through the fiddly admin side of iOS development, from signing a build to submitting it for review."
+    ],
+    "facts": [
+      {
+        "label": "Good for",
+        "body": "Small business owners, founders, developers and vibe coders"
+      },
+      {
+        "label": "Format",
+        "body": "Live video call with screen sharing"
+      },
+      {
+        "label": "Tools",
+        "body": "Swift, SwiftUI, Xcode and AI coding agents"
+      },
+      {
+        "label": "My work",
+        "body": "I’ve launched nine apps of my own"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "heading": "Before you book.",
+    "items": [
+      {
+        "question": "Can I take part if I’ve never coded?",
+        "answer": "Yes. You can join the power hour or build an assistant without any coding experience. For the iOS prototype workshop, it helps to be comfortable installing software on a Mac. I’ll send you a checklist and help with any setup problems."
+      },
+      {
+        "question": "What do I need to build an iOS app with AI?",
+        "answer": "For the iOS workshop, you’ll need a Mac with Xcode installed, an Apple Account and a paid plan for an AI coding tool. You can build the prototype before joining the paid Apple Developer Program. You’ll need membership to share it through TestFlight or publish it on the App Store."
+      },
+      {
+        "question": "Can AI really build a whole iPhone app?",
+        "answer": "AI can write much of the code. You still need to decide what the app should do, check each change and test it on a real device. We’ll practise those steps together."
+      },
+      {
+        "question": "Can we work on my existing app instead of a new idea?",
+        "answer": "Yes. Bring your project and pick one thing you’d like to add or fix. If you’d prefer me to take over a stalled release for a client, see my agency services."
+      },
+      {
+        "question": "How are the workshops run?",
+        "answer": "One-to-one sessions take place over a video call with screen sharing during UK and European working hours. I can also run team workshops in person in the UK by arrangement."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Book a workshop",
+    "heading": "Tell me what you want to build.",
+    "body": "Email me the session you’re interested in and a sentence about your idea. I’ll reply within two working days with available times and a short form to help me plan the session.",
+    "emailSubject": "AI workshop",
+    "buttonPrefix": "Email",
+    "secondaryCta": {
+      "label": "See agency services",
+      "url": "/#services"
+    }
+  }
+}

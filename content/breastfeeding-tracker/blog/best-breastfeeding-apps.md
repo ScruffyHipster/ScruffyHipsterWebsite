@@ -6,7 +6,7 @@ publishedAt: "2026-07-27"
 published: true
 category: "App comparisons"
 updatedAt: "2026-12-02"
-excerpt: "Six feeding apps compared for UK iPhone users: what is free, what costs extra, which phones work and how to choose for your family."
+excerpt: "Compare six feeding apps for UK iPhone users. See what’s free, what costs extra and which phones each app supports."
 tags: "best breastfeeding apps UK, best breastfeeding tracker app, nursing tracker app, free breastfeeding app, breastfeeding app iPhone, baby feeding app comparison, Apple Watch breastfeeding timer, milk storage, free baby tracker"
 ogImage: "/assets/breastfeeding-apps-comparison-2026.png"
 ogImageAlt: "Best Breastfeeding Apps 2026: Huckleberry, Nara Baby and Breastfeeding Tracker & Timer."

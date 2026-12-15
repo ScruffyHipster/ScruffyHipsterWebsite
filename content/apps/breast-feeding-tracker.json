@@ -3,14 +3,14 @@
   "order": 6,
   "slug": "breast-feeding-tracker",
   "published": true,
-  "name": "Breastfeeding Tracker & Timer",
+  "name": "Kit Baby Tracker",
   "heroTitle": "Breastfeeding Tracker & Timer",
   "tagline": "A simple timer for your newborn’s first feeds.",
-  "shortDescription": "A forgiving breastfeeding timer for the first weeks, with one-handed tracking, widgets, editable history, and PDF export.",
+  "shortDescription": "Start a feed timer with one hand, check which side you used last and add a missed feed later.",
   "longDescription": "In the first few weeks, feeds can blur together. Breastfeeding Tracker & Timer starts with one hand, remembers the last side, keeps the current feed within reach, and lets you correct anything you forgot when the moment is quieter.",
   "appStoreUrl": "https://apps.apple.com/gb/app/breastfeeding-tracker-timer/id6754637800",
   "icon": "/assets/BreastFeedingIcon.png",
-  "iconAlt": "Breast Feeding Tracker & Timer icon",
+  "iconAlt": "Kit Baby Tracker icon",
   "screenshots": [
     {
       "src": "/assets/breastfeedingScreenShots/01-home-dark-iphone-6.9.png",

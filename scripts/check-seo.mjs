@@ -21,7 +21,7 @@ const trackerRoutes = publicRoutes.filter(
 const expectedTrackerRouteCount =
   cmsContent.breastfeedingGuides.length + cmsContent.breastfeedingBlogPosts.length + 6;
 const expectedPublishedRouteCount =
-  11 +
+  13 +
   cmsContent.rewireArticles.length +
   cmsContent.breastfeedingGuides.length +
   cmsContent.breastfeedingBlogPosts.length +
@@ -120,6 +120,26 @@ for (const route of publicRoutes) {
       `${route.path} links to non-canonical path ${candidate.path}.`
     );
   }
+}
+
+const businessUrl = cmsContent.pages.home.smallBusiness.link.url;
+assert(
+  sitemapUrls.includes(canonicalUrl(businessUrl)),
+  "The small business service page must be indexable and in the sitemap."
+);
+for (const source of ["/", cmsContent.pages["ai-workshops"].route]) {
+  const html = await readFile(routeOutputPath(source), "utf8");
+  assert(html.includes(`href="${businessUrl}"`), `${source} must link to ${businessUrl} in the initial HTML.`);
+}
+const businessHtml = await readFile(routeOutputPath(businessUrl), "utf8");
+const session = cmsContent.pages["ai-workshops"].workshops.items.find((item) => item.showForSmallBusiness);
+if (session) {
+  const description = matchContent(businessHtml, /<meta name="description" content="([^"]+)"/, businessUrl);
+  const main = matchContent(businessHtml, /<main>([\s\S]*?)<\/main>/, businessUrl);
+  assert(
+    description.includes(session.price) && main.includes(session.price),
+    `Update the small business description and visible price to match the ${session.price} session.`
+  );
 }
 
 assert(

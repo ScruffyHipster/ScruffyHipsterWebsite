@@ -14,7 +14,7 @@
   },
   "collection": {
     "name": "Breastfeeding Tracker Help & Support",
-    "description": "Straightforward help for timing, correcting, reviewing, and exporting feeding history without schedules or medical advice."
+    "description": "Help with timing feeds, correcting entries and exporting your feeding history."
   },
   "breadcrumbs": {
     "tracker": "Breastfeeding Tracker",
@@ -22,45 +22,45 @@
   },
   "hero": {
     "backLabel": "Back to Breastfeeding Tracker",
-    "eyebrow": "A little help goes a long way",
+    "eyebrow": "Breastfeeding Tracker support",
     "heading": "How can we help?",
-    "body": "From your first timer to a missed feed, find the help you need to make the app work for you."
+    "body": "Learn how to start a timer, add a feed you missed or share a copy of your feeding history."
   },
-  "topicsHeading": "Start with what you need",
+  "topicsHeading": "Choose a topic",
   "topicIcon": "↗",
   "topicLinkLabel": "Read the help article →",
   "topics": [
     {
       "label": "Breast, bottle & pumping",
-      "body": "Keep breastfeeding, bottles, pumping and combined feeds together, including an expressed-milk balance.",
+      "body": "Record breastfeeds, bottles and pumping sessions together and keep track of how much expressed milk you have left.",
       "slug": "breastfeeding-bottle-pumping-tracker"
     },
     {
       "label": "Getting started",
-      "body": "Start a breastfeeding timer, record the side and find the latest feed without filling in a form.",
+      "body": "Start a timer, record which side you’re feeding on and check your last feed.",
       "slug": "breastfeeding-timer-iphone"
     },
     {
       "label": "Apple Watch",
-      "body": "Start and stop from your wrist, keep tracking offline and sync completed feeds back to iPhone.",
+      "body": "Time a feed from your wrist and sync it to your iPhone when you’re back in range.",
       "slug": "breastfeeding-tracker-apple-watch"
     },
     {
       "label": "History & corrections",
-      "body": "Fix a late timer, add a missed feed and keep the record useful when the day gets interrupted.",
+      "body": "Adjust a timer you started late, add a missed feed or correct an entry.",
       "slug": "edit-missed-feeding-logs"
     },
     {
       "label": "Privacy & exports",
-      "body": "Understand what stays private and create a PDF copy of selected feeding history.",
+      "body": "See where your records are stored and how to export selected feeds as a PDF.",
       "slug": "private-breastfeeding-tracker"
     }
   ],
   "articlesHeading": "All help articles",
   "contact": {
-    "eyebrow": "still stuck?",
-    "heading": "Talk to a human.",
-    "body": "Tell us what is happening, which device you are using and what you expected to see. We read every support email.",
+    "eyebrow": "Still stuck?",
+    "heading": "Get in touch.",
+    "body": "Tell us which device you’re using, what happened and what you expected to see. We read every support email.",
     "label": "Email support"
   }
 }

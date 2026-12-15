@@ -6,9 +6,9 @@
   "name": "Chat with Santa",
   "platformLabel": "For iPhone & iPad",
   "heroTitle": "Christmas magic.\nOne message away.",
-  "tagline": "Chat with Santa, Elf and Rudolph. Share a little wonder together, then turn Christmas wishes into a keepsake to share.",
-  "shortDescription": "Festive chats with Santa, Elf and Rudolph, and Christmas wish lists to make and share.",
-  "longDescription": "Bring a little North Pole wonder to family time. Message Santa, Elf and Rudolph, gather Christmas wishes from your conversations, and create a festive wish-list card to share.",
+  "tagline": "Chat with Santa, Elf and Rudolph, then turn the wishes from your conversations into a Christmas card to share with family.",
+  "shortDescription": "Chat with Santa, Elf and Rudolph and turn Christmas wishes into a card you can share.",
+  "longDescription": "Gather the Christmas wishes that come up in chats with Santa, Elf and Rudolph. Make a wish-list card to keep or share with family.",
   "appStoreUrl": "https://apps.apple.com/app/id6753209373",
   "icon": "/assets/chatWithSantaLogo.png",
   "iconAlt": "Chat with Santa icon",
@@ -43,7 +43,7 @@
     }
   ],
   "structuredData": {
-    "description": "Festive chats with Santa, Elf and Rudolph, and Christmas wish lists to make and share.",
+    "description": "Chat with Santa, Elf and Rudolph and make a Christmas wish-list card to share with family.",
     "applicationSubCategory": "Holiday App",
     "featureList": [
       "Chats with Santa, Elf and Rudolph",

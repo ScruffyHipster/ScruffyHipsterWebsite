@@ -251,6 +251,10 @@
   "footerLabel": "Meer van ScruffyHipster",
   "footerLinks": [
     {
+      "label": "Privacybeleid (Engels)",
+      "href": "/privacy/compact/"
+    },
+    {
       "label": "Alle apps (Engels)",
       "href": "/apps/"
     },

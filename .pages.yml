@@ -142,6 +142,10 @@ components:
     type: object
     label: Hero
     fields:
+      - name: illustration
+        type: select
+        options:
+          values: [mail, workshop, about]
       - name: eyebrow
         type: string
       - name: heading
@@ -360,6 +364,9 @@ content:
               - name: screenshotHeading
                 type: string
                 required: true
+              - name: closeScreenshot
+                type: string
+                required: true
               - name: appDetail
                 type: object
                 fields:
@@ -437,6 +444,14 @@ content:
                     required: true
           - name: defaultSeo
             component: seo
+          - name: newsletter
+            label: Email list
+            type: object
+            fields:
+              - name: kitPlaybookFormId
+                label: Kit form ID for the AI playbook
+                description: The number in the Kit form's embed address. Leave empty to hide the playbook form.
+                type: string
           - name: socialLinks
             component: link
             list: true
@@ -466,7 +481,13 @@ content:
           - name: hero
             type: object
             fields:
+              - name: animationLabel
+                type: string
+                required: true
               - name: eyebrow
+                type: string
+                required: true
+              - name: heading
                 type: string
                 required: true
               - name: paragraphs
@@ -474,6 +495,283 @@ content:
                 list:
                   min: 1
               - name: cta
+                component: cta
+              - name: secondaryCta
+                component: cta
+          - name: smallBusiness
+            label: Small business support
+            type: object
+            fields:
+              - { name: eyebrow, type: string, required: true }
+              - { name: heading, type: string, required: true }
+              - { name: body, type: text, required: true }
+              - name: examples
+                type: object
+                list:
+                  min: 1
+                fields:
+                  - { name: heading, type: string, required: true }
+                  - { name: body, type: text, required: true }
+              - { name: cta, type: string, required: true }
+              - { name: link, component: cta, label: Small business page, required: true }
+              - { name: sessionIntro, type: string, required: true }
+              - { name: sessionBody, type: text, required: true }
+              - { name: emailSubject, type: string, required: true }
+          - name: stuck
+            label: Where agencies get stuck
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: body
+                type: text
+              - name: items
+                type: object
+                list:
+                  min: 1
+                fields:
+                  - name: heading
+                    type: string
+                    required: true
+                  - name: body
+                    type: text
+                    required: true
+          - name: services
+            type: object
+            fields:
+              - name: processLabel
+                type: string
+                required: true
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: body
+                type: text
+              - name: items
+                type: object
+                list:
+                  min: 1
+                fields:
+                  - name: label
+                    type: string
+                  - name: heading
+                    type: string
+                    required: true
+                  - name: price
+                    type: string
+                    required: true
+                  - name: meta
+                    type: string
+                  - name: body
+                    type: text
+                    required: true
+                  - name: includes
+                    type: string
+                    list:
+                      min: 1
+          - name: ship
+            label: How I ship
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: body
+                type: text
+              - name: steps
+                type: object
+                list:
+                  min: 1
+                fields:
+                  - name: heading
+                    type: string
+                    required: true
+                  - name: body
+                    type: text
+                    required: true
+              - name: loopLabel
+                type: string
+              - name: proof
+                type: object
+                fields:
+                  - name: projects
+                    type: object
+                    list:
+                      min: 1
+                    fields:
+                      - name: slug
+                        label: App slug
+                        type: string
+                        required: true
+                      - name: title
+                        type: string
+                        required: true
+                      - name: body
+                        type: text
+                        required: true
+                  - name: eyebrow
+                    type: string
+                    required: true
+                  - name: heading
+                    type: string
+                    required: true
+                  - name: body
+                    type: text
+                  - name: linkLabel
+                    type: string
+                  - name: linkUrl
+                    type: string
+          - name: navigation
+            type: object
+            fields:
+              - { name: work, type: string, required: true }
+              - { name: services, type: string, required: true }
+              - { name: ai, type: string, required: true }
+              - { name: about, type: string, required: true }
+              - { name: contact, type: string, required: true }
+              - { name: menu, type: string, required: true }
+          - name: ai
+            label: AI services
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: body
+                type: text
+              - name: items
+                type: object
+                list:
+                  min: 1
+                fields:
+                  - name: heading
+                    type: string
+                    required: true
+                  - name: price
+                    type: string
+                    required: true
+                  - name: meta
+                    type: string
+                  - name: body
+                    type: text
+                    required: true
+                  - name: includes
+                    type: string
+                    list:
+                      min: 1
+              - name: link
+                label: Link to the AI workshops page
+                component: cta
+          - name: care
+            label: Care plans
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: body
+                type: text
+              - name: plans
+                type: object
+                list:
+                  min: 1
+                fields:
+                  - name: heading
+                    type: string
+                    required: true
+                  - name: price
+                    type: string
+                    required: true
+                  - name: period
+                    type: string
+                  - name: badge
+                    type: string
+                  - name: body
+                    type: text
+                    required: true
+                  - name: includes
+                    type: string
+                    list:
+                      min: 1
+          - name: who
+            label: Who you hire
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: paragraphs
+                type: text
+                list:
+                  min: 1
+              - name: facts
+                type: object
+                list: true
+                fields:
+                  - name: label
+                    type: string
+                    required: true
+                  - name: body
+                    type: string
+                    required: true
+          - name: faq
+            label: FAQ
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: items
+                type: object
+                list:
+                  min: 1
+                fields:
+                  - name: question
+                    type: string
+                    required: true
+                  - name: answer
+                    type: text
+                    required: true
+          - name: contact
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: body
+                type: text
+              - name: emailSubject
+                type: string
+                required: true
+              - name: buttonPrefix
+                type: string
+                required: true
+              - name: secondaryCta
                 component: cta
 
       - name: apps_page
@@ -518,6 +816,263 @@ content:
                 type: string
                 list:
                   min: 1
+
+      - name: ai_workshops
+        label: AI workshops
+        type: file
+        path: content/pages/ai-workshops.json
+        format: json
+        operations: *fixed_operations
+        fields:
+          - name: published
+            type: boolean
+            readonly: true
+          - name: route
+            type: string
+            readonly: true
+          - name: seo
+            component: seo
+          - name: hero
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: paragraphs
+                type: text
+                list:
+                  min: 1
+              - name: proofPoints
+                type: string
+                list: true
+              - name: cta
+                component: cta
+              - name: secondaryCta
+                component: cta
+          - name: guide
+            label: Five-step guide
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: body
+                type: text
+              - name: steps
+                type: object
+                list:
+                  min: 1
+                fields:
+                  - name: heading
+                    type: string
+                    required: true
+                  - name: body
+                    type: text
+                    required: true
+          - name: playbook
+            label: Free playbook sign-up
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: body
+                type: text
+              - name: contentsLabel
+                type: string
+                required: true
+              - name: contents
+                type: string
+                list:
+                  min: 1
+              - name: form
+                type: object
+                fields:
+                  - name: emailLabel
+                    type: string
+                    required: true
+                  - name: emailPlaceholder
+                    type: string
+                    required: true
+                  - name: button
+                    type: string
+                    required: true
+                  - name: note
+                    type: text
+                  - name: privacyLink
+                    label: Link to the email list privacy notice
+                    component: cta
+          - name: workshops
+            label: Workshops
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: body
+                type: text
+              - name: items
+                type: object
+                list:
+                  min: 1
+                fields:
+                  - name: showForSmallBusiness
+                    label: Feature this workshop in small business support
+                    type: boolean
+                  - name: label
+                    type: string
+                  - name: heading
+                    type: string
+                    required: true
+                  - name: price
+                    type: string
+                    required: true
+                  - name: meta
+                    type: string
+                  - name: body
+                    type: text
+                    required: true
+                  - name: includes
+                    type: string
+                    list:
+                      min: 1
+          - name: how
+            label: How a session works
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: body
+                type: text
+              - name: items
+                type: object
+                list:
+                  min: 1
+                fields:
+                  - name: heading
+                    type: string
+                    required: true
+                  - name: body
+                    type: text
+                    required: true
+          - name: who
+            label: Who teaches it
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: paragraphs
+                type: text
+                list:
+                  min: 1
+              - name: facts
+                type: object
+                list:
+                  min: 1
+                fields:
+                  - name: label
+                    type: string
+                    required: true
+                  - name: body
+                    type: string
+                    required: true
+          - name: faq
+            label: Questions
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: items
+                type: object
+                list:
+                  min: 1
+                fields:
+                  - name: question
+                    type: string
+                    required: true
+                  - name: answer
+                    type: text
+                    required: true
+          - name: contact
+            type: object
+            fields:
+              - name: eyebrow
+                type: string
+                required: true
+              - name: heading
+                type: string
+                required: true
+              - name: body
+                type: text
+              - name: emailSubject
+                type: string
+                required: true
+              - name: buttonPrefix
+                type: string
+                required: true
+              - name: secondaryCta
+                component: cta
+
+      - name: ai_playbook_sent
+        label: AI playbook sent
+        type: file
+        path: content/pages/ai-playbook-sent.json
+        format: json
+        operations: *fixed_operations
+        fields:
+          - name: published
+            type: boolean
+            readonly: true
+          - name: route
+            type: string
+            readonly: true
+          - name: seo
+            component: seo
+          - name: eyebrow
+            type: string
+            required: true
+          - name: heading
+            type: string
+            required: true
+          - name: paragraphs
+            type: text
+            list:
+              min: 1
+          - name: offer
+            type: object
+            fields:
+              - name: label
+                type: string
+                required: true
+              - name: emailSubject
+                type: string
+                required: true
+          - name: secondaryCta
+            component: cta
 
       - name: about
         label: About

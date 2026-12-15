@@ -1,51 +1,34 @@
 import { apps } from "../content/apps";
-import { AppCard } from "../components/AppCard";
-import { Reveal } from "../components/Reveal";
+import { AppCard } from "../features/studio/AppCard";
 import { Seo } from "../components/Seo";
+import { StudioTitle } from "../features/studio/StudioIntro";
 import { organizationJsonLd, websiteJsonLd } from "../seo/jsonld";
-import { appsPageContent } from "../content/pages";
+import { appsPageContent as content } from "../content/pages";
 
 export function AppsPage() {
   return (
     <>
-      <Seo
-        path={appsPageContent.route}
-        meta={appsPageContent.seo}
-        jsonLd={[organizationJsonLd(), websiteJsonLd()]}
-      />
-
-      <section className="section-block page-hero">
-        <div className="container">
-          <Reveal className="section-head">
-            <p className="eyebrow">{appsPageContent.hero.eyebrow}</p>
-            <h1>{appsPageContent.hero.heading}</h1>
-            <p>{appsPageContent.hero.body}</p>
-          </Reveal>
-        </div>
-      </section>
-
-      <section className="section-block section-pad">
-        <div className="container">
-          <div className="app-group-stack">
-            {appsPageContent.groups.map((group, groupIndex) => {
-              const groupApps = group.appIds
-                .map((appId) => apps.find((app) => app.id === appId))
-                .filter((app): app is (typeof apps)[number] => Boolean(app));
-
-              return (
-                <Reveal key={group.label} delayMs={Math.min(groupIndex * 70, 260)} className="app-group">
-                  <p className="app-group-label">{group.label}</p>
-                  <div className="app-grid">
-                    {groupApps.map((app) => (
-                      <AppCard key={app.id} app={app} />
-                    ))}
-                  </div>
-                </Reveal>
-              );
-            })}
+      <Seo path={content.route} meta={content.seo} jsonLd={[organizationJsonLd(), websiteJsonLd()]} />
+      <div className="container studio-catalogue">
+        <header className="catalogue-heading">
+          <div>
+            <p className="studio-role">{content.hero.eyebrow}</p>
+            <StudioTitle text={content.hero.heading} />
           </div>
-        </div>
-      </section>
+          <p className="studio-lead">{content.hero.body}</p>
+        </header>
+        {content.groups.map((group) => (
+          <section className="catalogue-group" key={group.label}>
+            <h2 className="eyebrow">{group.label}</h2>
+            <div className="work-grid">
+              {group.appIds.map((id) => {
+                const app = apps.find((candidate) => candidate.id === id);
+                return app ? <AppCard key={id} app={app} /> : null;
+              })}
+            </div>
+          </section>
+        ))}
+      </div>
     </>
   );
 }

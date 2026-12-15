@@ -3,7 +3,7 @@
   "route": "/rewire/blog",
   "seo": {
     "title": "App Blocking & Screen Time Guides | Rewire Blog",
-    "description": "Explore iPhone app blocking guides, screen time advice, and a fair comparison of Rewire, Opal, one sec, and Brick. Make room for better phone habits.",
+    "description": "Learn how to block apps and websites on iPhone, use Screen Time and compare Rewire, Opal, one sec and Brick.",
     "keywords": [
       "Rewire blog",
       "focus blog",
@@ -15,8 +15,8 @@
   },
   "hero": {
     "eyebrow": "THE REWIRE BLOG",
-    "heading": "Less scrolling. More perspective.",
-    "body": "Practical guides to blocking apps on iPhone, choosing a focus tool, and making your phone habits a little more intentional."
+    "heading": "A guide to spending less time scrolling.",
+    "body": "Learn how to block distracting apps and websites on your iPhone, compare focus tools and work out when you’re most likely to reach for your phone."
   },
   "breadcrumbs": {
     "rewire": "Rewire",

@@ -5,9 +5,9 @@
   "supportEmail": "support@scruffyhipster.com",
   "helloEmail": "hello@scruffyhipster.com",
   "defaultOgImage": "/og-default.png",
-  "tagline": "Software crafted with intention.",
-  "description": "Scruffyhipster is an independent Apple software studio building quiet tools for focus, recovery, habits, and everyday systems.",
-  "websiteDescription": "Independent Apple software studio building quiet tools for focus, recovery, habits, and everyday systems.",
+  "tagline": "Apps and AI for small businesses and agencies.",
+  "description": "Scruffyhipster is an independent UK studio helping small businesses choose and set up apps and AI tools, and agencies build and maintain iOS apps.",
+  "websiteDescription": "Practical help with apps and AI for small businesses, iOS development for agencies and hands-on workshops.",
   "branding": {
     "name": "scruffyhipster",
     "logo": "/assets/companyLogoBlob.png",
@@ -32,7 +32,7 @@
   },
   "footer": {
     "studioHeading": "scruffyhipster",
-    "studioDescription": "Independent Apple software studio building quiet tools for focus, recovery, habits, and everyday systems.",
+    "studioDescription": "I help small businesses get started with apps and AI. I also build and maintain iOS apps for agencies.",
     "appsHeading": "Apps",
     "showcaseLabel": "Rewire showcase",
     "resourcesHeading": "Resources",
@@ -46,21 +46,22 @@
   "shared": {
     "appCardCta": "View app page",
     "screenshotHeading": "Screenshots",
+    "closeScreenshot": "Close screenshot",
     "appDetail": {
       "defaultPlatformLabel": "iOS App",
       "storeComingSoon": "App Store link coming soon",
       "viewOnStore": "View on the App Store",
       "seeFeatures": "See features",
-      "readPrivacy": "Read privacy policy",
-      "privacyComingSoon": "Privacy policy page coming soon.",
+      "readPrivacy": "Read the privacy policy",
+      "privacyComingSoon": "Privacy policy coming soon",
       "featuresEyebrow": "What it does",
       "detailEyebrow": "More detail",
       "faqEyebrow": "FAQ",
       "faqHeading": "Frequently asked questions",
-      "whyEyebrow": "Why it exists",
-      "whyHeading": "Built around the moment it is needed",
-      "moreAppsEyebrow": "More apps",
-      "moreAppsHeading": "Other quiet tools from Scruffyhipster"
+      "whyEyebrow": "Behind the app",
+      "whyHeading": "Why I built it",
+      "moreAppsEyebrow": "Scruffyhipster",
+      "moreAppsHeading": "Explore my other apps"
     },
     "privacyPolicy": {
       "eyebrow": "Privacy Policy",
@@ -77,8 +78,8 @@
       }
   },
   "defaultSeo": {
-    "title": "Scruffyhipster | Software for Intentional Computing",
-    "description": "Scruffyhipster is an independent Apple software studio building quiet tools for focus, recovery, habits, and everyday systems.",
+    "title": "Scruffyhipster | Independent iOS Engineer",
+    "description": "Explore apps by Scruffyhipster, get help with a stalled iOS project or book a hands-on AI workshop.",
     "keywords": [
       "Scruffyhipster",
       "intentional computing",
@@ -88,6 +89,9 @@
       "behavioural tools"
     ],
     "ogImage": "/og-default.png"
+  },
+  "newsletter": {
+    "kitPlaybookFormId": ""
   },
   "socialLinks": []
 }

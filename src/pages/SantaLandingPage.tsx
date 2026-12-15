@@ -1,3 +1,4 @@
+import { StudioMark } from "../components/StudioMark";
 import { Link } from "react-router-dom";
 import { Seo } from "../components/Seo";
 import { appsBySlug } from "../content/apps";
@@ -30,7 +31,7 @@ export function SantaLandingPage() {
           <img src={app.icon} alt="" width="44" height="44" />
           <span>{app.name}</span>
         </Link>
-        <Link className="santa-studio" to="/">{siteConfig.branding.name}</Link>
+        <Link className="santa-studio" to="/"><StudioMark />{siteConfig.branding.name}</Link>
       </header>
 
       <main className="santa-hero santa-container">

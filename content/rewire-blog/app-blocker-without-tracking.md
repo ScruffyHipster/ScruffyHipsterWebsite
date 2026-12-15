@@ -3,7 +3,7 @@ title: "App Blocker Without Tracking"
 description: "Look for an app blocker with no accounts, no ads, no personal data collection, and clear privacy promises."
 publishedAt: "2026-07-10"
 updatedAt: ""
-excerpt: "How to choose a private app blocker that adds friction without building another profile about you."
+excerpt: "Check what a blocker collects, which permissions it needs and whether it can work offline."
 tags: "app blocker, privacy, screen time"
 published: true
 ogImage: "/assets/rewire/app-store/rewire-icon.jpg"

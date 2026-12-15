@@ -1,3 +1,4 @@
+import { StudioMark } from "../components/StudioMark";
 import type { PropsWithChildren } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link, useLocation } from "react-router-dom";
@@ -110,7 +111,7 @@ export function BreastfeedingTrackerLayout({ children }: PropsWithChildren) {
           <div className="bft-footer-bottom">
             <p>{content.footer.copyright}</p>
             <Link to="/about/">
-              {content.footer.studioLabel}
+              <StudioMark />{content.footer.studioLabel}
               <TrackerIcon kind="arrow" />
             </Link>
           </div>

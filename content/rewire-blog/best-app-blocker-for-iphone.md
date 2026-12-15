@@ -4,7 +4,7 @@ metaTitle: "Best App Blocker for iPhone (2026): Free & Paid Picks"
 description: "Looking for an app blocker for iPhone? Compare Rewire, Opal, one sec, Brick and Screen Time, including free options and how apps block other apps on iOS."
 publishedAt: "2026-07-10"
 updatedAt: "2026-11-26"
-excerpt: "Five ways to block distractions on iPhone, with a clear recommendation for each kind of focus routine."
+excerpt: "Compare five ways to block distracting apps on iPhone, from built-in Screen Time controls to a physical blocker."
 tags: "best app blockers, best app blocker for iPhone, app blocker iPhone, iOS app blocker, free app blocker iPhone, apps that block apps on iPhone, screen time"
 published: true
 ogImage: "/assets/rewire/app-store/rewire-icon.jpg"

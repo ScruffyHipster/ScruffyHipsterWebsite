@@ -1,0 +1,80 @@
+{
+  "slug": "small-business",
+  "published": true,
+  "title": "Small business support",
+  "seo": {
+    "title": "AI and App Setup for UK Small Businesses | Scruffyhipster",
+    "description": "Get one-to-one help choosing and setting up apps and AI tools for bookings, quotes and customer emails. Book a £195 session or ask for a setup quote.",
+    "ogImage": "/og-default.png"
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "illustration": "mail",
+      "eyebrow": "One-to-one help for UK businesses",
+      "heading": "AI and app setup for small businesses.",
+      "body": "Spending your evenings replying to enquiries, confirming bookings or following up on quotes? I’ll help you work out what’s worth automating, choose the right tools and get them running.",
+      "links": [
+        {
+          "label": "Ask for a setup quote",
+          "url": "mailto:hello@scruffyhipster.com?subject=Small%20business%20setup%20quote"
+        }
+      ]
+    },
+    {
+      "type": "featureList",
+      "eyebrow": "Where to start",
+      "heading": "Pick one job that you would rather not have to do.",
+      "body": "Before you pay for another subscription, we’ll check what your existing apps can do. Sometimes a setting or a saved reply is enough.",
+      "features": [
+        {
+          "title": "Answer enquiries",
+          "body": "If everyone asks about opening hours, a saved reply will do. If each enquiry is different, we can try an AI draft based on your service list. You check the details before sending it."
+        },
+        {
+          "title": "Confirm bookings",
+          "body": "We can connect your booking form to your calendar and set up reminders. Then we’ll test what happens if a customer cancels or changes the time."
+        },
+        {
+          "title": "Follow up on quotes",
+          "body": "We can give you a list of quotes awaiting a reply and a reminder to follow up. Once someone accepts, the reminder stops."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Advice or hands-on setup",
+      "heading": "How much will it cost?",
+      "body": "An AI power hour costs £195. We’ll spend 60 minutes on one task together and I’ll send you written notes on what to try next. If you’d like me to set things up for you, I’ll quote separately. You can ask for a quote without booking a session.",
+      "links": [
+        {
+          "label": "Enquire about a power hour",
+          "url": "mailto:hello@scruffyhipster.com?subject=AI%20power%20hour%20for%20my%20business"
+        },
+        {
+          "label": "Ask for a setup quote",
+          "url": "mailto:hello@scruffyhipster.com?subject=Small%20business%20setup%20quote",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Before we get started",
+      "items": [
+        {
+          "question": "What should I put in my first email?",
+          "answer": "Tell me what you do, which task takes the most time and what you use for it today. For example, “I run a salon and spend an hour every Friday texting appointment reminders from my diary.”"
+        },
+        {
+          "question": "Do I need a paid AI account?",
+          "answer": "You can come to me before you buy anything. We’ll compare the monthly cost with the time you could save and check whether a tool you already pay for can do the job."
+        },
+        {
+          "question": "Can you help me decide whether to build my own app?",
+          "answer": "Yes. I’ve spent over a decade building iOS apps. We’ll look at what your customers need to do, try that with an existing tool and compare the gaps with the cost of building and maintaining your own app."
+        }
+      ]
+    }
+  ]
+}

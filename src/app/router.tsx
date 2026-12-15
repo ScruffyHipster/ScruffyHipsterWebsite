@@ -4,6 +4,9 @@ import { AppShell } from "./AppShell";
 import { HomePage } from "../pages/HomePage";
 import { AppsPage } from "../pages/AppsPage";
 import { AboutPage } from "../pages/AboutPage";
+import { AiWorkshopsPage } from "../pages/AiWorkshopsPage";
+import { PlaybookSentPage } from "../features/playbook/PlaybookSentPage";
+import type { AppServices } from "./services";
 import { AppDetailPage } from "../pages/AppDetailPage";
 import { PrivacyPolicyPage } from "../pages/PrivacyPolicyPage";
 import { NotFoundPage } from "../pages/NotFoundPage";
@@ -42,21 +45,26 @@ import { reviewableTrackerLocales } from "../content/trackerLocales";
 import { reviewableCompactLocales } from "../content/compactLocales";
 import { canonicalPath } from "../seo/canonical";
 
-export function AppRouter() {
+export function AppRouter({ services }: { services: AppServices }) {
   return (
     <BrowserRouter>
-      <AppRoutes />
+      <AppRoutes services={services} />
     </BrowserRouter>
   );
 }
 
-export function AppRoutes() {
+export function AppRoutes({ services }: { services: AppServices }) {
   return (
     <Routes>
       <Route path="/" element={<AppShell />}>
         <Route index element={<HomePage />} />
         <Route path="apps" element={<AppsPage />} />
         <Route path="about" element={<AboutPage />} />
+        <Route
+          path="ai"
+          element={<AiWorkshopsPage playbookSignup={services.playbookSignup} />}
+        />
+        <Route path="ai/playbook-sent" element={<PlaybookSentPage />} />
         <Route path="compact" element={<CompactLandingPage />} />
         {reviewableCompactLocales().map((locale) => (
           <Route key={locale.locale} path={locale.prefix} element={<CompactLandingPage key={locale.locale} locale={locale.locale} />} />

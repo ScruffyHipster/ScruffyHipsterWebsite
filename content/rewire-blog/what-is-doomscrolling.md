@@ -3,7 +3,7 @@ title: "What Is Doomscrolling? Why You Keep Going and How to Interrupt It"
 metaTitle: "What Is Doomscrolling? Meaning and How to Stop"
 description: "Understand what doomscrolling means, what research actually shows, and how to interrupt repeated checking with practical boundaries and Rewire for iPhone."
 publishedAt: "2026-10-04"
-excerpt: "One headline becomes another, and you keep checking even though you feel worse. A grounded explanation of doomscrolling and a practical place to start."
+excerpt: "One headline leads to another, and you keep checking even though you feel worse. Why does that happen, and how can you break the pattern?"
 tags: "what is doomscrolling, doomscrolling meaning, how to stop doomscrolling, negative news, Rewire app blocker"
 published: true
 ogImage: "/assets/rewire/blog/what-is-doomscrolling.jpg"

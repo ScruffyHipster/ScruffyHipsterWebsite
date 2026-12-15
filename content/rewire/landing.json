@@ -3,7 +3,7 @@
   "route": "/rewire",
   "seo": {
     "title": "App & Website Blocker for iPhone | Rewire",
-    "description": "Block distracting apps and websites on iPhone with Rewire. Intentional pauses, flexible focus sessions, and no extra hardware. Take back your spare moments.",
+    "description": "Block distracting apps and websites on iPhone with Rewire. Set a timer, keep a block on all day or start a session with Siri or Shortcuts.",
     "keywords": [
       "Rewire",
       "app blocker",
@@ -21,10 +21,10 @@
     "name": "Rewire",
     "applicationCategory": "ProductivityApplication",
     "applicationSubCategory": "App Blocker",
-    "description": "An iPhone app and website blocker that uses Apple Screen Time controls to interrupt distracting app and website opens.",
+    "description": "Rewire uses Apple’s Screen Time controls to block the apps and websites you choose on your iPhone.",
     "featureList": [
       "Block distracting apps and websites",
-      "Interrupt impulsive app opens with a conscious pause",
+      "Pause before opening a distracting app",
       "Timed and always-on focus sessions",
       "Simple trends for blocked attempts and focus sessions",
       "Uses Apple Screen Time and Family Controls APIs",
@@ -48,7 +48,7 @@
     "iconAlt": "Rewire app icon",
     "eyebrow": "APP & WEBSITE BLOCKER FOR IPHONE",
     "heading": "Less autopilot.",
-    "body": "A quick check doesn’t have to become a long scroll. Block distracting apps and websites, interrupt the reflex, and give your attention somewhere better to go.",
+    "body": "A quick check can turn into half an hour of scrolling. Pick the apps and websites that pull you in, then block them for as long as you need.",
     "primaryCta": "Get Rewire for iPhone",
     "secondaryCta": "See how it works",
     "screenshotsAriaLabel": "Rewire app screenshots",
@@ -71,7 +71,7 @@
   },
   "howItWorks": {
     "eyebrow": "A LITTLE SPACE TO CHOOSE",
-    "heading": "Catch the reflex. Change what happens next."
+    "heading": "What happens when you tap a blocked app?"
   },
   "proof": {
     "eyebrow": "privacy first",
@@ -90,13 +90,13 @@
     "heading": "practical answers for app blocking, screen time, and focus."
   },
   "faqSection": {
-    "eyebrow": "GOOD QUESTIONS",
-    "heading": "A clearer picture, before you download.",
+    "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+    "heading": "Before you download.",
     "linkLabel": "Read the guide"
   },
   "finalCta": {
-    "eyebrow": "YOUR ATTENTION. YOUR CALL.",
-    "heading": "Make room for the life beyond your screen.",
+    "eyebrow": "GET REWIRE",
+    "heading": "What would you do with the time you spend scrolling?",
     "primaryLabel": "Get Rewire for iPhone",
     "secondaryLabel": "Explore the blog"
   },
@@ -284,32 +284,32 @@
   "faqs": [
     {
       "question": "How do I block apps on iPhone?",
-      "answer": "You can block apps with Apple's Screen Time settings or use a Screen Time based blocker like Rewire to choose apps, start a session, and add an interruption before access.",
+      "answer": "In Rewire, choose the apps you want to block and start a focus session. Rewire uses the Screen Time controls built into your iPhone.",
       "guideSlug": "how-to-block-apps-on-iphone"
     },
     {
       "question": "Can I block websites on iPhone too?",
-      "answer": "Yes. iPhone supports website restrictions through Screen Time, and Rewire can include distracting websites in focus sessions alongside apps.",
+      "answer": "Yes. Add websites to the same session as your apps. If you tend to switch from an app to its website, you can block both.",
       "guideSlug": "how-to-block-websites-on-iphone"
     },
     {
       "question": "Can an app blocker help stop doomscrolling?",
-      "answer": "An app blocker can help by putting friction in front of the feed before a reflex turns into a long scroll. It should support the choice, not shame it.",
+      "answer": "It can help you catch the moment you reach for a feed out of habit. Rewire interrupts you before the feed opens, giving you time to decide whether you want to keep scrolling.",
       "guideSlug": "how-to-stop-doomscrolling"
     },
     {
       "question": "What makes a good iPhone app blocker?",
-      "answer": "Look for clear app and website blocking, fast setup, privacy-first design, Apple Screen Time integration, and friction that happens at the moment distraction starts.",
+      "answer": "Think about when you reach for your phone. A timer can help during a study session. An always-on block may suit an app you open out of habit throughout the day.",
       "guideSlug": "best-app-blocker-for-iphone"
     },
     {
       "question": "Does Rewire track personal data?",
-      "answer": "Rewire has no accounts, no ads, no personal data collection, and anonymous analytics only. It does not need cloud sync to block distractions.",
+      "answer": "Rewire doesn’t collect personal data. It uses limited anonymous analytics to help improve the app. You can block distractions offline without creating an account.",
       "guideSlug": "app-blocker-without-tracking"
     },
     {
       "question": "Is Rewire free?",
-      "answer": "The US App Store listing shows Rewire as free with in-app purchases. The App Store is the final source for availability and pricing.",
+      "answer": "Rewire is free to download and offers in-app purchases. Check the App Store for prices in your region.",
       "guideSlug": "screen-time-app-blocker"
     }
   ],
@@ -342,7 +342,7 @@
     ],
     "demo": {
       "label": "Rewire app session preview",
-      "caption": "App UI preview · Example sessions",
+      "caption": "Interactive preview · Sample sessions",
       "runningCaption": "Preview only · Timer paused · No apps are blocked",
       "scrollHint": "Scroll to explore your sessions",
       "navigationLabel": "Choose a session to preview",
@@ -364,9 +364,9 @@
           "timer": "00:45:00",
           "count": 8,
           "mode": "block",
-          "heading": "Make room for your best work.",
-          "body": "Give the task in front of you your full attention. Choose the apps and websites that pull you away, then start a focus window that fits your day.",
-          "detail": "A timed session. Your distractions on pause."
+          "heading": "Give one task your full attention.",
+          "body": "Block the apps and websites you tend to check while you work. Set a timer for the task in front of you.",
+          "detail": "Blocking stops when the timer ends."
         },
         {
           "number": "02",
@@ -376,9 +376,9 @@
           "timer": "00:30:00",
           "count": 5,
           "mode": "block",
-          "heading": "One more chapter. One less scroll.",
-          "body": "Trade a quick check for a few pages. Keep a session ready for the things you want to make more time for, and swipe up to find it when you need it.",
-          "detail": "Your sessions, a swipe away."
+          "heading": "Read one more chapter.",
+          "body": "Save a reading session with your usual distractions blocked. Next time you pick up your book, swipe up to find it.",
+          "detail": "Swipe between saved sessions."
         },
         {
           "number": "03",
@@ -388,9 +388,9 @@
           "timer": "",
           "count": 4,
           "mode": "allow",
-          "heading": "Be here. For the good bits.",
-          "body": "Keep the essentials available with an allow list. An always-on session leaves more space for dinner, a conversation, or an afternoon with nowhere else to be.",
-          "detail": "Always-on focus. Essentials still within reach."
+          "heading": "Put your phone away for dinner.",
+          "body": "Choose which apps you still want to use. An always-on session keeps those essentials available and blocks the rest.",
+          "detail": "Only the apps you choose stay available."
         }
       ],
       "activeCaption": "Preview only · No apps are blocked"
@@ -398,45 +398,45 @@
     "steps": [
       {
         "number": "01",
-        "title": "Choose your distractions.",
-        "body": "Block the apps and websites that pull you in. Or use an allow list to keep the essentials available."
+        "title": "Choose what to block.",
+        "body": "Pick distracting apps and websites, or make a list of the ones you want to keep available."
       },
       {
         "number": "02",
-        "title": "Give your focus a window.",
-        "body": "Set a timed session or keep it always on. Start from Rewire, Siri, Shortcuts, or an iPhone Focus mode."
+        "title": "Set a timer or leave it on.",
+        "body": "Start a session in Rewire or use Siri, Shortcuts or an iPhone Focus mode."
       },
       {
         "number": "03",
-        "title": "Put a pause in the loop.",
-        "body": "When the reflex kicks in, Rewire interrupts access. A moment to notice what you’re doing and choose your next move."
+        "title": "Catch the habit.",
+        "body": "When you reach for a blocked app, Rewire interrupts you before it opens. You get a moment to think about why you picked up your phone."
       }
     ],
     "features": {
-      "eyebrow": "LESS FRICTION TO FIND YOUR FOCUS",
-      "heading": "Fits your day. Leaves room for you.",
+      "eyebrow": "FOCUS SESSIONS",
+      "heading": "Set up a session you’ll use again.",
       "items": [
         {
           "symbol": "◷",
-          "title": "A session for your kind of day.",
-          "body": "A study sprint, an evening offline, or always-on boundaries. Set the focus window you need."
+          "title": "Choose how long.",
+          "body": "Set a timer for a study break or keep a block running until you choose to end it."
         },
         {
           "symbol": "↗",
-          "title": "At home on your iPhone.",
-          "body": "Connect sessions to Focus modes, Siri, and Shortcuts. Keep your focus close to the routines you already use."
+          "title": "Start with Siri.",
+          "body": "Ask Siri to start a session, use a shortcut or link it to an iPhone Focus mode."
         },
         {
           "symbol": "⌁",
           "title": "Notice your patterns.",
-          "body": "Review blocked attempts, interruptions, and focus sessions. See when you reach for distractions."
+          "body": "Review your sessions and see when you tried to open something you’d blocked. Look for times of day when it happens most often."
         }
       ]
     },
     "screens": {
       "eyebrow": "INSIDE REWIRE",
-      "heading": "Meet the moment you usually miss.",
-      "body": "Block the distraction. Pause before continuing. Look back at your patterns.",
+      "heading": "A pause before the scroll.",
+      "body": "See what happens when you open a blocked app and how to review your session afterwards.",
       "items": [
         {
           "src": "/assets/rewire/app-store/screenshot-3.jpg",
@@ -456,25 +456,25 @@
       ]
     },
     "privacy": {
-      "eyebrow": "A QUIETER KIND OF APP",
-      "heading": "Your focus stays personal.",
-      "body": "No account. No advertising. Blocking decisions happen on your device, and Rewire works offline. Limited anonymous usage analytics help improve the app; they aren’t used for advertising or cross-app tracking.",
+      "eyebrow": "PRIVACY",
+      "heading": "Blocking works offline.",
+      "body": "Your iPhone handles blocking on the device. Rewire has no ads and doesn’t require an account. We use limited anonymous analytics to improve the app and never use them for advertising or cross-app tracking.",
       "link": "Read our privacy policy"
     },
     "journal": {
       "eyebrow": "THE REWIRE BLOG",
-      "heading": "A little perspective on your screen time.",
+      "heading": "Which blocker fits your habits?",
       "link": "All articles",
       "featured": "START HERE",
       "slug": "rewire-vs-opal-one-sec-brick",
       "title": "Rewire, Opal, one sec, or Brick?",
-      "body": "Four ways to interrupt distraction. An honest look at what each does well, where Rewire fits, and how to choose for your habits.",
+      "body": "Compare timed sessions, pauses and physical blockers. We explain where Rewire works well and when another option might suit you better.",
       "cta": "Read the comparison",
       "artLabel": "Four approaches to focus",
       "brands": [
         {
           "name": "Rewire",
-          "detail": "A pause. A choice."
+          "detail": "Focus sessions and pauses"
         },
         {
           "name": "Opal",
@@ -491,7 +491,7 @@
       ]
     },
     "footer": {
-      "tagline": "Interrupt the reflex. Reclaim the moment.",
+      "tagline": "A pause before a quick check turns into a long scroll.",
       "studio": "Made by Scruffy Hipster Ltd",
       "links": [
         {
@@ -525,8 +525,8 @@
       "contents": "In this article",
       "related": "Keep reading",
       "disclosure": "Written by the makers of Rewire. Our comparisons explain both the strengths and the trade-offs, with links to official sources.",
-      "ctaTitle": "Put a little space between you and the scroll.",
-      "ctaBody": "Choose your distractions. Start a session. Give yourself a moment to decide."
+      "ctaTitle": "Ready to try a focus session?",
+      "ctaBody": "Pick an app you often open without thinking and block it for the next task on your list."
     }
   }
 }

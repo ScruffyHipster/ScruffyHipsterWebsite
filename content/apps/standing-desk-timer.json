@@ -8,9 +8,9 @@
   "operatingSystem": "macOS",
   "applicationCategory": "DesktopApplication",
   "heroTitle": "Standing Desk Timer",
-  "tagline": "A quiet Mac menu bar timer for sit, stand, and movement habits.",
-  "shortDescription": "A macOS menu bar app for sit, stand, and movement reminders through the workday.",
-  "longDescription": "Standing Desk Timer is for people who own a sit-stand desk and still forget to use it. It keeps the current rhythm in the menu bar and gives clear prompts when it is time to switch.",
+  "tagline": "Get a reminder on your Mac when it’s time to sit, stand or move. The timer lives in your menu bar.",
+  "shortDescription": "A Mac menu bar timer that reminds you when to sit, stand or take a movement break.",
+  "longDescription": "It’s easy to spend all morning sitting at a standing desk. I wanted the reminder to appear where you’re already looking, with the next change a click away.",
   "appStoreUrl": "https://apps.apple.com/gb/app/standing-desk-coach-timer/id6764410528?mt=12",
   "icon": "/assets/StandingDeskIcon-iOS-Dark-1024x1024@1x.png",
   "iconAlt": "Standing Desk Timer icon",
@@ -32,24 +32,24 @@
       "alt": "Standing Desk Timer reminder overlay preview"
     }
   ],
-  "featureHeading": "A small rhythm for long workdays",
-  "featureIntro": "Start a posture cycle from the menu bar, get a prompt at the right time, and keep moving without adding another dashboard.",
+  "featureHeading": "Set a routine for your working day.",
+  "featureIntro": "Choose how long to spend sitting, standing and moving. You can pause the timer whenever you need to.",
   "features": [
     {
-      "title": "Menu Bar Timer",
-      "body": "Start, pause, resume, reset, and switch posture from a compact menu bar panel."
+      "title": "Menu bar controls",
+      "body": "Start, pause, resume or reset the timer from the menu bar. You can also switch between sitting and standing early."
     },
     {
-      "title": "Configurable Intervals",
-      "body": "Choose a preset rhythm or set your own sit, stand, and movement durations."
+      "title": "Custom intervals",
+      "body": "Pick a preset or choose how many minutes to spend on each activity."
     },
     {
-      "title": "Posture Reminders",
-      "body": "Use regular macOS notifications or an overlay when it is time to stand, sit, move, snooze, or wrap up."
+      "title": "Reminders",
+      "body": "Choose a Mac notification or an on-screen reminder. Switch position, snooze the reminder or finish for the day."
     },
     {
-      "title": "Daily Totals",
-      "body": "Track today’s sitting, standing, and movement time locally."
+      "title": "Daily totals",
+      "body": "See how much time you’ve spent sitting, standing and moving today."
     }
   ],
   "seoApplicationSubCategory": "Standing Desk Timer",
@@ -61,12 +61,12 @@
     "Optional launch at login",
     "Local daily sitting, standing, and movement totals"
   ],
-  "privacySummary": "Standing Desk Timer stores timer settings locally and uses limited anonymous TelemetryDeck analytics. No ads or cross-app tracking are used.",
+  "privacySummary": "Your settings and daily totals stay on your Mac. The app uses TelemetryDeck for limited anonymous analytics. It has no ads or cross-app tracking.",
   "privacySlug": "standing-desk-timer",
   "yearLabel": "2026",
   "seo": {
     "title": "Standing Desk Timer for macOS | Scruffyhipster",
-    "description": "Standing Desk Timer is a quiet macOS menu bar app for sit, stand, and movement reminders with local daily totals.",
+    "description": "Set reminders to sit, stand and move from your Mac menu bar. Choose your own intervals and see your daily totals in Standing Desk Timer.",
     "keywords": [
       "standing desk timer",
       "macOS standing desk app",

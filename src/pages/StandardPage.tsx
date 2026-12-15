@@ -2,6 +2,7 @@ import { Link, useParams } from "react-router-dom";
 import { NotFoundPage } from "./NotFoundPage";
 import { Reveal } from "../components/Reveal";
 import { Seo } from "../components/Seo";
+import { StudioIntro } from "../features/studio/StudioIntro";
 import { siteConfig } from "../content/site";
 import {
   standardPagesBySlug,
@@ -55,6 +56,20 @@ function StandardSection({
   index: number;
 }) {
   if (section.type === "hero") {
+    if (section.illustration) {
+      return (
+        <StudioIntro
+          scene={section.illustration}
+          content={{
+            eyebrow: section.eyebrow ?? "",
+            heading: section.heading,
+            paragraphs: section.body ? [section.body] : []
+          }}
+        >
+          {section.links?.length ? <StandardLinks links={section.links} /> : null}
+        </StudioIntro>
+      );
+    }
     return (
       <section className="section-block page-hero">
         <div className="container">
@@ -62,7 +77,7 @@ function StandardSection({
             {section.eyebrow ? <p className="eyebrow">{section.eyebrow}</p> : null}
             <h1>{section.heading}</h1>
             {section.body ? <p>{section.body}</p> : null}
-            {section.links?.length ? <StandardLinks links={section.links} /> : null}
+            {section.links?.length ? <div className="studio-actions"><StandardLinks links={section.links} /></div> : null}
           </Reveal>
         </div>
       </section>
@@ -157,7 +172,7 @@ function StandardSection({
             {section.eyebrow ? <p className="eyebrow">{section.eyebrow}</p> : null}
             <h2>{section.heading}</h2>
             {section.body ? <p>{section.body}</p> : null}
-            {section.links?.length ? <StandardLinks links={section.links} /> : null}
+            {section.links?.length ? <div className="studio-actions"><StandardLinks links={section.links} /></div> : null}
           </Reveal>
         </div>
       </section>
@@ -171,7 +186,7 @@ function StandardSection({
           {section.eyebrow ? <p className="eyebrow">{section.eyebrow}</p> : null}
           {section.heading ? <h2>{section.heading}</h2> : null}
         </Reveal>
-        <div className="feeding-faq-list">
+        <div className="studio-list studio-faq">
           {section.items.map((item) => (
             <Reveal key={item.question} delayMs={Math.min(index * 40, 160)}>
               <details>
@@ -192,10 +207,10 @@ function StandardLinks({
   links: Array<{ label: string; url: string; style?: "primary" | "secondary" }>;
 }) {
   return (
-    <div className="hero-actions">
+    <>
       {links.map((link) => {
-        const className = `btn ${
-          link.style === "secondary" ? "btn-secondary" : "btn-primary"
+        const className = `studio-button ${
+          link.style === "secondary" ? "studio-outline" : ""
         }`;
         return link.url.startsWith("/") ? (
           <Link className={className} key={link.url} to={link.url}>
@@ -206,13 +221,13 @@ function StandardLinks({
             className={className}
             href={link.url}
             key={link.url}
-            target="_blank"
+            target={link.url.startsWith("mailto:") ? undefined : "_blank"}
             rel="noopener noreferrer"
           >
             {link.label}
           </a>
         );
       })}
-    </div>
+    </>
   );
 }

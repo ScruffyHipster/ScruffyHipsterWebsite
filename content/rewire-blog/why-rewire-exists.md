@@ -3,7 +3,7 @@ title: "Why Rewire exists"
 description: "Why Rewire uses interruption, friction, and simple focus sessions instead of motivation streaks."
 publishedAt: "2026-07-10"
 updatedAt: ""
-excerpt: "A short note on building Rewire around the moment distraction actually happens."
+excerpt: "You pick up your phone to check the time. A minute later, you’re reading the news. That little detour is why I built Rewire."
 tags: "focus, screen time, product"
 published: true
 ogImage: "/assets/rewire/app-store/rewire-icon.jpg"

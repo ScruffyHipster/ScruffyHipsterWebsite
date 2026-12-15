@@ -251,6 +251,10 @@
   "footerLabel": "Περισσότερα από τη ScruffyHipster",
   "footerLinks": [
     {
+      "label": "Πολιτική απορρήτου (στα αγγλικά)",
+      "href": "/privacy/compact/"
+    },
+    {
       "label": "Όλες οι εφαρμογές (στα αγγλικά)",
       "href": "/apps/"
     },

@@ -5,7 +5,7 @@ description: "Spit-up is usually ordinary baby reflux. Learn what normal regurgi
 publishedAt: "2026-09-10"
 published: true
 category: "Breastfeeding support"
-excerpt: "That milk patch can look alarming. Here is the useful difference between ordinary reflux, vomiting and signs that deserve medical advice."
+excerpt: "A patch of milk on your shoulder can be worrying. This guide explains the difference between reflux and vomiting, and when to ask for medical advice."
 tags: "baby spit up vs reflux, newborn spit up, baby reflux symptoms, reflux in breastfed babies, silent reflux baby, baby projectile vomiting"
 ogImage: "/assets/breastfeeding-blog/baby-spit-up-vs-reflux.jpg"
 ogImageAlt: "A parent holds a content baby upright against a muslin cloth after a feed while another parent sits close by in a warm family room."

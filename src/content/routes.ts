@@ -5,6 +5,8 @@ import { standardPages } from "./standardPages";
 import { canonicalPath } from "../seo/canonical";
 
 export const APP_BASE_PATH = "/apps";
+export const AI_WORKSHOPS_PATH = "/ai";
+export const AI_PLAYBOOK_SENT_PATH = `${AI_WORKSHOPS_PATH}/playbook-sent`;
 export const PRIVACY_BASE_PATH = "/privacy";
 export const REWIRE_BASE_PATH = "/rewire";
 export const REWIRE_BLOG_BASE_PATH = `${REWIRE_BASE_PATH}/blog`;
@@ -45,6 +47,8 @@ export const publicRoutePaths = [
   canonicalPath(MILK_STORAGE_CALCULATOR_PATH),
   canonicalPath(APP_BASE_PATH),
   canonicalPath("/about"),
+  canonicalPath(AI_WORKSHOPS_PATH),
+  canonicalPath(AI_PLAYBOOK_SENT_PATH),
   ...apps.filter((app) => app.slug !== "rewire").map(appRoutePath),
   ...privacyPolicies.map(privacyRoutePath),
   ...standardPages.map((page) => canonicalPath(`/${page.slug}`))

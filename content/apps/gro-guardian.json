@@ -5,9 +5,9 @@
   "published": true,
   "name": "Gro Guardian",
   "heroTitle": "Gro Guardian",
-  "tagline": "A small plant care companion for watering, light, and regular attention.",
-  "shortDescription": "An iPhone plant care app with reminders, scheduled tasks, and a camera-based light meter.",
-  "longDescription": "Gro Guardian keeps plant care practical: water, rotate, feed, and check light. It is for people who like plants but do not want another complicated tracking system.",
+  "tagline": "See which plants need watering and use your iPhone camera to check how much light they get.",
+  "shortDescription": "Plan watering and feeding reminders for each plant, then check the light with your iPhone camera.",
+  "longDescription": "It’s easy to remember the plant on your desk and forget the one on the landing. I built Gro Guardian so you can see what each plant needs next and keep track of what you’ve already done.",
   "appStoreUrl": "https://apps.apple.com/gb/app/gro-guardian-smart-plant-care/id6754946255",
   "icon": "/assets/groGuardianLogo.png",
   "iconAlt": "Gro Guardian icon",
@@ -29,24 +29,24 @@
       "alt": "Gro Guardian task scheduling screen"
     }
   ],
-  "featureHeading": "Plant care as a quiet routine",
-  "featureIntro": "Keep the next care task visible, use light as a guide, and let the routine stay small.",
+  "featureHeading": "What needs watering today?",
+  "featureIntro": "Give each plant its own schedule and check your whole collection in one place.",
   "features": [
     {
-      "title": "Simple Plant Dashboard",
-      "body": "See each plant with its next useful action: water, rotate, feed, or check in."
+      "title": "Your plants at a glance",
+      "body": "See which plants are due for watering, feeding, a turn or a quick check."
     },
     {
-      "title": "Watering Reminders",
-      "body": "Simple schedules and reminders for care that is easy to forget."
+      "title": "Watering reminders",
+      "body": "Set a watering schedule for each plant and get a reminder when it’s due."
     },
     {
-      "title": "Live Light Meter",
-      "body": "Use the camera to estimate light and make better placement decisions."
+      "title": "Light meter",
+      "body": "Use your camera to estimate the light in different spots before you move a plant."
     },
     {
-      "title": "Scheduled Tasks",
-      "body": "Plan care, log completions, and keep the routine light."
+      "title": "Care history",
+      "body": "Schedule jobs like feeding or rotating a pot, then mark them as done."
     }
   ],
   "structuredData": {
@@ -59,7 +59,7 @@
       "Scheduled plant care tasks"
     ]
   },
-  "privacySummary": "Gro Guardian uses camera access for the light meter and notifications for reminders. No ads or tracking are used.",
+  "privacySummary": "Gro Guardian uses the camera for the light meter and notifications for reminders. It has no ads or tracking.",
   "yearLabel": "2025",
   "seo": {
     "title": "Gro Guardian | Simple Plant Care App",

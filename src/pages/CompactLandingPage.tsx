@@ -1,3 +1,4 @@
+import { StudioMark } from "../components/StudioMark";
 import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
@@ -92,7 +93,7 @@ export function CompactLandingPage({ locale: localeId }: { locale?: string }) {
       <main id="compact-main">
         <section className="cm-hero cm-container">
           <div className="cm-hero-copy">
-            <h1><span className="cm-eyebrow cm-hero-eyebrow"><span className="cm-live-dot" />{content.eyebrow}</span>{" "}{content.headline[0]}<br /><span>{content.headline[1]}</span></h1>
+            <h1><span className="cm-eyebrow cm-hero-eyebrow">{content.eyebrow}</span>{" "}{content.headline[0]}<br /><span>{content.headline[1]}</span></h1>
             <p className="cm-intro">{content.intro}</p>
             <div className="cm-actions"><a className="cm-button" href={storeUrl}>{content.primaryCta}<span aria-hidden="true">{decoration.arrow}</span></a><a className="cm-text-link" href="#mirror-demo">{content.secondaryCta}<span aria-hidden="true">{decoration.down}</span></a></div>
             <p className="cm-platform"><span aria-hidden="true">{decoration.device}</span>{content.platform}<a className="cm-store-link" href={storeUrl}>{content.availability}</a></p>
@@ -117,7 +118,7 @@ export function CompactLandingPage({ locale: localeId }: { locale?: string }) {
         <section className="cm-faq cm-container" id="questions"><p className="cm-eyebrow">{content.brand}</p><h2>{content.faqHeading}</h2><div>{content.faqs.map((faq) => <details key={faq.question}><summary>{faq.question}<span aria-hidden="true">{decoration.plus}</span></summary><p>{faq.answer}</p></details>)}</div></section>
         <section className="cm-closing" id="availability"><div className="cm-container"><p className="cm-eyebrow">{content.closingEyebrow}</p><h2>{content.closingHeading}</h2><p>{content.closingBody}</p><a className="cm-button" href={storeUrl}>{content.closingCta}<span aria-hidden="true">{decoration.arrow}</span></a></div></section>
       </main>
-      <footer className="cm-footer cm-container"><Link className="cm-wordmark" to="/">{content.brand}<small>{content.studio}</small></Link><nav aria-label={content.footerLabel}>{content.footerLinks.map((item) => <Link key={item.href} to={item.href}>{item.label}</Link>)}</nav>{languageSelect(false)}<span>{content.copyright}</span></footer>
+      <footer className="cm-footer cm-container"><Link className="cm-wordmark" to="/">{content.brand}<small><StudioMark />{content.studio}</small></Link><nav aria-label={content.footerLabel}>{content.footerLinks.map((item) => <Link key={item.href} to={item.href}>{item.label}</Link>)}</nav>{languageSelect(false)}<span>{content.copyright}</span></footer>
     </div>
   );
 }

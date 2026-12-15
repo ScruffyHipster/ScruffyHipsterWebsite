@@ -21,15 +21,15 @@
     "A little closer.",
     "A little clearer."
   ],
-  "intro": "The last look before you leave. The smallest touch-up along the way. Meet Compact Mirror, your pocket mirror with a closer view and light you can make your own.",
+  "intro": "Check your eyeliner, tidy a brow or touch up your lipstick. Compact Mirror turns your front camera into a mirror with adjustable light and up to 5× zoom.",
   "primaryCta": "View on the App Store",
   "secondaryCta": "Try the mirror",
   "platform": "Made for iPhone and iPad",
-  "heroNote": "Small details. A little more confidence.",
+  "heroNote": "Try locking the view on one eye.",
   "demo": {
     "label": "Interactive Compact Mirror app demo",
-    "caption": "App UI recreation · illustrative portrait · Mirror+ features enabled",
-    "hint": "Try the controls. Just like in Compact Mirror.",
+    "caption": "Sample portrait · Mirror+ features shown",
+    "hint": "Try the mirror controls.",
     "portraitAlt": "Illustrative portrait used to demonstrate magnification and lighting",
     "featuresLabel": "Choose a detail to magnify",
     "features": [
@@ -80,7 +80,7 @@
     "zoomSuffix": "×",
     "statusTime": "9:41",
     "statusIcons": "▮▮▮ ▰",
-    "help": "Tap the zoom to cycle. Hold it to open the ruler. Use the viewfinder to choose a feature.",
+    "help": "Tap the zoom level to change it, or press and hold for finer control. Tap the viewfinder to choose a feature to follow.",
     "zoomHint": "Tap to cycle zoom. Hold, then drag left to zoom in or right to zoom out. Use the arrow keys to open precise zoom.",
     "featureLock": "Feature lock",
     "unlock": "Unlock",
@@ -118,7 +118,7 @@
       "Privacy Policy",
       "Rate on the App Store"
     ],
-    "settingsNote": "Interactive website preview. Camera settings are illustrative; no camera or account is connected.",
+    "settingsNote": "This preview uses a sample portrait. It doesn’t connect to your camera or account.",
     "resolutions": [
       {
         "label": "720p",
@@ -133,21 +133,21 @@
         "detail": "3840 × 2160"
       }
     ],
-    "resolutionNote": "Higher resolution preserves more detail when you zoom. Available quality depends on your front camera; Compact Mirror uses a lower resolution when needed. 4K may use more battery and produce more heat."
+    "resolutionNote": "Higher resolution keeps more detail when you zoom. Compact Mirror adjusts to what your front camera supports. Using 4K may use more battery and make your device warmer."
   },
   "ribbon": [
     "Up to 5× magnification",
     "Adjustable screen light",
     "On-device camera processing"
   ],
-  "storyEyebrow": "LESS FUSS. MORE FOCUS.",
-  "storyHeading": "Made for the little things.",
-  "storyIntro": "A few thoughtful tools. Right where you need them.",
+  "storyEyebrow": "HOW COMPACT WORKS",
+  "storyHeading": "A closer look.",
+  "storyIntro": "See how the mirror follows you as you move and how to adjust the light for the room you’re in.",
   "steps": [
     {
       "number": "01",
-      "title": "Start with you.",
-      "body": "Open Compact Mirror to your front-camera reflection. No photo to take. No camera roll to scroll through. Just a moment to check in.",
+      "title": "Open the mirror.",
+      "body": "Open Compact Mirror and you’ll see your reflection straight away. You can check it without taking a photo.",
       "detail": "A full-screen mirror",
       "feature": "face",
       "zoom": 1,
@@ -155,8 +155,8 @@
     },
     {
       "number": "02",
-      "title": "Get closer to the detail.",
-      "body": "A stray brow. The edge of your eyeliner. Pinch to magnify up to 5×, or choose a preset for a closer look.",
+      "title": "Zoom in.",
+      "body": "Pinch to zoom in on a stray brow hair or the edge of your eyeliner. You can also tap a preset for a closer look.",
       "detail": "From 1× to 5×",
       "feature": "face",
       "zoom": 3,
@@ -165,9 +165,9 @@
     },
     {
       "number": "03",
-      "title": "Keep your focus.",
-      "body": "Select an eye, both eyes, your nose or lips. Feature lock follows the area you choose as you move, so you can concentrate on the touch-up.",
-      "detail": "Your chosen feature, in view",
+      "title": "Keep one detail in view.",
+      "body": "Choose one eye, both eyes, your nose or your lips. Feature lock keeps that part of your face in view as you move.",
+      "detail": "Feature lock",
       "feature": "lips",
       "zoom": 2,
       "light": false
@@ -175,21 +175,21 @@
     {
       "number": "04",
       "title": "Find your light.",
-      "body": "Give your reflection a little light. Adjust the intensity and move between warm, neutral and cool tones to suit the moment.",
-      "detail": "Light that feels right",
+      "body": "Your screen lights your face. Adjust the brightness and choose a warm, neutral or cool tone.",
+      "detail": "Adjustable brightness and warmth",
       "feature": "face",
       "zoom": 1,
       "light": true,
       "panel": "lighting"
     }
   ],
-  "momentsEyebrow": "A MOMENT, JUST FOR YOU.",
-  "momentsHeading": "Out the door.\nInto your day.",
+  "momentsEyebrow": "COMPACT IN USE",
+  "momentsHeading": "A mirror wherever\nyou need one.",
   "moments": [
     {
       "time": "08:45",
       "title": "Before the first meeting.",
-      "body": "One last check, without leaving your desk.",
+      "body": "Check your reflection without leaving your desk.",
       "image": {
         "src": "/assets/compact/moment-meeting-v2.webp",
         "alt": "Illustration of a woman checking her reflection in Compact Mirror at her desk before a meeting."
@@ -198,7 +198,7 @@
     {
       "time": "18:30",
       "title": "On the way to dinner.",
-      "body": "A quick touch-up. A closer look. Ready.",
+      "body": "Touch up your lipstick, even in low light.",
       "image": {
         "src": "/assets/compact/moment-dinner-v11.webp",
         "alt": "Illustration of a woman applying makeup while using Compact Mirror on a phone stand before dinner."
@@ -207,17 +207,17 @@
     {
       "time": "22:15",
       "title": "At the end of the day.",
-      "body": "A familiar face, in a softer light.",
+      "body": "Turn down the brightness for a softer glow.",
       "image": {
         "src": "/assets/compact/moment-evening-v2.webp",
         "alt": "Illustration of a woman checking her reflection with Compact Mirror’s warm screen light at the end of the day."
       }
     }
   ],
-  "privacyEyebrow": "YOUR REFLECTION STAYS YOURS.",
-  "privacyHeading": "A mirror.\nNot a camera roll.",
+  "privacyEyebrow": "PRIVACY",
+  "privacyHeading": "Your reflection\nstays with you.",
   "privacyBody": "Camera images and facial landmarks are processed on your device. Compact Mirror does not save or upload them. No account, microphone or photo-library access is needed.",
-  "faqHeading": "A few things to know.",
+  "faqHeading": "Before you download.",
   "faqs": [
     {
       "question": "What makes Compact Mirror different from the Camera app?",
@@ -244,12 +244,16 @@
       "answer": "Visit Compact Mirror on the App Store for iPhone and iPad. The listing has the latest availability and device compatibility details."
     }
   ],
-  "closingEyebrow": "A SMALL SPACE FOR YOUR EVERYDAY.",
-  "closingHeading": "Your next little essential.",
-  "closingBody": "Your everyday mirror for iPhone and iPad.",
+  "closingEyebrow": "COMPACT FOR IPHONE AND IPAD",
+  "closingHeading": "Keep a mirror in your pocket.",
+  "closingBody": "Take a closer look whenever you need one.",
   "closingCta": "View on the App Store",
   "footerLabel": "More from ScruffyHipster",
   "footerLinks": [
+    {
+      "label": "Privacy policy",
+      "href": "/privacy/compact/"
+    },
     {
       "label": "All apps",
       "href": "/apps/"

@@ -2,28 +2,361 @@
   "published": true,
   "route": "/",
   "seo": {
-    "title": "Scruffyhipster | Software for Intentional Computing",
-    "description": "Scruffyhipster is an independent Apple software studio building quiet tools for focus, recovery, habits, and everyday systems.",
+    "title": "Apps & AI for Small Businesses and Agencies | Scruffyhipster",
+    "description": "Independent UK iOS engineer with over a decade of experience. I help small businesses choose and set up apps and AI tools, and help agencies fix and launch iOS apps.",
     "keywords": [
-      "Scruffyhipster",
-      "intentional computing",
-      "indie app studio",
-      "Apple productivity apps",
-      "focus apps",
-      "behavioural tools"
+      "apps for small businesses",
+      "AI tools for small businesses",
+      "iOS app rescue",
+      "white-label iOS developer",
+      "iOS developer for agencies",
+      "iOS app maintenance",
+      "App Store rejection help",
+      "AI training for developers",
+      "Scruffyhipster"
     ],
     "ogImage": "/og-default.png"
   },
   "hero": {
-    "eyebrow": "Independent Apple Software Studio",
+    "eyebrow": "Senior iOS engineer · 10+ years’ experience",
+    "heading": "Apps & AI, sorted.",
     "paragraphs": [
-      "Most apps are designed to keep you engaged.",
-      "I’m building software designed to help you focus, recover, create, and get back to what matters.",
-      "No feeds. No dark patterns. No attention traps."
+      "I help small businesses choose and set up apps and AI tools. I also build, fix and launch iOS apps for agencies and well-known brands."
     ],
     "cta": {
-      "label": "contact",
+      "label": "Small businesses",
+      "url": "#small-business"
+    },
+    "secondaryCta": {
+      "label": "Agencies",
+      "url": "#services"
+    },
+    "animationLabel": "Pause mascot animation"
+  },
+  "smallBusiness": {
+    "eyebrow": "For small businesses",
+    "heading": "Not sure where to start?",
+    "body": "Tell me about one job that eats up your week. I’ll explain your options and give you a separate quote for any setup work.",
+    "examples": [
+      {
+        "heading": "Could I use what I already have?",
+        "body": "If you’re copying bookings into a spreadsheet, we’ll check whether your booking system can update it for you."
+      },
+      {
+        "heading": "Would AI save me time?",
+        "body": "If you keep answering the same enquiries, we can test whether AI drafts a useful reply. You check it before it goes out."
+      },
+      {
+        "heading": "Do I need my own app?",
+        "body": "If customers keep calling to check an order, we’ll compare an off-the-shelf tool with a custom app and weigh up the costs."
+      }
+    ],
+    "cta": "Ask for a setup quote",
+    "link": {
+      "label": "AI and app setup for small businesses",
+      "url": "/small-business/"
+    },
+    "sessionIntro": "Want to talk it through first?",
+    "sessionBody": "In 60 minutes we’ll look at one task, decide whether AI could help and agree what to try next. I’ll send you written notes.",
+    "emailSubject": "Getting started with apps and AI for my business"
+  },
+  "stuck": {
+    "eyebrow": "Troubleshooting",
+    "heading": "Where’s it stuck?",
+    "body": "",
+    "items": [
+      {
+        "heading": "You can’t get a build onto the App Store",
+        "body": "I check where the release failed, from signing in Xcode to uploading the build. If App Review rejected it, I check the app against the reviewer’s notes and draft a reply."
+      },
+      {
+        "heading": "You inherited an app with no documentation",
+        "body": "I get the app building from a fresh checkout, map its dependencies and find out who has access to the signing keys and App Store account."
+      },
+      {
+        "heading": "Your iOS developer left",
+        "body": "I compare the last TestFlight build with the code in your repository and work out what’s left to deliver."
+      },
+      {
+        "heading": "An iOS update broke the app",
+        "body": "I reproduce the issue on the affected version, check crash reports and test the fix on older versions too."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "For agencies",
+    "heading": "Get a stalled iOS app moving.",
+    "body": "An audit tells you what’s wrong and what it’ll cost to fix. If you already know what’s blocking the release, we can go straight to a sprint.",
+    "items": [
+      {
+        "label": "Start here",
+        "heading": "Unstuck audit",
+        "price": "£750 fixed",
+        "meta": "One week",
+        "body": "I review the code, crash reports and App Store Connect using read-only access. Within a week, you’ll have a written diagnosis and a costed plan.",
+        "includes": [
+          "A report that scores the app’s health",
+          "Fixes in priority order, with an estimate in hours for each",
+          "My recommendation on whether to repair or rebuild",
+          "Your agency’s branding on the report if you’d like it"
+        ]
+      },
+      {
+        "label": "Fix one thing",
+        "heading": "Unstuck sprint",
+        "price": "From £2,500",
+        "meta": "One to two weeks",
+        "body": "We agree on one problem and a fixed price. I work through the fix and deliver a build via TestFlight or the App Store.",
+        "includes": [
+          "App Store rejections and review replies",
+          "Crashes, hangs and failing builds",
+          "Release issues after an iOS or Xcode update",
+          "Unfinished features holding up a release"
+        ]
+      },
+      {
+        "label": "Extend your team",
+        "heading": "White-label iOS delivery",
+        "price": "From £550 a day",
+        "meta": "By the week or the project",
+        "body": "I join your team, work in your repository and use your agency’s email and tools when speaking to clients.",
+        "includes": [
+          "New features in Swift and SwiftUI",
+          "Moving existing UIKit screens to SwiftUI",
+          "Apple Watch apps and widgets",
+          "Interface refinements, testing and App Store submission"
+        ]
+      },
+      {
+        "label": "After launch",
+        "heading": "App care",
+        "price": "From £600 a month",
+        "meta": "Monthly plans",
+        "body": "I monitor crashes and check how upcoming iOS changes will affect your app. Choose a monthly plan for the level of support you need.",
+        "includes": [
+          "Readiness checks for every iOS release",
+          "Investigation of crashes and issues raised in reviews",
+          "SDK, dependency and policy updates",
+          "Small, regular releases on the Maintain and Partner plans"
+        ]
+      }
+    ],
+    "processLabel": "See how we can work together"
+  },
+  "ship": {
+    "eyebrow": "How I work",
+    "heading": "From the first build to the next release.",
+    "body": "Your team can review the code and try the app on a real device as we go.",
+    "steps": [
+      {
+        "heading": "Scope",
+        "body": "After our first call, I put the scope and price in writing. We agree on what the app needs to do before I start."
+      },
+      {
+        "heading": "Build",
+        "body": "I send small, reviewable changes in Swift and SwiftUI. You get a new TestFlight build each week."
+      },
+      {
+        "heading": "Ship",
+        "body": "I prepare the screenshots, store listing, privacy labels and review notes. I handle signing, submission and any follow-up with App Review."
+      },
+      {
+        "heading": "Monitor",
+        "body": "After each release, I check crash reports, reviews and analytics for signs that something’s gone wrong."
+      },
+      {
+        "heading": "Maintain",
+        "body": "I check what needs to change when iOS, Xcode or App Store policies change, then plan the next update with you."
+      }
+    ],
+    "loopLabel": "Back to planning the next release.",
+    "proof": {
+      "eyebrow": "Independent apps",
+      "heading": "Selected work.",
+      "body": "I’ve launched nine apps of my own. Here’s a closer look at three of them.",
+      "linkLabel": "All apps",
+      "linkUrl": "/apps/",
+      "projects": [
+        {
+          "slug": "breast-feeding-tracker",
+          "title": "Kit Baby Tracker",
+          "body": "Parents can time a feed on Apple Watch even when their iPhone is out of reach. The timer syncs when the devices reconnect."
+        },
+        {
+          "slug": "smarty-colours",
+          "title": "SmartyColours",
+          "body": "Children can tap to fill a shape or draw freely with Apple Pencil on iPad."
+        },
+        {
+          "slug": "compact",
+          "title": "Compact",
+          "body": "A pocket mirror that keeps your eye or lips in view as you move, even at 5× magnification."
+        }
+      ]
+    }
+  },
+  "ai": {
+    "eyebrow": "AI services",
+    "heading": "AI in your codebase.",
+    "body": "I use AI coding agents to build and test my own apps. I can set them up for your project and show your team how to review the changes.",
+    "items": [
+      {
+        "heading": "AI setup",
+        "price": "From £1,800",
+        "meta": "One week, fixed price",
+        "body": "I set up coding agents to build and test your app using your team’s existing tools.",
+        "includes": [
+          "Project instructions and reusable skills",
+          "Commands to build the app and run tests in the simulator",
+          "App Store Connect and release automation",
+          "Rules for permissions, secrets and client code"
+        ]
+      },
+      {
+        "heading": "AI training",
+        "price": "From £1,200 per half-day",
+        "meta": "Up to eight people",
+        "body": "Your team picks a real task from the backlog. We use an AI agent to build, review and ship the change during the workshop.",
+        "includes": [
+          "Turning a ticket into a plan and a prompt",
+          "Checking AI changes against your tests and requirements",
+          "Spotting mistakes an agent can miss",
+          "A written playbook to keep"
+        ]
+      },
+      {
+        "heading": "AI features for client apps",
+        "price": "Quoted per feature",
+        "meta": "From feasibility to release",
+        "body": "I can add chat, summaries or content generation to an existing iOS app and assess whether the model can run on the device.",
+        "includes": [
+          "Feasibility and cost check first",
+          "Model choice, privacy and App Review risk",
+          "Native SwiftUI interface",
+          "Monitoring and maintenance after launch"
+        ]
+      }
+    ],
+    "link": {
+      "label": "Explore AI workshops",
+      "url": "/ai/"
+    }
+  },
+  "care": {
+    "eyebrow": "Care plans",
+    "heading": "Ongoing app support.",
+    "body": "Choose a monthly plan for your live app. I’ll quote separately for new features or a rebuild before work starts.",
+    "plans": [
+      {
+        "heading": "Watch",
+        "price": "From £600",
+        "period": "a month",
+        "badge": "",
+        "body": "For a stable app you want someone to keep an eye on.",
+        "includes": [
+          "Weekly checks of crash reports and App Store reviews",
+          "Checks for upcoming iOS, SDK and policy changes",
+          "A monthly update you can send to your client",
+          "Priority when booking a sprint"
+        ]
+      },
+      {
+        "heading": "Maintain",
+        "price": "From £1,500",
+        "period": "a month",
+        "badge": "Monthly releases",
+        "body": "For an app that needs regular fixes and small improvements.",
+        "includes": [
+          "Everything in Watch",
+          "8 hours of changes each month",
+          "One release each month",
+          "Dependency and Xcode updates"
+        ]
+      },
+      {
+        "heading": "Partner",
+        "price": "From £3,200",
+        "period": "a month",
+        "badge": "",
+        "body": "For several client apps or one app with a busy release schedule.",
+        "includes": [
+          "Everything in Maintain",
+          "20 hours of changes each month",
+          "Roadmap planning with your team",
+          "A same-day reply if a release is blocked"
+        ]
+      }
+    ]
+  },
+  "who": {
+    "eyebrow": "Who you hire",
+    "heading": "You work directly with me.",
+    "paragraphs": [
+      "I’m the UK-based engineer behind Scruffyhipster. In over a decade of iOS development, I’ve worked with many well-known brands across sport, news, parking and home security.",
+      "I also run my own small business. When someone emails support about one of my apps, I’m the person who reads the message, finds the cause and ships the fix."
+    ],
+    "facts": [
+      {
+        "label": "Stack",
+        "body": "Swift, SwiftUI and UIKit"
+      },
+      {
+        "label": "Platforms",
+        "body": "iPhone, iPad, Apple Watch and Mac"
+      },
+      {
+        "label": "Working style",
+        "body": "Fixed scope, weekly demos, written updates"
+      },
+      {
+        "label": "AI",
+        "body": "Agents do the repetitive work. I review every change."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "heading": "Working with me.",
+    "items": [
+      {
+        "question": "Will our client know you’re involved?",
+        "answer": "That’s up to you. I can work as part of your team using your agency’s email and tools, or you can introduce me as a specialist partner."
+      },
+      {
+        "question": "What access do you need for an audit?",
+        "answer": "Read-only access to your code repository, App Store Connect and any crash reporting or analytics tools you use. I won’t change anything during the audit."
+      },
+      {
+        "question": "What if the app isn’t worth rescuing?",
+        "answer": "I’ll explain why and compare the costs of fixing it and rebuilding it. You can take the report to any developer."
+      },
+      {
+        "question": "How do payments work?",
+        "answer": "Fixed-price work is 50% upfront and 50% on delivery. Care plans are billed monthly."
+      },
+      {
+        "question": "Do I need a technical brief to get started?",
+        "answer": "No. Tell me about a job that takes too long, a problem your customers keep running into or an idea you’d like to try. I’ll help you work out the next step and what it would cost."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "heading": "What would you like to make easier?",
+    "body": "Tell me what’s taking up your time or holding up a release. A few lines are enough. I’ll reply within two working days with a suggested next step and a price.",
+    "emailSubject": "Help with my business or app",
+    "buttonPrefix": "Email",
+    "secondaryCta": {
+      "label": "Use the contact form",
       "url": "/about/#contact"
     }
+  },
+  "navigation": {
+    "work": "Work",
+    "services": "Services",
+    "ai": "AI workshops",
+    "about": "About",
+    "contact": "Let’s talk",
+    "menu": "Menu"
   }
 }

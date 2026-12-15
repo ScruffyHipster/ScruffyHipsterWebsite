@@ -251,6 +251,10 @@
   "footerLabel": "Więcej od ScruffyHipster",
   "footerLinks": [
     {
+      "label": "Polityka prywatności (po angielsku)",
+      "href": "/privacy/compact/"
+    },
+    {
       "label": "Wszystkie aplikacje (po angielsku)",
       "href": "/apps/"
     },

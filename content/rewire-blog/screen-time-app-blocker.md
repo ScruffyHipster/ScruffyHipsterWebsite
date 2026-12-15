@@ -3,7 +3,7 @@ title: "Screen Time App Blocker"
 description: "Understand how Screen Time app blockers work on iPhone and why Apple safeguards matter for reliable, honest blocking."
 publishedAt: "2026-07-10"
 updatedAt: ""
-excerpt: "What a Screen Time app blocker can and cannot honestly promise on iPhone."
+excerpt: "What happens when you tap a blocked app, and which limits still depend on iOS?"
 tags: "screen time, app blocker, iphone"
 published: true
 ogImage: "/assets/rewire/app-store/rewire-icon.jpg"

@@ -9,15 +9,15 @@
   "operatingSystem": "iOS, iPadOS",
   "applicationCategory": "UtilitiesApplication",
   "heroTitle": "A little closer. A little clearer.",
-  "tagline": "Your everyday mirror. Reconsidered.",
-  "shortDescription": "A pocket mirror for iPhone and iPad with up to 5× magnification, adjustable light and facial-feature lock.",
+  "tagline": "A pocket mirror for iPhone and iPad.",
+  "shortDescription": "Zoom in up to 5×, adjust the light and keep an eye or your lips in view as you move.",
   "longDescription": "Compact Mirror turns your front camera into an everyday mirror for makeup, grooming and the little touch-ups in between.",
   "appStoreUrl": "https://apps.apple.com/us/app/makeup-mirror-light-compact/id6814126857",
   "icon": "/assets/compact/app-icon.webp",
   "iconAlt": "Compact Mirror app icon",
   "screenshots": [],
   "featureHeading": "Made for the little things",
-  "featureIntro": "A few thoughtful tools, right where you need them.",
+  "featureIntro": "Adjust the light and zoom, then choose which part of your face to keep in view.",
   "features": [
     {
       "title": "Magnifying mirror, up to 5×",

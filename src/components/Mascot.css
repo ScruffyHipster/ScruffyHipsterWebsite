@@ -1,0 +1,103 @@
+/* The studio mascot flipbook: taps its phone, has an idea, builds it on a laptop, then loops.
+   Six hand-drawn frames sit side by side in mascot-reel.png; the strip steps along behind a square window. */
+
+.mascot {
+  aspect-ratio: 1;
+  width: 100%;
+  overflow: hidden;
+  animation: mascot-scene 7000ms ease-out infinite;
+  transform-origin: 50% 93%;
+}
+
+.mascot-reel {
+  display: block;
+  width: 600%;
+  max-width: none;
+  height: 100%;
+  border-radius: 0;
+  animation: mascot-reel 7000ms step-end infinite;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Frame order: 0-1 phone tap, 2-3 idea, 4-5 laptop. */
+@keyframes mascot-reel {
+  0%,
+  9.714%,
+  14.857%,
+  20% {
+    transform: translateX(0);
+  }
+  7.429%,
+  12.571%,
+  17.714% {
+    transform: translateX(-16.6667%);
+  }
+  27.143%,
+  34.571%,
+  42% {
+    transform: translateX(-33.3333%);
+  }
+  30.857%,
+  38.286%,
+  45.714% {
+    transform: translateX(-50%);
+  }
+  52.857%,
+  57.714%,
+  62.571%,
+  67.429%,
+  72.286%,
+  77.143%,
+  82%,
+  86.857%,
+  91.714%,
+  96.571% {
+    transform: translateX(-66.6667%);
+  }
+  55.286%,
+  60.143%,
+  65%,
+  69.857%,
+  74.714%,
+  79.571%,
+  84.429%,
+  89.286%,
+  94.143% {
+    transform: translateX(-83.3333%);
+  }
+}
+
+/* A small settle each time the scene changes, so the cut reads as a beat. */
+@keyframes mascot-scene {
+  0% {
+    transform: scale(0.95);
+  }
+  2.714% {
+    transform: scale(1);
+  }
+  27.143% {
+    transform: scale(0.95);
+  }
+  29.857% {
+    transform: scale(1);
+  }
+  52.857% {
+    transform: scale(0.95);
+  }
+  55.571% {
+    transform: scale(1);
+  }
+  27.129%,
+  52.843%,
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mascot,
+  .mascot-reel {
+    animation: none;
+  }
+}

@@ -1,3 +1,4 @@
+import { StudioMark } from "./StudioMark";
 const decoration = { arrow: "↗", down: "↓", check: "✓", plus: "+" };
 import type { PropsWithChildren } from "react";
 import { Link, useLocation } from "react-router-dom";
@@ -85,7 +86,7 @@ export function RewireLayout({ children }: PropsWithChildren) {
           ))}
         </div>
         <Link className="rw-credit" to="/">
-          {c.footer.studio}
+          <StudioMark />{c.footer.studio}
         </Link>
       </footer>
     </div>

@@ -398,6 +398,8 @@ function validateCmsContent(content) {
     "home",
     "apps",
     "about",
+    "ai-workshops",
+    "ai-playbook-sent",
     "not-found",
     "rewire-blog",
     "breastfeeding-support",
@@ -531,6 +533,7 @@ function validateCmsContent(content) {
   const reservedTopLevelSlugs = new Set([
     "404",
     "about",
+    "ai",
     "apps",
     "breastfeeding-tracker",
     "index.html",

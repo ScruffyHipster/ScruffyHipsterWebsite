@@ -6,9 +6,9 @@
   "name": "Surge Tracker",
   "applicationCategory": "HealthApplication",
   "heroTitle": "Surge Tracker",
-  "tagline": "A calm, factual timer for labour and practice surges.",
-  "shortDescription": "A calm iPhone timer for labour and practice surges, with recent averages, custom pattern reminders, private iCloud history, and PDF export.",
-  "longDescription": "Surge Tracker keeps timing clear when attention needs to stay elsewhere. Record labour or practice surges, see recent duration and start-to-start averages, and keep a factual history without turning the app into a source of medical advice.",
+  "tagline": "Time each surge and see how far apart they are. Keep practice sessions separate from your labour record.",
+  "shortDescription": "Time surges on iPhone, see recent averages and set reminders for a pattern you choose.",
+  "longDescription": "When you’re timing surges, working out the gap between two start times is one more thing to think about. I built Surge Tracker to do the arithmetic and keep a record you can share with your care team.",
   "appStoreUrl": "https://apps.apple.com/gb/app/contractions-timer-surges/id6787889002",
   "icon": "/assets/surgeTracker/icon.png",
   "iconAlt": "Surge Tracker icon",
@@ -38,32 +38,32 @@
       "alt": "Surge Tracker PDF preview containing factual surge timing data"
     }
   ],
-  "featureHeading": "Clear timing, without medical claims",
-  "featureIntro": "Record what happened, see the recent pattern, and keep the information ready if you choose to share it.",
+  "featureHeading": "How long? How far apart?",
+  "featureIntro": "The timer records when each surge starts and ends. You can look back at the last few timings or review the whole session.",
   "features": [
     {
-      "title": "Tap or Hold to Time",
-      "body": "Choose the recording style that feels natural, then start and end each surge from one clear control."
+      "title": "Tap or hold to time",
+      "body": "Use the same button to start and finish each surge. Choose between tapping and holding it down."
     },
     {
-      "title": "Recent Factual Averages",
-      "body": "See recent duration and start-to-start averages calculated from up to the latest three completed surges."
+      "title": "Recent averages",
+      "body": "See the average length of a surge and the average time from one start to the next, based on up to three completed surges."
     },
     {
-      "title": "Your Surge Pattern",
+      "title": "Your surge pattern",
       "body": "Enter timings agreed with your care provider and receive a reminder when recorded surges match them. Surge Tracker does not recommend thresholds or provide medical guidance."
     },
     {
-      "title": "Optional Sensation Notes",
-      "body": "Record how a surge felt using calm zones or a numeric scale, or skip the prompt whenever it is not useful."
+      "title": "Optional notes",
+      "body": "Choose a zone or a number to record how a surge felt. You can skip this step."
     },
     {
-      "title": "Labour and Practice History",
-      "body": "Keep Labour and Practice sessions separate, with local-first storage and private iCloud sync across your devices."
+      "title": "Separate session histories",
+      "body": "Labour and Practice sessions have separate records. The app saves them on your device and syncs them through your private iCloud account."
     },
     {
-      "title": "PDF Reports",
-      "body": "Create a factual report from a selected session to preview, save, or share. Archived history and PDF export are available with an optional lifetime unlock."
+      "title": "PDF reports",
+      "body": "With the optional lifetime unlock, you can revisit past sessions and choose one to preview, save or share as a PDF."
     }
   ],
   "seoApplicationSubCategory": "Labour Contraction Timer",
@@ -77,20 +77,20 @@
     "Selected-session PDF reports and sharing"
   ],
   "seoContent": {
-    "eyebrow": "Calm, factual support",
-    "heading": "A surge timer built for labour and practice",
+    "eyebrow": "How it works",
+    "heading": "A contraction timer that uses the word “surge”.",
     "paragraphs": [
-      "If you are looking for a contraction timer but prefer hypnobirthing language, Surge Tracker records each event as a surge. Start and stop from one clear control, then see recent duration and start-to-start averages without extra noise.",
+      "If you use hypnobirthing terms, you may call contractions surges. You’ll see that wording throughout the app, from the first tap to the session report.",
       "The optional Surge Pattern feature checks the timings you chose yourself. The app does not supply a preset, diagnose labour, recommend when to seek care, or tell you when to contact your midwife, doctor, maternity unit, or birth team.",
-      "Core timing, Practice mode, custom patterns, and private iCloud sync remain free. An optional lifetime unlock adds archived session history and selected-session PDF reports for saving or sharing."
+      "Timing, Practice mode, custom patterns and private iCloud sync are free. A one-off purchase unlocks archived sessions and PDF reports."
     ]
   },
-  "faqHeading": "Surge Tracker FAQ",
-  "faqIntro": "Straight answers about timing, reminders, privacy, and what the app does not attempt to decide for you.",
+  "faqHeading": "Questions about Surge Tracker",
+  "faqIntro": "Find out how the timer works, what a reminder means and where your records are stored.",
   "faqs": [
     {
       "question": "Is Surge Tracker a contraction timer?",
-      "answer": "Yes. Surge Tracker times the same start, end, duration, and start-to-start information commonly associated with a contraction timer, while using the word surge throughout the app."
+      "answer": "Yes. The app calls each contraction a surge. It records when each one starts and ends, how long it lasts and the time between starts."
     },
     {
       "question": "Does Surge Tracker tell me when to contact my care team?",
@@ -98,19 +98,19 @@
     },
     {
       "question": "Can I record practice surges separately?",
-      "answer": "Yes. Practice sessions are kept separate from Labour sessions and are excluded from labour pattern evaluation."
+      "answer": "Yes. Practice sessions stay separate and don’t count towards your labour pattern reminders."
     },
     {
       "question": "How does the Surge Pattern reminder work?",
-      "answer": "You enter the maximum start-to-start time, minimum surge duration, and how long the pattern should be sustained. Surge Tracker checks completed surges against those user-chosen values and shows a factual reminder when they match."
+      "answer": "You set three timings. Choose the longest gap between starts, the shortest surge duration and how long the pattern needs to last. The app checks completed surges against those settings and shows a reminder when they match."
     },
     {
       "question": "Does my history sync between devices?",
-      "answer": "Yes. Surge Tracker stores records locally first and uses your private iCloud database to keep them synchronized across devices signed in to your Apple Account."
+      "answer": "Yes. The app saves records on your device first, then syncs them through your private iCloud database to devices signed in to the same Apple Account."
     },
     {
       "question": "What is included in the optional lifetime unlock?",
-      "answer": "The timer, current session, Practice mode, custom patterns, and iCloud sync remain free. The lifetime unlock adds archived session history and selected-session PDF export."
+      "answer": "The lifetime unlock adds access to archived sessions and lets you export a session as a PDF. The timer, current session, Practice mode, custom patterns and iCloud sync are free."
     }
   ],
   "privacySummary": "Surge records are stored locally and in your private iCloud database. Limited anonymous analytics and anonymous purchase processing do not include exact surge history.",
