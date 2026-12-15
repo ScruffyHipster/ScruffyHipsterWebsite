@@ -26,6 +26,7 @@ export type StandardPageSection =
     }
   | {
       type: "cta";
+      id?: string;
       eyebrow?: string;
       heading: string;
       body?: string;

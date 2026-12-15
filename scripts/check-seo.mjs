@@ -127,17 +127,29 @@ assert(
   sitemapUrls.includes(canonicalUrl(businessUrl)),
   "The small business service page must be indexable and in the sitemap."
 );
-for (const source of ["/", cmsContent.pages["ai-workshops"].route]) {
-  const html = await readFile(routeOutputPath(source), "utf8");
-  assert(html.includes(`href="${businessUrl}"`), `${source} must link to ${businessUrl} in the initial HTML.`);
-}
+const homeHtml = await readFile(routeOutputPath("/"), "utf8");
+const workshopHtml = await readFile(routeOutputPath(cmsContent.pages["ai-workshops"].route), "utf8");
 const businessHtml = await readFile(routeOutputPath(businessUrl), "utf8");
+assert(homeHtml.includes(`href="${businessUrl}"`), "The homepage must link to the small-business page.");
+assert(
+  homeHtml.includes(`href="${businessUrl}#power-hour"`) && businessHtml.includes('id="power-hour"'),
+  "The homepage power-hour card must link to the small-business power hour."
+);
+assert(
+  workshopHtml.includes(`href="${businessUrl}#workflow-setup"`) && businessHtml.includes('id="workflow-setup"'),
+  "The workshops page must link directly to the small-business workflow setup."
+);
+assert(
+  businessHtml.includes("£900 including VAT") && workshopHtml.includes("£900 including VAT"),
+  "The small-business workflow setup must show its VAT-inclusive price on both entry points."
+);
 const session = cmsContent.pages["ai-workshops"].workshops.items.find((item) => item.showForSmallBusiness);
 if (session) {
   const description = matchContent(businessHtml, /<meta name="description" content="([^"]+)"/, businessUrl);
   const main = matchContent(businessHtml, /<main>([\s\S]*?)<\/main>/, businessUrl);
   assert(
-    description.includes(session.price) && main.includes(session.price),
+    description.includes(session.price) && main.includes(session.price) &&
+      homeHtml.includes(session.price) && workshopHtml.includes(session.price),
     `Update the small business description and visible price to match the ${session.price} session.`
   );
 }
