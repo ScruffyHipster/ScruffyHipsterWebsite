@@ -166,7 +166,7 @@ function StandardSection({
 
   if (section.type === "cta") {
     return (
-      <section className="section-block section-pad">
+      <section id={section.id} className="section-block section-pad">
         <div className="container narrow-container">
           <Reveal className="glass-panel">
             {section.eyebrow ? <p className="eyebrow">{section.eyebrow}</p> : null}
@@ -221,7 +221,7 @@ function StandardLinks({
             className={className}
             href={link.url}
             key={link.url}
-            target={link.url.startsWith("mailto:") ? undefined : "_blank"}
+            target={link.url.startsWith("mailto:") || link.url.startsWith("#") ? undefined : "_blank"}
             rel="noopener noreferrer"
           >
             {link.label}

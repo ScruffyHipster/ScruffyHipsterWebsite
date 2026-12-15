@@ -52,7 +52,7 @@ export function HomePage() {
               {smallBusiness.cta}<Arrow />
             </a>
             {businessSession && (
-              <Link className="business-session" to={`${content.ai.link.url}#workshops`}>
+              <Link className="business-session" to={`${smallBusiness.link.url}#power-hour`}>
                 <h3>{smallBusiness.sessionIntro}</h3>
                 <p>{smallBusiness.sessionBody}</p>
                 <strong>{businessSession.heading} <span>{businessSession.price}</span><Arrow /></strong>

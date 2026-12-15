@@ -87,7 +87,7 @@
   "workshops": {
     "eyebrow": "Workshops",
     "heading": "Which session fits?",
-    "body": "Bring a question to the power hour, spend half a day building a prototype or assistant, or book a workshop for your team.",
+    "body": "Bring a question to the power hour, spend half a day building an iOS prototype, or book a workshop for your team.",
     "items": [
       {
         "showForSmallBusiness": true,
@@ -116,19 +116,6 @@
         ]
       },
       {
-        "label": "Hands-on",
-        "heading": "Build a personal AI assistant",
-        "price": "£750",
-        "meta": "4 hours, one-to-one",
-        "body": "Choose a task you’d like an assistant to handle. We’ll set it up to do things like check your calendar, review emails or send you a research summary.",
-        "includes": [
-          "Connections to the tools you choose",
-          "Instructions and memory tailored to your work",
-          "Scheduled tasks that run in the background",
-          "No coding experience needed"
-        ]
-      },
-      {
         "label": "Live coding",
         "heading": "Team workshop",
         "price": "From £1,200",
@@ -141,7 +128,11 @@
           "A follow-up Q&A two weeks later"
         ]
       }
-    ]
+    ],
+    "businessSetupLink": {
+      "label": "Looking for the £750 assistant setup? See small-business workflows",
+      "url": "/small-business/#workflow-setup"
+    }
   },
   "how": {
     "eyebrow": "How a session works",
@@ -198,7 +189,7 @@
     "items": [
       {
         "question": "Can I take part if I’ve never coded?",
-        "answer": "Yes. You can join the power hour or build an assistant without any coding experience. For the iOS prototype workshop, it helps to be comfortable installing software on a Mac. I’ll send you a checklist and help with any setup problems."
+        "answer": "Yes. You can join the power hour without any coding experience. For the iOS prototype workshop, it helps to be comfortable installing software on a Mac. I’ll send you a checklist and help with any setup problems."
       },
       {
         "question": "What do I need to build an iOS app with AI?",

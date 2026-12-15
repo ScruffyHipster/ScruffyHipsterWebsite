@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { aiWorkshopsPageContent, homePageContent } from "../content/pages";
+import { aiWorkshopsPageContent } from "../content/pages";
 import { StudioContact } from "../features/studio/StudioContact";
 import { KeepCase } from "../components/KeepCase";
 import { StudioIntro } from "../features/studio/StudioIntro";
@@ -38,8 +38,8 @@ export function AiWorkshopsPage({ playbookSignup }: { playbookSignup: PlaybookSi
         <div className="container studio-split">
           <div>
             <SectionHead {...content.workshops} />
-            <Link className="studio-link business-link" to={homePageContent.smallBusiness.link.url}>
-              {homePageContent.smallBusiness.link.label}<Arrow />
+            <Link className="studio-link business-link" to={content.workshops.businessSetupLink.url}>
+              {content.workshops.businessSetupLink.label}<Arrow />
             </Link>
           </div>
           <ServiceList items={content.workshops.items} showFirst />

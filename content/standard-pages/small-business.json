@@ -4,7 +4,7 @@
   "title": "Small business support",
   "seo": {
     "title": "AI and App Setup for UK Small Businesses | Scruffyhipster",
-    "description": "Get one-to-one help choosing and setting up apps and AI tools for bookings, quotes and customer emails. Book a £195 session or ask for a setup quote.",
+    "description": "Set up one recurring business task for £750, or book a £195 advice session. One-to-one UK help with quotes, bookings and customer enquiries.",
     "ogImage": "/og-default.png"
   },
   "sections": [
@@ -12,12 +12,30 @@
       "type": "hero",
       "illustration": "mail",
       "eyebrow": "One-to-one help for UK businesses",
-      "heading": "AI and app setup for small businesses.",
-      "body": "Spending your evenings replying to enquiries, confirming bookings or following up on quotes? I’ll help you work out what’s worth automating, choose the right tools and get them running.",
+      "heading": "Get one recurring job off your plate.",
+      "body": "Spending your evenings replying to enquiries, confirming bookings or following up on quotes? I’ll help you choose one job to hand over and get it running with the tools you already use where possible.",
       "links": [
         {
+          "label": "See the £750 workflow setup",
+          "url": "#workflow-setup"
+        },
+        {
           "label": "Ask for a setup quote",
-          "url": "mailto:hello@scruffyhipster.com?subject=Small%20business%20setup%20quote"
+          "url": "mailto:hello@scruffyhipster.com?subject=Small%20business%20setup%20quote",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "id": "workflow-setup",
+      "eyebrow": "Hands-on setup · Four hours, one-to-one",
+      "heading": "Set up one workflow for £750",
+      "body": "Bring one job you do the same way most weeks. We’ll connect the tools it needs, set when it runs and test it together using a real example. Once it’s running, it can prepare the work in the background and leave anything going to a customer for you to approve. No coding needed.",
+      "links": [
+        {
+          "label": "Enquire about the £750 setup",
+          "url": "mailto:hello@scruffyhipster.com?subject=Small%20business%20workflow%20setup"
         }
       ]
     },
@@ -37,24 +55,20 @@
         },
         {
           "title": "Follow up on quotes",
-          "body": "We can give you a list of quotes awaiting a reply and a reminder to follow up. Once someone accepts, the reminder stops."
+          "body": "Each morning, your assistant checks which quotes are still waiting for a reply and drafts follow-ups for you to approve. When a quote is accepted, it drops off the list."
         }
       ]
     },
     {
       "type": "cta",
-      "eyebrow": "Advice or hands-on setup",
-      "heading": "How much will it cost?",
-      "body": "An AI power hour costs £195. We’ll spend 60 minutes on one task together and I’ll send you written notes on what to try next. If you’d like me to set things up for you, I’ll quote separately. You can ask for a quote without booking a session.",
+      "id": "power-hour",
+      "eyebrow": "Advice · 60 minutes, one-to-one",
+      "heading": "AI power hour · £195",
+      "body": "Not sure what’s worth automating? We’ll look at one task, decide whether AI or a simpler tool can help, and I’ll send you written notes on what to try. Setup isn’t included, and you don’t need to book this first.",
       "links": [
         {
           "label": "Enquire about a power hour",
           "url": "mailto:hello@scruffyhipster.com?subject=AI%20power%20hour%20for%20my%20business"
-        },
-        {
-          "label": "Ask for a setup quote",
-          "url": "mailto:hello@scruffyhipster.com?subject=Small%20business%20setup%20quote",
-          "style": "secondary"
         }
       ]
     },
@@ -63,12 +77,16 @@
       "heading": "Before we get started",
       "items": [
         {
+          "question": "What fits the £750 session?",
+          "answer": "One recurring job with a clear trigger and tools we can connect. I’ll check the fit before you book and quote separately for custom integrations or more than one workflow. You can ask for a setup quote without booking a power hour."
+        },
+        {
           "question": "What should I put in my first email?",
           "answer": "Tell me what you do, which task takes the most time and what you use for it today. For example, “I run a salon and spend an hour every Friday texting appointment reminders from my diary.”"
         },
         {
           "question": "Do I need a paid AI account?",
-          "answer": "You can come to me before you buy anything. We’ll compare the monthly cost with the time you could save and check whether a tool you already pay for can do the job."
+          "answer": "Not necessarily. We’ll check whether a tool you already pay for can do the job. I’ll confirm any software or subscription costs before you book."
         },
         {
           "question": "Can you help me decide whether to build my own app?",
