@@ -1,0 +1,228 @@
+@import "./benefits/benefits.css";
+@import "./preview/phone.css";
+:root{--ink:#171d27;--muted:#515e6f;--gold:#ffc32d;--navy:#192e4c;--rule:#14284421;--blue:#0066cc;--group:#f5f5f7;--paper:#fff;--glass:#ffffffce}
+*{box-sizing:border-box}
+body,figure,dl,dd,h1,h2,p{margin:0}
+html{scroll-padding-top:72px}
+body{color:var(--ink);background:var(--paper);font:1rem/1.5 -apple-system,BlinkMacSystemFont,system-ui,"Helvetica Neue",sans-serif;letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+button,a,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:active,.cta:active{transform:scale(.97)}
+button,input{font:inherit;color:inherit}
+button,summary{cursor:pointer}
+button{border:0;background:transparent;padding:0}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid #1669ba;outline-offset:4px}
+.wrap{width:min(86%,1160px);margin-inline:auto}
+.hero{position:relative;isolation:isolate;background:#e2f0fa;color:#131e31}
+.landscape{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#f4f9ff88,transparent 66%),url('/assets/wren-energy/solar.webp') center 60%/cover no-repeat}
+header,footer,nav,.brand,.cta,.eyebrow,form,.address,.notice,.confirmed,.paneltop,dt,summary,.chooser{display:flex;align-items:center}
+header,footer,summary{justify-content:space-between}
+.bar{position:sticky;top:0;z-index:5;background:var(--glass);-webkit-backdrop-filter:saturate(180%) blur(24px);backdrop-filter:saturate(180%) blur(24px);box-shadow:0 1px 0 #2222}
+header{height:66px}
+.brand{text-decoration:none;font-weight:720;font-size:1.6rem;line-height:1.12;letter-spacing:-.023em;gap:9px;white-space:nowrap}
+.brand img{width:38px;height:38px;border-radius:24%}
+nav{gap:clamp(22px,2.6vw,40px);font-size:.91rem;font-weight:490}
+nav>a:not(.cta){text-decoration:none;padding-block:12px}
+nav>a:not(.cta):hover{color:var(--blue)}
+.cta,form button{border-radius:60px;text-decoration:none;justify-content:center;letter-spacing:-.01em;font-weight:560;transition:transform .16s,background .2s;background:#0066cc;color:white}
+.cta{padding:9px 18px;font-size:.9rem}
+.cta:hover,form button:hover{background:#0071e3}
+.heroContent{position:relative;display:grid;grid-template-columns:54% 40%;align-items:center;padding:clamp(42px,4vw,68px) 0 clamp(48px,4.6vw,80px)}
+.pitch{padding-bottom:10px}
+.eyebrow{width:max-content;gap:7px;font-size:1rem;line-height:1.4;font-weight:600;letter-spacing:-.016em;margin-bottom:18px;color:#384961}
+.pitch .eyebrow{color:#24476b;font-size:clamp(1.06rem,1.5vw,1.33rem);font-weight:610;letter-spacing:-.024em}
+h1,h2,.recovered strong{letter-spacing:-.028em;font-weight:680;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(4rem,6.55vw,5.95rem);margin-left:-.045em;line-height:1.01;letter-spacing:-.026em}
+.lede{margin:24px 0 31px;font-size:clamp(1.18rem,1.56vw,1.4rem);letter-spacing:-.018em;max-width:23.3em;color:#37485d;line-height:1.4;text-wrap:pretty}
+.signup{max-width:495px;scroll-margin-top:80px;outline:none}
+form{padding:6px;background:#fffffff2;border:1px solid #28426320;border-radius:60px;box-shadow:0 6px 24px #2443600c,0 1px 3px #242f450c}
+form:focus-within{box-shadow:0 0 0 3px #337eac55}
+.address{padding-left:17px;gap:12px;color:#6c7b8e;min-width:0;flex:1}
+.address svg,summary svg{flex:none}
+input{border:0;background:transparent;min-width:0;width:100%;padding:10px 0;color:#141c2a;outline:none!important}
+input::placeholder{color:#69798b;opacity:1}
+.trap{position:absolute;left:-10000px;width:1px;height:1px}
+form button{padding:13px 23px;white-space:nowrap;font-size:1rem}
+form button:disabled{cursor:wait}
+.notice{font-size:.855rem;color:#455870;gap:6px;margin:14px 0 0 10px}
+.notice button,.faq a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.error{color:#95241d;margin-top:10px}
+.confirmed{background:white;color:#141c2a;padding:12px 20px;border-radius:20px;gap:14px}
+.confirmed svg{color:#18775a;flex-shrink:0}
+dialog{background:var(--paper);max-width:min(460px,92vw);color:var(--ink);border:0;border-radius:30px;padding:36px 28px;box-shadow:0 20px 60px #192e4c30}
+dialog::backdrop{background:#13223c7a}
+dialog .close{position:absolute;right:14px;top:14px;display:grid;place-items:center;width:42px;height:42px;background:var(--group);border-radius:50%}
+dialog h2{font-size:1.75rem}
+dialog p{margin-top:1rem}
+.tour{padding:clamp(64px,6.5vw,99px) 0 110px}
+.intro{text-align:center;margin:0 auto 52px}
+h2{font-size:clamp(2.2rem,3.6vw,3.65rem);letter-spacing:-.028em;line-height:1.08}
+.intro p,.faq p,.explainer{color:var(--muted);line-height:1.6}
+.intro p{font-size:1.18rem;margin-top:14px}
+.demo,.faq{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+.demo{max-width:1110px;margin:auto}
+.illustration{position:relative;isolation:isolate;overflow:hidden;border-radius:32px;display:grid;place-items:center;padding:65px 16px;background:#e8f3ff}
+.illustration img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;z-index:-1}
+.panel{width:min(302px,100%);background:#ffffffdf;-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);color:#192e4c;padding:23px;border-radius:22px;box-shadow:0 15px 40px #11243d33}
+.paneltop{font-size:1.2rem;letter-spacing:-.04em;gap:9px;font-weight:680}
+.paneltop svg{color:#bb7905}
+.squares{background:#e0e8ef;padding:5px;display:grid;grid-template-columns:repeat(10,1fr);gap:3px;border-radius:10px;margin:17px 0 12px}
+.squares i{display:block;aspect-ratio:.82;background:var(--navy);border-radius:3px;transition:background .35s}
+.squares .lit{background:var(--gold)}
+.caption{font-size:.852rem;color:#465970}
+.chooser{padding:4px;background:#80808b21;border-radius:17px;justify-content:space-between}
+.chooser button{flex:1;min-height:44px;border-radius:14px;font-weight:560;font-size:.95rem;transition:background .16s}
+.chooser button:hover{background:#80808b16}
+.chooser [aria-pressed="true"],.chooser [aria-pressed="true"]:hover{background:var(--paper);box-shadow:0 1px 4px #12192823,0 0 1px #0002}
+.recovered{display:flex;align-items:baseline;gap:12px;font-size:1.1rem;margin:30px 0 11px}
+.recovered strong{font-size:clamp(2.5rem,4vw,3.6rem)}
+dl>div{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--rule);font-size:1.08rem}
+dt{gap:11px}
+dl>div:last-child{border:0}
+dt svg{color:var(--blue)}
+dd{font-weight:600;font-variant-numeric:tabular-nums}
+.explainer{margin-top:23px}
+.questions{background:var(--group);padding:90px 0}
+.faq{grid-template-columns:36% 1fr;align-items:start}
+.faq h2{margin:16px 0}
+.group{background:var(--paper);border-radius:24px;padding-inline:24px}
+details+details{border-top:1px solid var(--rule)}
+summary{list-style:none;padding:20px 0;font-weight:590;font-size:1.13rem;gap:15px;letter-spacing:-.02em}
+summary::-webkit-details-marker{display:none}
+summary svg{color:var(--muted);transition:transform .2s}
+details[open] svg{transform:rotate(180deg)}
+details p{padding:0 28px 23px 0}
+footer{padding:41px 0;gap:24px}
+footer span{font-size:.925rem;color:var(--muted)}
+@media(min-width:1600px){.landscape{background-position:center 34%}}
+@media(max-width:1150px){
+.wrap{width:89%}
+.heroContent{grid-template-columns:55% 45%}
+.lede{max-width:96%}
+.demo{gap:5%}
+}
+@media(max-width:960px){
+h1{font-size:7vw}
+.landscape{background-position:58% bottom}
+.lede{font-size:1.1rem}
+nav{gap:20px}
+form button{padding:14px 16px;font-size:.94rem}
+.address{padding-left:10px;gap:7px}
+.address svg{display:none}
+.chooser button{font-size:.86rem}
+}
+@media(max-width:760px){
+.wrap{width:90%}
+header{height:60px}
+.brand{font-size:1.22rem;gap:6px}
+.brand img{width:32px;height:32px}
+nav a:not(.cta){display:none}
+nav{gap:14px}
+header nav a[href="/wren-energy/blog/"]{display:block;font-size:.9rem}
+.cta{padding:10px 15px;font-size:.875rem}
+.hero{background:linear-gradient(160deg,#e0efff,#f0f7ff 47%,#e4f2ff)}
+.heroContent{display:block;padding:48px 0 42px}
+.pitch{margin:0 auto 38px;text-align:center;padding:0}
+.eyebrow{margin:0 auto 14px;font-size:.95rem}
+h1{font-size:clamp(3.1rem,12.9vw,4.65rem)}
+.lede{margin:19px auto 24px;max-width:26em;font-size:1.125rem;text-wrap:balance}
+.signup{margin:auto}
+form{padding:5px}
+.notice{justify-content:center;margin:12px 0 0;font-size:.805rem}
+.landscape{background:url(/assets/wren-energy/solar.webp) 83% bottom/cover no-repeat;top:auto;height:715px;mask-image:linear-gradient(transparent,#000 36%)}
+.tour{padding:54px 0 66px}
+.intro{margin-bottom:29px}
+.intro p{font-size:1.05rem;margin-top:12px}
+.demo,.faq{grid-template-columns:1fr;gap:26px}
+.illustration{padding:35px 15px;border-radius:25px}
+.panel{padding:17px;width:270px}
+.caption{font-size:.79rem}
+.recovered{margin-top:23px}
+.questions{padding:45px 0 60px}
+.faq{gap:22px}
+.group{padding-inline:18px}
+summary{font-size:1.06rem}
+footer{flex-wrap:wrap;gap:20px}
+footer span{order:3;width:100%}
+}
+@media(max-width:460px){
+form button{font-size:.87rem;padding-inline:14px}
+input{font-size:1rem}
+.lede{font-size:1.07rem}
+header nav{gap:12px}
+header nav .cta{font-size:.81rem;padding:10px 13px}
+header .brand{font-size:1.34rem;gap:7px}
+header .brand img{width:28px;height:28px}
+}
+@media(max-width:379px){
+form{display:grid;border-radius:22px;padding:7px}
+form button{width:100%}
+.address{padding-left:0}
+.address input{text-align:center}
+.notice{font-size:.74rem}
+.chooser button{font-size:.77rem}
+h1{font-size:13.7vw}
+header nav a[href="/wren-energy/blog/"]{display:none}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.blogHead,.reading{padding-top:clamp(32px,5vw,76px)}
+.blogHead,.postlist{max-width:970px}
+.blogHead h1{font-size:clamp(3rem,5.8vw,5rem);letter-spacing:-.027em}
+.blogHead p{max-width:610px;font-size:1.25rem;color:var(--muted);margin-top:20px}
+.postlist{padding-block:46px 75px}
+.postlist a{display:grid;grid-template-columns:170px 1fr;gap:40px;align-items:center;padding:26px 0;text-decoration:none;border-top:1px solid var(--rule)}
+.art{color:#192e4c;aspect-ratio:1.2;display:grid;place-items:center;border-radius:24px;background:#ffedaf}
+.postlist a:nth-child(2) .art{background:#dbeafd}
+.postlist a:nth-child(3) .art{background:#c1efde}
+.postlist small{font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--blue)}
+.postlist h2,.reading h2,.invite h2{font-size:clamp(1.55rem,3vw,2.2rem);margin:9px 0;line-height:1.15}
+.postlist a:hover h2{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.postlist p,.invite>p{color:var(--muted);font-size:1.09rem}
+.reading{max-width:735px;padding-bottom:70px}
+.reading h1{font-size:clamp(2.5rem,5.4vw,4.25rem);line-height:1.05;letter-spacing:-.025em;margin:25px 0}
+.reading p,.reading blockquote{font-size:1.15rem;line-height:1.74;margin:1em 0;color:var(--ink)}
+.reading .byline,.crumb{font-size:.95rem;color:var(--muted)}
+.reading .byline{margin-bottom:36px}
+.reading h2{margin-top:1.4em}
+.reading a{color:var(--blue)}
+.reading blockquote{background:var(--group);border-left:4px solid var(--gold);padding:22px}
+.reading aside a{display:block;margin:14px 0;font-weight:600}
+.reading table{border-collapse:collapse;width:100%;font-size:1.06rem}
+th,td{padding:.8em .5em;border-bottom:1px solid var(--rule);text-align:left}
+th:last-child,td:last-child{text-align:right}
+th{background:var(--group)}
+caption{text-align:left;font-size:.95rem;margin-bottom:10px;color:var(--muted)}
+.invite{text-align:center;background:var(--group);padding:55px 6%}
+.invite .signup,.invite>p{margin:19px auto 0;max-width:515px}
+.invite .notice{justify-content:center}
+.invite dialog{text-align:left}
+.calculator{padding:clamp(18px,4vw,36px);background:var(--group);border-radius:26px;margin-block:30px}
+.calculator h2{margin:0}
+.calculator p{font-size:1rem}
+.calculator label{font-weight:600;display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0}
+.calculator span{display:flex;align-items:center;gap:7px;background:white;color:#192e4c;padding-inline:12px;border-radius:12px;flex:0 0 31%}
+.calculator span:focus-within{outline:2px solid #165d96}
+.calculator input{width:100%;min-width:0;font-variant-numeric:tabular-nums}
+.calculator output{display:block;background:var(--paper);color:var(--blue);padding:15px 18px;border-radius:14px;font-size:1.23rem;font-weight:650;margin-top:22px}
+@media(max-width:760px){
+.blogHead .eyebrow{margin-left:0}
+.postlist a{grid-template-columns:1fr;gap:16px}
+.art{width:65px;height:65px;border-radius:16px}
+.art svg{width:34px;height:34px}
+.reading p{font-size:1.08rem}
+.calculator label{flex-direction:column;align-items:stretch;gap:5px}
+.calculator span{flex:auto}
+footer.wrap{gap:14px}
+footer .brand{width:100%}
+}
+
+@media(prefers-color-scheme:dark){
+:root{--ink:#f5f5f7;--paper:#1c1c1e;--group:#101012;--muted:#b1b5bf;--rule:#ffffff27;--blue:#69b1ff;--glass:#1c1c1edc}
+.chooser [aria-pressed=true],.chooser [aria-pressed=true]:hover{background:#56565c}
+.invite .notice,.blogHead .eyebrow{color:var(--muted)}
+.invite .error{color:#ffa19a}
+.display dl>div{border-color:#14284421}
+}
+@media(prefers-reduced-transparency:reduce){.bar{background:var(--paper)}.panel,.tabBar,form{background:white}}
+.tour .intro p{max-width:650px;text-wrap:pretty;margin-inline:auto}

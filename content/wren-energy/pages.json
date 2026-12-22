@@ -1,0 +1,32 @@
+{
+  "title": "Wren: Solar, Battery & EV | Home energy on autopilot",
+  "description": "See what your solar panels, battery or EV save you. Preview Wren’s automatic charging and exports, in the cloud or on your home server. Join the UK waitlist.",
+  "blogTitle": "Wren blog | UK solar and battery guides",
+  "blogDescription": "Practical guides for UK solar owners. Calculate payback, check FoxESS against your Octopus Energy bill and compare battery storage with export income.",
+  "posts": [
+    {
+      "slug": "solar-panel-payback-calculator-uk",
+      "topic": "Solar payback",
+      "title": "Solar panel payback calculator for UK homes",
+      "description": "Use your own electricity bills, export income and installation cost to estimate how long your solar panels and battery could take to pay for themselves.",
+      "summary": "Work out your break-even point with four figures from your bills and your installation quote.",
+      "date": "2026-12-22"
+    },
+    {
+      "slug": "foxess-export-octopus-bill",
+      "topic": "Meter readings",
+      "title": "Why does my FoxESS export differ from my Octopus bill?",
+      "description": "Check the dates, meter readings and export rates behind a difference between FoxESS and Octopus Energy. Follow a worked example before contacting support.",
+      "summary": "Find the missing kilowatt-hours by checking your meter, your billing dates and the figures in FoxESS.",
+      "date": "2026-12-22"
+    },
+    {
+      "slug": "store-or-export-solar-electricity",
+      "topic": "Battery storage",
+      "title": "Should I store solar electricity or export it?",
+      "description": "Compare the value of exporting spare solar power with using it from your home battery later. See how battery losses and off-peak rates change the answer.",
+      "summary": "Use the price of the electricity you’d actually replace to decide what a spare kilowatt-hour is worth.",
+      "date": "2026-12-22"
+    }
+  ]
+}

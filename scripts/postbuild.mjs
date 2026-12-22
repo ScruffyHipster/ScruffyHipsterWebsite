@@ -1,3 +1,4 @@
+import { buildWren } from "./build-wren.mjs";
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -10,6 +11,7 @@ const serverEntryPath = new URL("../.ssr-dist/entry-server.js", import.meta.url)
 const { render } = await import(pathToFileURL(serverEntryPath).href);
 
 await prerenderRoutes(distDir, render);
+await buildWren(distDir);
 await generateSitemap(distDir);
 await generateLegacyRedirects(distDir);
 await writeFile(join(distDir, ".nojekyll"), "", "utf8");

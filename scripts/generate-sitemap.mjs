@@ -1,9 +1,10 @@
+import { wrenRoutes } from "./wren-routes.mjs";
 import { writeFile, mkdir } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { publicRoutes, siteUrl } from "./route-meta.mjs";
 
 export async function generateSitemap(distDir) {
-  const urls = publicRoutes
+  const urls = [...publicRoutes, ...wrenRoutes]
     .filter(isIndexableRoute)
     .map((route) => {
       const loc = canonicalUrl(route.path);

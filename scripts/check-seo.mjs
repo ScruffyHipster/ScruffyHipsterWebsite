@@ -1,3 +1,4 @@
+import { wrenRoutes } from "./wren-routes.mjs";
 import { access, readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 
@@ -48,7 +49,7 @@ assert(
 
 const sitemap = await readFile(join(distDir, "sitemap.xml"), "utf8");
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
-const indexableRoutes = publicRoutes.filter(isIndexableRoute);
+const indexableRoutes = [...publicRoutes, ...wrenRoutes].filter(isIndexableRoute);
 const homepage = await readFile(join(distDir, "index.html"), "utf8");
 assert(homepage.includes('rel="icon" type="image/x-icon" sizes="48x48" href="/favicon.ico"'), "The homepage is missing its favicon.");
 const favicon = await readFile(join(distDir, "favicon.ico"));
@@ -58,6 +59,20 @@ assert(
   `Expected ${indexableRoutes.length} indexable sitemap URLs, found ${sitemapUrls.length}.`
 );
 assert(new Set(sitemapUrls).size === sitemapUrls.length, "Sitemap contains duplicate URLs.");
+
+for (const route of wrenRoutes) {
+  const html = await readFile(routeOutputPath(route.path), "utf8");
+  const canonical = canonicalUrl(route.path);
+  assertExpectedIndexing(route, html, canonical);
+  assert(html.includes(`<link rel="canonical" href="${canonical}"`), `Wrong Wren canonical: ${route.path}`);
+  assert((html.match(/<h1[ >]/g) || []).length === 1 && html.includes('id="join"'), `Missing Wren content: ${route.path}`);
+  const schema = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  assert(schema && JSON.parse(schema[1])["@graph"]?.length, "Invalid Wren structured data");
+  for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"#]*)/g)) {
+    if (url.startsWith("/assets/")) await access(join(distDir,url));
+    else assert(wrenRoutes.some(candidate=>candidate.path===url), `Broken Wren link: ${url}`);
+  }
+}
 
 for (const route of publicRoutes) {
   const html = await readFile(routeOutputPath(route.path), "utf8");
