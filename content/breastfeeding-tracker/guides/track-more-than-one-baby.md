@@ -17,13 +17,16 @@ Your first baby’s log is free. Adding another needs Kit Premium (monthly, year
 
 # Add another baby
 
-1. Tap your baby’s initial at the top left of Home.
+1. Tap your baby’s initial at the top left.
 2. Tap **+** at the top right of the **Babies** sheet.
-3. Enter the new baby’s name and date of birth, then save.
+3. Enter the new baby’s name and date of birth, then tap **Add**.
+4. Tap the cross to close **Babies**. Kit is now showing the new baby.
+
+![The Babies sheet in Kit with a name card each for Ada and Isla. Ada is ticked. A plus button is at the top right and Share Ada’s log is underneath.](/assets/breastfeeding-guides/kit-babies-660.webp)
 
 # Switch between babies
 
-Tap the baby’s initial at the top left of any main tab, then choose a baby.
+Tap the baby’s initial at the top left of any main tab, then choose a baby and close **Babies**.
 
 New entries are saved to the baby who is showing. Kit on Apple Watch follows the baby open on your iPhone.
 
@@ -47,7 +50,9 @@ To keep a copy of the feeds, [export a PDF](/breastfeeding-tracker/support/expor
 
 1. Switch to the baby whose log you want to delete.
 2. Go to **Settings**, then **Baby & activities**.
-3. Scroll to the bottom and tap the delete button.
+3. Scroll to the bottom and tap **Delete** followed by your baby’s name, then **Delete** to confirm.
+
+On iPhone, **Settings** is the gear at the top right of the first tab, **Breast** or **Bottle**.
 
 # FAQs
 

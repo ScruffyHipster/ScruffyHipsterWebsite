@@ -21,11 +21,15 @@ The person you invite joins for free. You both need an iPhone or iPad with iOS 2
 
 # Invite someone
 
-1. Tap your baby’s initial at the top left of Home, then tap **Share** followed by your baby’s name. You can also go to **Settings**, then **Sharing**.
-2. Tap **Invite a caregiver**.
+1. Tap your baby’s initial at the top left, then tap **Share** followed by your baby’s name, such as **Share Ada’s log**.
+2. Tap **Invite a caregiver**. The first time, enter your own name and tap **Save**.
 3. Choose what they can do, then tap **Invite**.
 4. The first time, check what will be shared and tap **Continue**.
 5. Send the link.
+
+![The Share Ada’s log screen in Kit, with Your name, Edit Ada’s details, Recently Deleted and Sync Now above the Invite a caregiver button.](/assets/breastfeeding-guides/kit-share-log-660.webp)
+
+You can also get to this screen from **Settings**. Tap **Sharing**, then your baby’s log. On iPhone, **Settings** is the gear at the top right of the first tab, **Breast** or **Bottle**.
 
 Each link works for one person. The first one can take a while if you have a long history, and you can keep using Kit while it gets ready.
 
@@ -35,9 +39,11 @@ Each link works for one person. The first one can take a while if you have a lon
 - **Bottles only:** log bottles, and correct the ones they added.
 - **Just looking:** see the log, without adding to it.
 
+![Kit asks how the person will help with Ada, with three choices: Everything, Bottles only and Just looking.](/assets/breastfeeding-guides/kit-share-roles-660.webp)
+
 With **Everything**, they can correct your entries but only delete their own.
 
-To change what someone can do, open **Sharing** and tap their name.
+To change what someone can do, go back to your baby’s **Share** screen and tap their name.
 
 # If you have been invited
 
@@ -60,11 +66,15 @@ If you hide breastfeeding in **Settings**, under **Baby & activities**, it is hi
 
 # Remove someone or stop sharing
 
-Open **Sharing**, swipe left on a name and tap **Remove**. This also cancels any invitation that hasn’t been accepted.
+On your baby’s **Share** screen, swipe left on a name and tap **Remove**. This also cancels any invitation that hasn’t been accepted.
 
 **Stop sharing** ends access for everyone. Entries other people added stay in your log.
 
-To leave a log you joined, go to **Settings**, then **Sharing**.
+To leave a log you joined:
+
+1. Switch to your own baby. There is no **Settings** button while a shared log is showing.
+2. Go to **Settings**, then **Sharing**, and tap the shared log.
+3. Tap **Leave** followed by the baby’s name, then **Leave** to confirm.
 
 # FAQs
 
@@ -82,6 +92,6 @@ No. Pumping sessions and the milk stash are private to the owner of the log.
 
 ## What should I do if an entry hasn’t appeared?
 
-Check that both devices are online, then open **Sharing** and tap **Sync Now**. If it is still missing, [get in touch](/breastfeeding-tracker/support/) and tell us what each phone shows.
+Check that both devices are online, then tap **Sync Now** on your baby’s **Share** screen. If it is still missing, [get in touch](/breastfeeding-tracker/support/) and tell us what each phone shows.
 
 Looking after more than one baby? Read [how to keep a log for each baby](/breastfeeding-tracker/support/track-more-than-one-baby/).

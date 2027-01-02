@@ -14,7 +14,9 @@ ogImage: "/assets/breastfeeding-tracker-og.png"
 1. Tap **+** and choose **Nappy**.
 2. Choose **Wee**, **Poo** or **Both**.
 3. Change the time if it was earlier.
-4. Add a note if you want to, then save.
+4. Add a note if you want to, then tap the tick to save.
+
+![The Add Nappy screen in Kit for Ada, with Wee ticked, Poo and Both, a time set to Now and an optional note.](/assets/breastfeeding-guides/kit-nappy-entry-660.webp)
 
 You can also log a nappy from Kit on Apple Watch.
 
@@ -30,11 +32,14 @@ If your iPhone is set to US English, Kit says diaper, pee and poop instead.
 
 With Kit Premium, the **Nappies** card in **Insights** shows about how many were changed a day. It appears once you have logged a nappy in the days you are looking at.
 
+![The Nappies card in Insights with a bar for each of seven days. It shows about 5 a day and 33 in total, with a See more button.](/assets/breastfeeding-guides/kit-nappy-insights-660.webp)
+
 Tap **See more** for:
 
 - each day split into wee, poo and both
 - the hours nappies are usually changed
 - the totals for each type
+- how the days compare with your own log for the days before
 
 Kit only counts nappies you log, and doesn’t say whether a number is high or low.
 

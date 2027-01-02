@@ -17,6 +17,8 @@ The windows come from the last 14 days of sleep you logged and when your baby la
 
 You need Kit Premium to see the windows.
 
+![Sleep Schedule in Kit. Today shows Ada woke at 07:10 and napped for 1 hour at 09:00. Likely next are a nap between 13:05 and 13:25 and bedtime between 19:00 and 19:35. Use a bedtime is off.](/assets/breastfeeding-guides/kit-sleep-schedule-660.webp)
+
 # Get your first windows
 
 1. Log naps and night sleep from **+**, then **Sleep**. You can time a sleep or add one that has finished.

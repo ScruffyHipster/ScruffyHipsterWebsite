@@ -29,8 +29,14 @@ New to Kit? Tap **Import from another tracker** on the first screen. If you alre
 1. Switch to the baby the file belongs to.
 2. Go to **Settings**, then **Import & export**.
 3. Tap **Import from another tracker** and choose **Huckleberry**.
-4. Choose the CSV file you saved.
+4. Tap **Choose CSV file** and pick the file you saved.
 5. Check what Kit found, then tap the **Import** button.
+
+![The Coming from another app screen in Kit, with Huckleberry and Request another tracker.](/assets/breastfeeding-guides/kit-import-660.webp)
+
+![The Ready to import screen in Kit. It lists 60 entries from Huckleberry: 12 breastfeeds, 12 bottle feeds, 18 nappies, 12 sleeps and 6 pumps, with an Import 60 entries button.](/assets/breastfeeding-guides/kit-import-review-660.webp)
+
+On iPhone, **Settings** is the gear at the top right of the first tab, **Breast** or **Bottle**.
 
 Nothing is saved until the last step. Each file holds one baby, so repeat the steps for another baby.
 
@@ -46,7 +52,7 @@ Kit may ask you about a few entries:
 
 Your milk stash doesn’t change, so add what is in your fridge and freezer yourself.
 
-Without Kit Premium, you see your latest 50 feeding records. The rest are kept.
+Without Kit Premium, you see your latest 50 feeding records and latest 25 sleep records. The rest are kept.
 
 # Remove an import
 
@@ -54,7 +60,7 @@ This deletes everything that import added, including entries you have edited sin
 
 1. Go to **Settings**, then **Import & export**.
 2. Tap the import in the list.
-3. Tap **Remove this import**.
+3. Tap **Remove this import**, then **Remove** to confirm.
 
 # FAQs
 
