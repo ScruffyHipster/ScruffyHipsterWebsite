@@ -11,45 +11,49 @@ ogImage: "/assets/breastfeeding-tracker-og.png"
 
 # One log for each baby
 
-From Kit 2.8.0, each baby can have their own feeds, sleep and nappies. That helps with twins, or when a new baby arrives and you want to keep the older one’s history.
+From Kit 2.8.0, each baby can have their own feeds, sleep and nappies.
 
-Your first baby’s log is free. Adding another needs Kit Premium, and monthly, yearly and Lifetime all include it.
+Your first baby’s log is free. Adding another needs Kit Premium (monthly, yearly or Lifetime).
 
 # Add another baby
 
-1. Tap the button with your baby’s initial at the top left.
+1. Tap your baby’s initial at the top left of Home.
 2. Tap **+** at the top right of the **Babies** sheet.
 3. Enter the new baby’s name and date of birth, then save.
 
 # Switch between babies
 
-Tap the same button at the top left, then tap the baby you want. It is there on each of the main tabs, and you stay on the tab you were using.
+Tap the baby’s initial at the top left of any main tab, then choose a baby.
 
-Whichever baby is showing is the one new entries are saved to. If you use Kit on Apple Watch, the Watch follows the baby open on your iPhone.
+New entries are saved to the baby who is showing. Kit on Apple Watch follows the baby open on your iPhone.
 
-If a feeding or pumping timer is running, finish it before you switch. The entry then stays with the right baby.
+Finish any feeding or pumping timer before you switch.
 
 # Fix an entry saved to the wrong baby
 
 1. Open the entry to edit it.
 2. Find **Baby** near the bottom and choose the right name.
-3. Save. Kit tells you which log it is moving from and to.
+3. Save.
 
-# What isn’t split by baby
+# Pumping and your milk stash
 
-Pumping and your milk stash belong to you, not to one baby. They stay the same whichever log is open.
+These belong to you, so they stay the same whichever baby is showing.
 
 # Delete a baby’s log
 
-Open that baby’s log, then go to **Settings** and **Baby & activities**. The delete button is at the bottom.
+Deleting can’t be undone. It removes that baby’s details and entries from your devices, iCloud and anyone you share the log with. Pumping and your milk stash stay in Kit.
 
-This permanently removes that baby’s details and everything logged for them from your devices and iCloud. Anyone you share the log with loses it too. It can’t be undone, so if you may want a copy of the feeds, [export a PDF](/breastfeeding-tracker/support/export-breastfeeding-log-pdf/) first. Exporting needs Kit Premium. Pumping and your milk stash stay in Kit.
+To keep a copy of the feeds, [export a PDF](/breastfeeding-tracker/support/export-breastfeeding-log-pdf/) first. Exporting needs Kit Premium.
+
+1. Switch to the baby whose log you want to delete.
+2. Go to **Settings**, then **Baby & activities**.
+3. Scroll to the bottom and tap the delete button.
 
 # FAQs
 
 ## Can I track twins in Kit?
 
-Yes. Give each twin their own log and switch between them from the top left. Each feed is saved to one baby, so if you feed both together, log it once for each.
+Yes. Give each twin their own log. If you feed both together, log the feed once for each.
 
 ## Can I time feeds for two babies at once?
 
@@ -57,4 +61,4 @@ No. Kit runs one feeding timer at a time. For a tandem feed, time one and add th
 
 ## Can I share only one baby’s log?
 
-Yes. Each log is shared separately, so you choose who sees which. Read [how to share your baby’s log](/breastfeeding-tracker/support/share-baby-log/).
+Yes. Each log is shared separately. Read [how to share your baby’s log](/breastfeeding-tracker/support/share-baby-log/).

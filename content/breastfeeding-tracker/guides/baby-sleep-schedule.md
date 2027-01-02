@@ -13,43 +13,43 @@ ogImage: "/assets/breastfeeding-tracker-og.png"
 
 Sleep Schedule shows when the next nap and bedtime are likely today. Each one is a window of up to 35 minutes, not an exact time.
 
-Kit works the windows out on your iPhone from the last 14 days of sleep you logged and when your baby last woke. Where there isn’t enough to go on, it also uses what is typical for your baby’s age.
+The windows come from the last 14 days of sleep you logged and when your baby last woke. Where there isn’t enough to go on, Kit also uses what is typical for your baby’s age.
 
-The windows are part of Kit Premium. Logging sleep and setting a bedtime are free.
+You need Kit Premium to see the windows.
 
 # Get your first windows
 
 1. Log naps and night sleep from **+**, then **Sleep**. You can time a sleep or add one that has finished.
-2. Keep going for at least three days. Kit tells you how many more days it needs.
+2. Keep going for at least three days.
 3. Open the **Sleep** tab and tap **Sleep Schedule** on the card at the top.
 
-Some babies need a few more sleeps logged before the windows appear. If you have a history in Huckleberry, [importing it](/breastfeeding-tracker/support/import-huckleberry-data/) gives Kit sleep to work from, as long as it is recent.
+Kit may need a few more sleeps before the windows appear. Recent sleep [imported from Huckleberry](/breastfeeding-tracker/support/import-huckleberry-data/) counts too.
 
 # Where to see the next window
 
-With Kit Premium, you can find it:
+Look:
 
 - on the card at the top of the **Sleep** tab
 - on today’s ring in the day view
 - on the **Sleep** widget, on your Home Screen or Lock Screen
 
-There is nothing to see while your baby is asleep. The next window is worked out once you log that they have woken.
+No window shows while your baby is asleep. The next one appears after you log that they have woken.
 
 # Set a bedtime
 
-In Sleep Schedule, turn on **Use a bedtime** and choose a time. Kit then aims to end the bedtime window by then.
+In Sleep Schedule, turn on **Use a bedtime** and choose a time. Kit aims to end the bedtime window by then.
 
-It can still run later. If your baby usually settles after that time, or wakes late from a nap, Kit moves the window instead of holding to a time that no longer fits.
+It can still run later if your baby usually settles after that time or wakes late from a nap.
 
 # Why the windows move
 
-They change as you log. A short nap, a late wake or a few different days will all shift what comes next. If a window passes without a sleep, it drops away and Kit works out the next one.
+A short nap, a late wake or a few different days can all shift what comes next. If a window passes without a sleep, Kit works out the next one.
 
-If a sleep has been counted as a nap when it was the night, or the other way round, open it and correct it. Kit learns from your corrections.
+If a nap has been counted as night sleep, or the other way round, open it and correct it. Kit learns from your corrections.
 
 # Follow your baby first
 
-The windows are a guide, a bit like a weather forecast. Your baby’s sleepy cues come first. The [NHS says](https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/) babies have their own pattern of waking and sleeping, and it’s unlikely to be the same as other babies you know.
+The windows are a guide, like a weather forecast. Your baby’s sleepy cues come first. The [NHS says](https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/) babies have their own pattern of waking and sleeping, and it’s unlikely to be the same as other babies you know.
 
 Sleep Schedule isn’t medical advice. Speak to your health visitor or GP if you are worried about your baby’s sleep.
 
@@ -57,11 +57,11 @@ Sleep Schedule isn’t medical advice. Speak to your health visitor or GP if you
 
 ## Why can’t I see any windows yet?
 
-Kit may still be learning. Log naps and night sleep for at least three days, including when your baby woke. The Sleep Schedule screen shows how many days are left.
+Log naps and night sleep for at least three days, including when your baby woke. The Sleep Schedule screen shows how many more days Kit needs.
 
 ## Is Sleep Schedule free?
 
-The nap and bedtime windows need Kit Premium. Logging sleep and setting a bedtime are free.
+Logging sleep and setting a bedtime are free. The nap and bedtime windows need Kit Premium.
 
 ## Does my sleep log leave my phone?
 

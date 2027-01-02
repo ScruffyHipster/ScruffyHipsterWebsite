@@ -11,25 +11,23 @@ ogImage: "/assets/breastfeeding-tracker-og.png"
 
 # Before you start
 
-Sharing arrived in Kit 2.8.0. You will need:
+You need:
 
-- Kit Premium, if you are the one inviting. Monthly, yearly and Lifetime all include it.
-- Your baby’s name and date of birth in Kit, so the other person knows whose log it is.
-- An iPhone or iPad with iOS 26 or later for each of you, signed in to iCloud.
+- Kit 2.8.0 or later
+- Kit Premium (monthly, yearly or Lifetime)
+- your baby’s name and date of birth in Kit
 
-The person you invite doesn’t pay. They need Kit from the App Store, and nothing else to buy.
+The person you invite joins for free. You both need an iPhone or iPad with iOS 26 or later, signed in to iCloud.
 
 # Invite someone
 
-1. Tap the button with your baby’s initial at the top left of Home, then tap **Share** followed by your baby’s name. You can also go to **Settings**, then **Sharing**.
+1. Tap your baby’s initial at the top left of Home, then tap **Share** followed by your baby’s name. You can also go to **Settings**, then **Sharing**.
 2. Tap **Invite a caregiver**.
-3. Choose how they will help, then tap **Invite**.
-4. The first time, Kit tells you what will be shared. Tap **Continue**.
-5. Send the link in Messages, or however you usually talk.
+3. Choose what they can do, then tap **Invite**.
+4. The first time, check what will be shared and tap **Continue**.
+5. Send the link.
 
-The first invitation can take a while if there is a long history to get ready. You can leave the screen and keep using Kit, and it will tell you when the log is ready to share.
-
-Each link works for one person. Send a new invitation to everyone you want to add.
+Each link works for one person. The first one can take a while if you have a long history, and you can keep using Kit while it gets ready.
 
 # Choose what they can do
 
@@ -37,44 +35,46 @@ Each link works for one person. Send a new invitation to everyone you want to ad
 - **Bottles only:** log bottles, and correct the ones they added.
 - **Just looking:** see the log, without adding to it.
 
-Someone with **Everything** can correct an entry you made, but can only delete entries they added themselves.
+With **Everything**, they can correct your entries but only delete their own.
 
-To change this later, open **Sharing** and tap their name.
+To change what someone can do, open **Sharing** and tap their name.
 
 # If you have been invited
 
 1. Install Kit, then tap the link you were sent.
 2. Enter your first name, so others can see who logged what.
-3. Tap **Join**. The log can take a few minutes to arrive the first time.
-4. Tap **Open** when Kit says you’ve joined.
+3. Tap **Join**. The log can take a few minutes to arrive.
+4. Tap **Open**.
 
-To add something, use the **+** button. You can run the sleep timer if you were given **Everything**. There is no live feeding timer in a log someone shares with you, so add a breastfeed once it has finished.
+Tap **+** to add an entry. A shared log has no live feeding timer, so add a breastfeed once it has finished.
 
-If you have a log of your own, it stays separate. Tap the button at the top left to move between them.
+Your own log stays separate. Tap the baby’s initial at the top left to switch.
 
 # What is shared, and what stays private
 
 Everyone you invite sees past and future feeds, sleep and nappies.
 
-Pumping sessions, your milk stash and the private notes on your entries are not shared with anyone, whichever choice you make. If you hide breastfeeding in **Settings**, under **Baby & activities**, it is hidden for the people you share with too.
+Pumping sessions, your milk stash and your private notes are never shared.
+
+If you hide breastfeeding in **Settings**, under **Baby & activities**, it is hidden for them too.
 
 # Remove someone or stop sharing
 
-Open **Sharing**, swipe left on a name and tap **Remove**. Any invitation that hasn’t been accepted stops working as well, so send a new one if you still need it.
+Open **Sharing**, swipe left on a name and tap **Remove**. This also cancels any invitation that hasn’t been accepted.
 
-**Stop sharing** ends access for everyone. In both cases, the entries other people added stay in your log.
+**Stop sharing** ends access for everyone. Entries other people added stay in your log.
 
-If you joined someone else’s log, you can leave it from **Settings**, then **Sharing**.
+To leave a log you joined, go to **Settings**, then **Sharing**.
 
 # FAQs
 
 ## Does my partner need to pay for Kit Premium?
 
-No. Only the person who owns the log needs Kit Premium. Joining and adding entries is free for the people they invite.
+No. Only the person who owns the log needs it. Joining and adding entries is free.
 
 ## Can I share with someone who has an Android phone?
 
-Not at the moment. Sharing uses iCloud, and both people need Kit on an iPhone or iPad with iOS 26 or later.
+No. Kit is only on Apple devices, and sharing uses iCloud.
 
 ## Can the people I invite see my pumping or milk stash?
 

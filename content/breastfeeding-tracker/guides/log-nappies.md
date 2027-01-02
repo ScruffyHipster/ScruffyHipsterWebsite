@@ -13,22 +13,22 @@ ogImage: "/assets/breastfeeding-tracker-og.png"
 
 1. Tap **+** and choose **Nappy**.
 2. Choose **Wee**, **Poo** or **Both**.
-3. Check the time. It starts as now, and you can set an earlier one.
+3. Change the time if it was earlier.
 4. Add a note if you want to, then save.
 
-You can also log a nappy from Kit on Apple Watch. Logging nappies is free.
+You can also log a nappy from Kit on Apple Watch.
 
 If your iPhone is set to US English, Kit says diaper, pee and poop instead.
 
 # Correct or delete one
 
-Open the day view by tapping today’s summary above the tab bar. Your nappies are listed there with feeds and sleep, along with a count for the day.
-
-Tap a nappy to change its type, time or note, or to delete it.
+1. Tap today’s summary above the tab bar.
+2. Tap the nappy.
+3. Change its type, time or note, or delete it.
 
 # Look back in Insights
 
-With Kit Premium, **Insights** has a **Nappies** card once you have logged at least one in the days you are looking at. It shows about how many were changed a day.
+With Kit Premium, the **Nappies** card in **Insights** shows about how many were changed a day. It appears once you have logged a nappy in the days you are looking at.
 
 Tap **See more** for:
 
@@ -36,17 +36,17 @@ Tap **See more** for:
 - the hours nappies are usually changed
 - the totals for each type
 
-These describe what you logged. Kit doesn’t say whether a number is high or low, and a nappy nobody logged won’t be counted.
+Kit only counts nappies you log, and doesn’t say whether a number is high or low.
 
 # When to ask for advice
 
-Kit can’t tell you whether your baby is well or getting enough milk. The [NHS guide to changing nappies](https://www.nhs.uk/baby/caring-for-a-newborn/how-to-change-your-babys-nappy/) explains what to expect and which changes to talk to your health visitor or GP about.
+Kit can’t tell you whether your baby is well or getting enough milk. The [NHS guide to changing nappies](https://www.nhs.uk/baby/caring-for-a-newborn/how-to-change-your-babys-nappy/) explains what to expect and when to speak to your health visitor or GP.
 
 # FAQs
 
 ## Is nappy tracking free?
 
-Yes. Logging, correcting and seeing the day’s nappies are free. The Nappies card in Insights is part of Kit Premium.
+Yes. Only the Nappies card in Insights needs Kit Premium.
 
 ## Can someone else log nappies for my baby?
 
@@ -54,4 +54,4 @@ Yes, if you share the log and choose **Everything** for them. Read [how to share
 
 ## Do nappies count as feeds?
 
-No. They are kept separate and never change your feeding totals or feeding reminders.
+No. They never change your feeding totals or reminders.
